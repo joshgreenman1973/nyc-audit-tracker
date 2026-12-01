@@ -2716,8 +2716,8 @@
   "issued": "2024-12-13",
   "recommendation": "NYCHA should ensure that Monthly Legal Proceedings Reports include dedicated fields to track at least the minimum requirements of NYCHA’s Guidelines.",
   "response": "Agreed With",
-  "response_status": "Pending",
-  "status_date": "2026-03-18"
+  "response_status": "Implemented",
+  "status_date": "2026-11-25"
  },
  {
   "title": "Audit on the New York City Housing Authority's Eviction Proceedings",
@@ -2807,7 +2807,7 @@
   "recommendation": "NYCHA should require PACT Property Managers to maintain supporting documentation of pre-eviction outreach (e.g., letters, appointments to discuss, social service referrals, etc.) in resident files.",
   "response": "Agreed With",
   "response_status": "Pending",
-  "status_date": "2026-03-18"
+  "status_date": "2026-11-25"
  },
  {
   "title": "Audit on the New York City Housing Authority's Eviction Proceedings",
@@ -2826,8 +2826,8 @@
   "issued": "2024-12-13",
   "recommendation": "NYCHA should restrict column data to specific values for Monthly Legal Proceedings Reports to ensure data received from Property Managers are valid and entered in a consistent format (e.g., dates [including month, day, and year], arrears amount, contact information [phone number, email address], etc.) to minimize data entry errors.",
   "response": "Agreed With",
-  "response_status": "Pending",
-  "status_date": "2026-03-18"
+  "response_status": "Implemented",
+  "status_date": "2026-11-24"
  },
  {
   "title": "Audit on the New York City Independent Budget Office's Provision of Language Access Services",
