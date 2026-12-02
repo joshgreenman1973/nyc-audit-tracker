@@ -1,0 +1,89 @@
+{
+  "id": "2026-12-01-cuf-maximizing-potential-streets-through-permitting-reform",
+  "source": "outside",
+  "auditor": "Center for an Urban Future",
+  "title": "Maximizing the Potential of New York City’s Streets Through Permitting Reform",
+  "plain_title": "Reforming the city's street event permit process",
+  "agency": "New York City government",
+  "issued": "2026-12-01",
+  "url": "https://nycfuture.org/research/SAPO-reform",
+  "pdf": "https://nycfuture.org/pdf/Maximizing_the_Potential_NYCs_Streets_Through_Permitting_Reform.pdf",
+  "what_they_audited": "A report from the Center for an Urban Future examining the Street Activity Permit Office (SAPO), the city office that permits events on streets, sidewalks and plazas. It combines an analysis of SAPO permit data from 2019 through 2025 with interviews of nearly a dozen organizations.",
+  "background": "SAPO traces back to a 1990 executive order meant to centralize street-activity permitting within City Hall and is housed within the Mayor's Office of Citywide Event Coordination and Management. The report is the second publication of the Project for Livable Streets, a joint research initiative of the Center for an Urban Future and Tech:NYC.",
+  "findings": [
+    {
+      "plain": "SAPO-permitted events rose 38 percent from 2019 to 2022, then fell nearly 13 percent by 2025.",
+      "quote": "But after peaking in 2022, the number of SAPO-permitted events fell nearly 13 percent, to 10,636 in 2025."
+    },
+    {
+      "plain": "Permitted events are concentrated in Manhattan, which had far more events per 1,000 residents than the other boroughs. Permitted block parties are down 22 percent since 2019.",
+      "quote": "Nearly half of all SAPO-permitted events from 2019 to 2025 occurred in Manhattan, even though the borough is home to just one-fifth of the city’s population."
+    },
+    {
+      "plain": "Interviewees say permits are often processed at the last minute and the process gives few clear milestones, so groups commit money before knowing whether an event is approved.",
+      "quote": "SAPO permits are often reviewed and processed at the last minute, even when applications have to be submitted weeks or months in advance."
+    },
+    {
+      "plain": "Leaders of groups that use the office say small community events face requirements similar to large commercial ones, including insurance, site plan and liability demands. Most permitted events must carry $1 million in liability insurance unless SAPO grants a waiver.",
+      "quote": "A community block party in Queens can face requirements that feel better suited to a sponsored brand activation in Midtown"
+    },
+    {
+      "plain": "Fees vary widely by event size, and applicants describe unpredictable and poorly explained fee determinations, including cases where the status of a Business Improvement District (BID) was recategorized to a higher price threshold.",
+      "quote": "Extra-large events can cost as much as $66,000 per location."
+    },
+    {
+      "plain": "The report notes some progress: Open Streets and Open Culture are now their own SAPO event categories with only the $25 processing fee, and staff of the Department of Transportation (NYCDOT) sometimes help groups seek fee or insurance waivers.",
+      "quote": ""
+    }
+  ],
+  "numbers": [
+    {
+      "value": "38 percent",
+      "label": "Growth in SAPO-permitted events, 2019 to 2022"
+    },
+    {
+      "value": "12,211",
+      "label": "SAPO-permitted events at the 2022 peak"
+    },
+    {
+      "value": "10,636",
+      "label": "SAPO-permitted events in 2025"
+    },
+    {
+      "value": "17.8",
+      "label": "Manhattan approved events per 1,000 residents"
+    },
+    {
+      "value": "22 percent",
+      "label": "Decline in permitted block parties since 2019"
+    },
+    {
+      "value": "$1 million",
+      "label": "Liability insurance most permitted events must carry"
+    },
+    {
+      "value": "$66,000",
+      "label": "Maximum cost of an extra-large event per location"
+    }
+  ],
+  "recommendations": [
+    "Streamline SAPO through a City Hall executive order built around a \"get to yes\" approach, appoint a Chief Customer Service Officer to modernize operations, have the Mayor's Office of Mass Engagement help develop community outreach, publish plain-language multilingual guidance and checklists, and work with the New York Police Department on policy for supporting public space activations.",
+    "Create predictable deadlines for each stage of SAPO review and track application response rates and approval timelines in the Mayor's Management Report, and move toward a tiered, risk-based permitting structure with simplified low-risk categories and standardized checklists.",
+    "Conduct a 30- to 60-day review of SAPO fees, insurance requirements and waiver practices with input from affected groups, aiming at a transparent fee schedule, and work with private partners to establish a Fund for the Public Realm that reinvests a portion of SAPO fees into communities.",
+    "Launch a public-private task force to identify immediate SAPO fixes and propose longer-term permitting reforms, create a seasonal or recurring activation permit for trusted partners with low-risk programming, and work toward a one-stop shop for public space permitting with digital site-planning tools, multilingual guidance and remedies for insurance costs."
+  ],
+  "agency_response": "",
+  "implementation_note": "",
+  "compliance_note": "",
+  "topics": [
+    "transportation",
+    "money and contracts",
+    "transparency"
+  ],
+  "is_followup": false,
+  "ai_draft": {
+    "model": "claude-sonnet-5-5",
+    "drafted": "2026-12-02",
+    "human_reviewed": false
+  }
+}

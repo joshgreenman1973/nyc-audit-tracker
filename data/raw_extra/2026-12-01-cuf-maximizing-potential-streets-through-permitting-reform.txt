@@ -1,0 +1,702 @@
+===== SOURCE: landing page =====
+Innovative Ideas. Independent Policy.
+•
+Home
+•
+About
+•
+Research
+•
+Events
+•
+Press
+•
+Impact
+•
+Support
+•
+Contact
+Report
+- December 2026
+Maximizing the Potential of New York City’s Streets Through Permitting Reform
+During the pandemic New York City saw record street activity growth, but now that momentum is at risk of stalling. One of the gateways to activating city streets, the Street Activity Permit Office, has become a prohibitive barrier to doing so, limiting the benefits of vibrant streets.
+by John Surico
+Tags:
+livable streets
+street safety
+public space
+transportation
+• Read the full commentary here.
+• Read the commentary's recommendations here.
+​ O ne of the very few silver linings of the pandemic was that New Yorkers rediscovered their streets. At a moment when indoor life became unsafe, New Yorkers dramatically expanded the use of roadways, sidewalks, and plazas—public spaces that make up more than 25 percent of the city’s landmass and serve as the unofficial front yards for millions of residents living in tight quarters. Since then, this reimagining of the city’s streets has strengthened community bonds, supported small businesses through outdoor dining and commerce, brought art and culture into the public realm, and pushed back against the twin crises of affordability and loneliness by giving more New Yorkers a place to come together, free of charge.
+But that momentum is now at risk of stalling. This report—the second from the Center for an Urban Future’s new Project for Livable Streets—finds that one of the main gateways to activating city streets, the Street Activity Permit Office, or SAPO, has become one of the biggest barriers to doing so. Nearly any organized effort to use a city street for public life—from a block party or cultural celebration to an Open Street event, plaza activation, neighborhood festival, commercial pop-up, outdoor class, or community program—typically has to go through this city government office. But mounting frustrations with unclear timelines, unpredictable costs, and unrealistic requirements are making it harder for New Yorkers to build on that pandemic-era progress.
+A Center for an Urban Future analysis of permit data underscores both the promise and the problem. From 2019 to 2022, SAPO-permitted events surged 38 percent, from 8,842 to 12,211, reflecting both the expansion of pandemic-era street activities—including Open Streets and plaza programming—and temporary COVID-19 testing and vaccination efforts. 1 But after peaking in 2022, the number of SAPO-permitted events fell nearly 13 percent, to 10,636 in 2025.
+That backslide should be a wake-up call. The problem is not a lack of demand. Across the five boroughs, community groups, Business Improvement Districts (BIDs), schools, nonprofits, cultural organizations, small businesses, and volunteers are eager to bring more life to their streets. But to fully realize this potential, the city will have to spearhead a concerted effort to lower the bureaucratic barriers that prevent New Yorkers of all backgrounds from engaging with the public spaces where they live, whether organizing a block party or cultural celebration, testing out an Open Street, or using streets for outdoor play and learning. These efforts strengthen local economies and cultures while giving communities a chance to experiment with new street uses, build local buy-in, and lay the groundwork for future public realm investments.
+Making it easier to do so would deliver a bounty of benefits for the city and its residents alike. It would help create streets that are more dynamic, prosperous, and welcoming; allow organizations, big and small, to generate dollars from fundraisers and sponsored events for community revitalization and programming; and reduce the city’s reliance on taxpayer dollars alone to help care for and program the public realm.
+That matters because New York City already relies on a vast network of outside partners to bring free, community-led programming to its streets, sidewalks, and plazas. Across the five boroughs, BIDs, cultural organizations, nonprofits, schools, block associations, and volunteer groups help make public life happen—from the Lunar New Year celebration organized by the Flushing BID on Main Street to Trick-or-Streets activities led by volunteers, schools, and public realm partners every Halloween. These locally-led efforts often reflect community needs better than city agencies can on their own; provide a platform for local businesses, entrepreneurs, and artists; and generate revenue that can be reinvested in neighborhood programming, beautification, and maintenance.
+Recent major events have made the stakes even clearer. The World Cup and the Knicks’ championship run have underscored the enormous potential of streets, plazas, and parks to bring New Yorkers together in shared public moments, from watch parties and neighborhood celebrations to citywide gatherings. But they have also exposed the limits of the current permitting system, with a moratorium in place for any additional events and constraints around sponsorship, live performances, and dining.
+This report’s data analysis is based primarily on SAPO permit data from 2019 through 2025, but the challenges it identifies have accumulated over decades, as New York’s streets have become increasingly important venues for public life while the permitting system has failed to keep pace. Encouragingly, the Mamdani administration has already shown signs of a different approach, opening up public spaces during the Knicks’ championship run and building on the World Cup moment with free public events and street activations across the five boroughs. The opportunity now is to bring that same energy to the everyday permitting system, so more New Yorkers can activate their own streets year-round.
+The path forward begins with reforming SAPO. Established to create a centralized point within City Hall for managing events in the public right of way, SAPO now sits at the center of New York City’s street activation system. Groups of all sizes, from volunteer groups to BIDs, must navigate the office to host street events. Too often, applicants face unclear timelines, high or unpredictable costs, insurance requirements that are not calibrated to the actual risk of an event, and a one-size-fits-all process that treats small neighborhood gatherings and complex commercial activations with too little distinction. A permitting system meant to manage public space has become one of the most prohibitive barriers to using the city’s streets for anything other than vehicular traffic—and the current process is limiting the benefits of vibrant streets, especially in neighborhoods outside Manhattan.
+SAPO-approved street activity remains concentrated in Manhattan
+Our data analysis shows that, while the number of SAPO-approved events remains higher than before the pandemic, the city has struggled to spread these gains evenly across the five boroughs. Some concentration in Manhattan is expected, given the borough’s density, tourism activity, commercial corridors, major public spaces, and large number of BIDs and other institutional partners. But the scale of the imbalance is striking—and interviews with public realm leaders suggest that the complexity, cost, and unpredictability of the SAPO process can make it especially difficult for smaller organizations, volunteer-led groups, and less-resourced neighborhoods to organize events where they live.
+Nearly half of all SAPO-permitted events from 2019 to 2025 occurred in Manhattan, even though the borough is home to just one-fifth of the city’s population. When adjusting for population, Manhattan had 17.8 approved events per 1,000 residents, compared to 6.9 in Brooklyn, 4.8 in the Bronx, 3.6 in Queens, and 2.5 on Staten Island. In other words, Manhattan hosts five times as many street events per person as Queens and seven times as many as Staten Island.
+The disparities are especially striking across event types that can help make streets more vibrant and economically dynamic. Manhattan is home to about half of SAPO-approved farmers’ markets, 57.2 percent of street festivals, 54.8 percent of the city’s Open Culture events, and 77.3 percent of permitted sidewalk sales. Block parties are the only major event type not concentrated in Manhattan, occurring most frequently in Brooklyn. But this deeply rooted form of street activity has declined, with permitted block parties down 22 percent since 2019.
+Three SAPO-related barriers stand in the way of more vibrant streets
+In interviews with nearly a dozen organizations, from Open Street groups and plaza partners to BIDs and production companies, livable streets leaders and community advocates say the permit process discourages everyday New Yorkers from organizing events where they live, restricts the ability of public realm partners to deliver city-backed programs, and dissuades companies from hosting events here. Three challenges stand out: unclear and unrealistic approval timelines; unrealistic expectations placed on applicants; and fees that are often too high, unpredictable, or poorly explained.
+“Every time I apply for an event permit, I encounter at least one issue from a long list of barriers at some point in the SAPO process,” says Sarose Klein, a producer who organizes both community-oriented and corporate-sponsored public events. “From staggeringly high fees and inconsistent qualifications—and disqualifications—to mandatory community board and precinct reviews and inflexible timelines, there’s always at least one roadblock. And then typically there are more.”
+1. Approval timelines are unclear and unrealistic, often leaving groups in the dark until the last minute.  Across the board, from local groups hosting street events to production companies organizing brand activations on public plazas, subjects echoed the same concern: SAPO permits are often reviewed and processed at the last minute, even when applications have to be submitted weeks or months in advance. A block party or community cleanup, for example, requires 60 days’ notice. But applicants say the process rarely provides clear milestones between submission and approval, making planning perilous and unpredictable. Groups are often forced to make crucial decisions—like paying programmers, renting equipment, securing vendors, and notifying neighbors—without knowing whether their event will actually be approved.
+A recent experience on a popular Open Street exemplified these challenges. Ahead of a larger event planned for an area already limited to car traffic, organizers said they did their due diligence: notifying city agencies, seeking the necessary sound permits from the New York Police Department (NYPD), and avoiding food so health permits would not be required. A SAPO application was submitted well ahead of time, and organizers said they received no early objections or guidance suggesting the event would not be allowed.
+Then the eve of the event arrived. “We received a barrage of questions, requests for changes, lists of things we had to remove, and demands for insurance,” an Open Street organizer says. (Like others interviewed for this report, this individual requested anonymity to speak candidly without jeopardizing their relationships with city officials involved in permitting.) After exhaustively trying to meet the office’s demands, they were informed their event could not be held as planned. “We were told it just wasn’t allowed at all. Again, no apology that they didn’t respond for weeks and weeks. Just simply, it can’t happen on an Open Street.”
+SAPO officials instead suggested moving the event to a side street, which would have required a new closure to car traffic. Knowing the pushback they were likely to receive from neighbors with no advance notice given, the organizers refused and went ahead with the original plan to host the event on the Open Street, despite SAPO’s objections. It ended up being a huge success. “But the SAPO experience took years off our lives,” the organizer says.
+Several other street activity leaders say that when faced with an unpredictable process, they sometimes omit details, scale back activities, or dilute an event to avoid drawing additional scrutiny from SAPO—a risky gamble that many New Yorkers are not willing to take. An approach of “ask for forgiveness, not permission” encourages an informal workaround system for something that should be clear, transparent, and accessible. “The process has taught us valuable lessons that I won’t put in writing,” a longtime applicant says. “But let’s just say it’s a twist on the proverb: honesty is the best policy.”
+2. SAPO too often treats small community events like major productions.  Although SAPO rules include different categories for different event types, leaders of organizations that regularly interact with the office say the process often feels poorly calibrated to the scale and risk of an event. A community block party in Queens can face requirements that feel better suited to a sponsored brand activation in Midtown, with applicants asked to satisfy complex insurance, site plan, and liability demands regardless of the event’s size, purpose, or capacity. Street activity leaders also say they often receive conflicting or shifting guidance about common event elements—from face painting, dancing, and musical performances to free food, water coolers, shade structures, and the number of chairs on-site—making the process feel less like a support system than a series of potential violations to avoid.
+That is especially frustrating when the events are helping to deliver city-backed programs. Open Streets, for example, is administered through the Department of Transportation (NYCDOT), yet programming on those streets still often requires applicants to navigate SAPO.
+SAPO traces back to a 1990 executive order intended to centralize street-activity permitting within City Hall. Today, the office is housed within the Mayor’s Office of Citywide Event Coordination and Management (CECM) and sits at the center of New York City’s street activation system. But as insurance and legal costs have increased, subjects say the permit process has increasingly shifted liability and administrative burdens onto private citizens and community organizations. Under SAPO rules, most permitted events are required to carry $1 million in liability insurance, unless SAPO grants a waiver—coverage that interviewees say can run three or four figures a month, even for a small resource fair or neighborhood event. For groups operating on tight budgets, that requirement can be the difference between bringing neighbors together and giving up on the idea altogether.
+This plays out in a variety of scenarios. Since the pandemic, NYCDOT has supported “Trick-or-Streets,” where streets are closed to traffic by schools, Open Street groups, and other community-based organizations so children can safely enjoy Halloween festivities without fear of a car crash or injury. The agency instructs partners to submit SAPO applications ahead of time to avoid interruption. But this past October, problems arose quickly: “SAPO asked us to have parents sign liability waivers for their kids to accept candy,” says one Open Street organizer in Brooklyn. Ultimately, after pushback from NYCDOT, the requirement was dropped.
+Subjects say required site plans are often intensely scrutinized, down to the number of chairs being used. Even for something as simple as a block party, barriers persist. When a community member in Queens expressed interest in hosting one on a new street she had moved to, SAPO officials asked if she had a block association—something she did not have the know-how or bandwidth to create. She gave up on trying, as so many others do. “How was I supposed to respond to that?” she says. “Should it really be that hard to meet my neighbors?”
+3. Fees are high, unpredictable, and poorly explained.  The SAPO application process offers a variety of categories for applicants to choose from, ranging from health fairs and farmers’ markets to plaza and street events. Each comes with a different price tag: a “small” street event costs $3,100, while a “medium” street event costs $11,000 and a “large” street event costs $25,000. Extra-large events can cost as much as $66,000 per location. Every application also requires a $25 non-refundable processing fee.
+Those costs can shut out community and volunteer groups with limited budgets, unless they are able to secure help from a city agency or elected official. But experts say the larger problem is not the amount of the fees: it is the unpredictability of how they are applied. Applicants describe a shifting landscape of event categories, plaza classifications, and fee determinations that can change the economics of an event with little explanation, jeopardizing plans even for better-resourced production groups and BIDs.
+That lack of transparency sows distrust. In one instance, an event organizer said they were suddenly charged more than $50,000 for a public art installation, while another applicant paid $12,000 for a similar project. In another instance, producers were told the fee for a sidewalk line queue—often used for pop-up stores or product launches and demarcated with a retractable stanchion—was now $3,100, when it had previously been around $500. Experts say the current approach can feel like a blunt instrument, imposing the same steep costs on very different kinds of activity—like a major global brand staging a high-profile activation versus a small business managing an unexpected rush after going viral online.
+The issue of unexplained fee hikes has worsened over the last few years, according to several public realm leaders. In recent months, major BIDs that manage and program city-owned plazas, including the Flatiron NoMad Partnership and the Meatpacking District Management Association, saw their status “recategorized” to a higher price threshold. What had previously cost $5,000 for a small event can now cost $15,000—a price point that can make or break a budget, or send a company or nonprofit partner looking elsewhere.
+The issue, applicants say, is that fee determinations often feel opaque, inconsistent, and disconnected from the actual scale, risk, impact, or public benefit of an event. A clearer, tiered structure could charge appropriately for major commercial uses while keeping lower-risk, neighborhood-serving activity affordable.
+Signs of progress point to a path forward
+In recent years, the city has made efforts to smooth out parts of the permitting process so more New Yorkers can activate and enliven the city’s streets. The most notable progress has come through programs like Open Streets and Open Culture, which helped turn pandemic era experiments into lasting public realm tools. Both programs are now codified in the SAPO rules as their own event categories, with only the $25 processing fee attached.
+Agencies are also offering more technical assistance to organizations that have to navigate the process. NYCDOT, for example, provides guidance to new and prospective Open Street groups and plaza partners. If a less-resourced organization struggles with SAPO’s requirements, agency staff will sometimes advocate on its behalf or apply directly to SAPO to seek a fee or insurance waiver. These workarounds can make a real difference for individual groups, but they also point to a larger problem: the system often requires inside knowledge, agency intervention, or a well-positioned partner to make it work.
+Recent public realm efforts have also shown the value of having City Hall play a stronger coordinating role. Under the Adams administration, the city created a public realm office to help break through interagency logjams and move projects forward. That effort was more successful in moving forward capital projects than in reforming the permitting process, but it demonstrated the importance of having a visible problem-solver inside City Hall with the authority to convene agencies, identify bottlenecks, and respond to outside partners.
+The Mamdani administration now has an opportunity to build on that lesson. On the campaign trail, Mayor Mamdani pledged to simplify permitting and cut red tape ahead of the World Cup so community groups could host watch parties and other fan events. The administration appointed the city’s first World Cup czar and launched a citywide slate of free watch parties and fan events in parks, plazas, public markets, and other public spaces. Those efforts show that City Hall understands the value of bringing New Yorkers together in the public realm. The next step is to make that easier not only for globally significant events but for the community groups, BIDs, schools, nonprofits, artists, small businesses, and volunteers trying to activate their own streets year-round.
+4 Recommendations to Maximize the Potential of New York City’s Streets Through Permitting Reform
+In communities citywide, streets offer an untapped resource to create a fairer, more livable city for all. But to reach their full potential, the city should make it easier for groups large and small to activate and program this vital public space. Here are four ways city government can lower barriers to access.
+1. Streamline SAPO to increase public space permit applications and approvals citywide.  If City Hall is intent on delivering the “government excellence” it touts, the Mamdani administration should revisit the intent and purpose of SAPO. An executive order from City Hall could initiate the pathway to a more effective and equitable permitting process by realigning the office’s goals around a “get to yes” mindset—one that helps New Yorkers safely activate public space rather than simply warning them what they cannot do.
+Mayor Mamdani should appoint a Chief Customer Service Officer to oversee and modernize SAPO operations, starting with the outdated E-Apply portal and the confusing web of guidance that applicants must navigate. Whether housed in City Hall, the Mayor’s Office of Nonprofit Services, or in a cross-agency role, this official should be empowered to improve the applicant experience, ensure consistent guidance across agencies, and drive a culture shift within the relevant offices and agencies.
+Beyond that, the Mayor’s Office of Mass Engagement should help SAPO develop a community outreach plan, including virtual and in-person information sessions that meet New Yorkers where they are and demystify the process for anyone interested in hosting something in the street. SAPO should also publish clearer, plain-language guidance in multiple languages, including checklists for common event elements such as music, face painting, free food, tables, chairs, shade structures, water stations, and amplified sound. And the Mayor’s Office should work closely with the NYPD to set city policy around how police can better support activations of public space.
+2. Create clearer timelines and a tiered approval system based on scale and risk.  SAPO should establish predictable deadlines for initial review, documentation requests, interagency sign-offs, and final approval so applicants are not forced to make major financial and logistical commitments without knowing whether their event can proceed. Application response rates and approval timelines should also be tracked in the Mayor’s Management Report to bolster accountability.
+Just as important, the city should move toward a tiered, risk-based permitting structure. A small block party, volunteer-led Open Street event, school activity, or low-risk community program should not have to navigate a process that feels designed for a major commercial activation or large-scale parade. SAPO should create clearer low-risk categories with simplified requirements; standardized checklists for common event elements; and more predictable rules for when insurance, site plans, agency approvals, or added fees are required. The goal should be to right-size the process to the actual scale, risk, public benefit, and administrative burden of the event.
+3. Conduct a 30- to 60-day review to make SAPO fees, insurance requirements, and waivers more transparent and predictable.  The logic for fees in the SAPO process is not without reason. When public land is used by private entities or for revenue-generating activity—especially where city resources are required for review, coordination, sanitation, or police support—the city should be reimbursed for legitimate costs. But applicants say the current system is too often opaque, unpredictable, and poorly calibrated to the event itself.
+The Mamdani administration should launch a 30- to 60-day review of SAPO fees, insurance requirements, and waiver practices, with input from BIDs, plaza partners, Open Street groups, parks conservancies, cultural
+organizations, community-based nonprofits, production companies, and small businesses. The review should produce recommendations for a transparent fee schedule that charges appropriately for major commercial activations while keeping low-risk community programming, small nonprofit events, and neighborhood-serving uses affordable—and minimizes other imposed costs, including insurance requirements.
+To create more transparency and public benefit, the city should work with private partners to establish a Fund for the Public Realm, where a portion of SAPO fees—especially from higher-cost commercial and promotional activations—is reinvested back into communities through programming, beautification, maintenance, technical assistance, and small grants for local groups seeking to activate public space. A fund like this would help ensure that permitting revenue does not simply disappear into the general budget, but visibly strengthens the streets, sidewalks, and plazas where public life happens.
+4. Launch a public-private task force to build a one-stop shop for public space permitting—and create a seasonal permit for trusted partners.  SAPO reform should be the starting point, not the end point. In past years, event producers say that SAPO held roundtable discussions with industry leaders and public realm partners to gather feedback and build relationships. But those conversations have largely lapsed since the pandemic, cutting off an important channel for hearing directly from the people who use the process most often.
+The Mamdani administration should revive those discussions through a public-private task force made up of relevant city agencies, BIDs, community-based organizations, cultural producers, public realm managers, small business representatives, and event producers. The task force should identify immediate SAPO fixes and propose longer-term reforms to permitting across city properties, including streets, sidewalks, plazas, and parks, as well as areas like food safety, vending, amplified sound, sanitation, revenue generation, and other approvals that often intersect with public space activation.
+One priority should be creating a seasonal or recurring activation permit for trusted partners that regularly manage low-risk programming in the same locations, such as Open Street groups, plaza partners, BIDs, schools, and cultural organizations. Instead of forcing these groups to start from scratch for every small event, the city could pre-approve a menu of common activities and elements—such as tables, chairs, water stations, and shade structures for performances, classes, and small-scale community programming—subject to clear rules and reporting requirements. This would reduce paperwork, give partners more certainty, and allow SAPO to focus more attention on higher-risk or more complex events.
+The long-term goal should be a true one-stop shop for public space permitting: a single, user-friendly place where applicants can understand what approvals they need, submit materials once, track application status, receive consistent guidance, and coordinate with the relevant city agencies for events held in streets and parks, on sidewalks and plazas, and along the waterfront. This effort should also include digital site-planning tools, multilingual guidance, and focused remedies for soaring insurance costs.
+Endnotes
+1. This report defines permitted events as unique events held on a given day and time. Repeat events are counted individually.
+Maximizing the Potential of New York City’s Streets Through Permitting Reform is a publication of the Center for an Urban Future. Researched and written by John Surico. Data analysis by Rachel Neches and Yona Litwin. Edited by Eli Dvorkin and Jonathan Bowles.
+Center for an Urban Future (CUF) is a leading think tank focused on building a stronger and more equitable economy in New York City, and expanding economic opportunity for all New Yorkers. 
+This commentary is the second publication of the Project for Livable Streets, a joint research initiative of the Center for an Urban Future and Tech:NYC , with support from the London Plane Foundation , Gotham Gives , and Jared Weinstein .
+Related Press
+‘Years Off Our Lives’: How An Obscure City Hall Office Snarls Big Apple Street Parties
+Streetsblog ,
+by Kevin Duggan,
+November 30, 2026
+Report Faults City’s Street Permit Office
+Wisevoter ,
+November 30, 2026
+This commentary is the second publication of the Project for Livable Streets, a joint research initiative of the Center for an Urban Future and Tech:NYC , with support from the London Plane Foundation , Gotham Gives , and Jared Weinstein .
+Related Publications
+7793|7902|7793|7902
+•
+Closing NYC’s Street Safety Gaps in the Communities Most at Risk
+•
+Beyond the Commie Corridor: Where Cycling Could Grow Next in New York City
+Related Press
+‘Years Off Our Lives’: How An Obscure City Hall Office Snarls Big Apple Street Parties
+Streetsblog
+Report Faults City’s Street Permit Office
+Wisevoter
+View More Related Press
+Related Press
+‘Years Off Our Lives’: How An Obscure City Hall Office Snarls Big Apple Street Parties
+Streetsblog
+Report Faults City’s Street Permit Office
+Wisevoter
+Search
+@nycfuture
+Follow @nycfuture
+CUF in the News
+Parts of Queens and the Bronx need more bike lanes to keep up with cycling boom, report says
+Gothamist
+Mamdani’s $90 Million Bronx Recreation Centre to Rise in Mass Timber
+WoodCentral
+Siegel Family Endowment Announces $27.9 Million in Grants to Strengthen the Infrastructure Shaping Our Technological Future
+Yahoo Finance
+Report Faults City’s Street Permit Office
+Wisevoter
+‘Years Off Our Lives’: How An Obscure City Hall Office Snarls Big Apple Street Parties
+Streetsblog
+NYC Parking Meters
+Electoral Analytics
+US affordable artists’ housing initiatives hobbled by uneven regulation and oversight
+The Art Newspaper
+View More Press
+•
+© All Rights Reserved.
+Content
+• Reports • Commentary/Op-Ed • Testimony • Data • Events • Impact
+Topics
+• Economic Growth • Economic Opportunity • Entrepreneurship • Immigrants • Boroughs • Small Business • Human Capital • Higher Education • Creative Economy • Tech
+Follow
+Support
+• Internships
+• Support the Center
+• Contact
+Center for an
+Urban Future
+80 Eighth Avenue, Suite 704
+New York, NY 10011
+212-479-3344
+[email protected]
+© All Rights Reserved.
+x
+
+===== SOURCE: report PDF =====
+Maximizing the 
+Potential of New York 
+City’s Streets Through 
+Permitting Reform 
+
+1 MAXIMIZING THE POTENTIAL OF NEW YORK CITY’S STREETS THROUGH PERMITTING REFORM 
+ONE OF THE VERY FEW SILVER LININGS OF THE  
+pandemic was that New Yorkers rediscovered their streets. 
+At a moment when indoor life became unsafe, New 
+Yorkers dramatically expanded the use of roadways, sidewalks, 
+and plazas—public spaces that make up more than 25 percent 
+of the city’s landmass and serve as the unofficial front yards 
+for millions of residents living in tight quarters. Since then, 
+this reimagining of the city’s streets has strengthened 
+community bonds, supported small businesses through 
+outdoor dining and commerce, brought art and culture into 
+the public realm, and pushed back against the twin crises of 
+affordability and loneliness by giving more New Yorkers a 
+place to come together, free of charge. 
+But that momentum is now at risk of stalling. This 
+report—the second from the Center for an Urban Future’s 
+new Project for Livable Streets—finds that one of the main 
+gateways to activating city streets, the Street Activity Permit 
+Office, or SAPO, has become one of the biggest barriers to 
+doing so. Nearly any organized effort to use a city street for 
+public life—from a block party or cultural celebration to an 
+Open Street event, plaza activation, neighborhood festival, 
+commercial pop-up, outdoor class, or community program—
+typically has to go through this city government office. But 
+mounting frustrations with unclear timelines, unpredictable 
+costs, and unrealistic requirements are making it harder for 
+New Yorkers to build on that pandemic-era progress. 
+A Center for an Urban Future analysis of permit data 
+underscores both the promise and the problem. From 2019 
+to 2022, SAPO-permitted events surged 38 percent, from 
+8,842 to 12,211, reflecting both the expansion of 
+pandemic-era street activities—including Open Streets 
+and plaza programming—and temporary COVID-19 
+testing and vaccination efforts.1 But after peaking in 
+2022, the number of SAPO-permitted events fell 
+nearly 13 percent, to 10,636 in 2025.  
+That backslide should be a wake-up call. The problem 
+is not a lack of demand. Across the five boroughs, 
+community groups, Business Improvement Districts 
+(BIDs), schools, nonprofits, cultural organizations, 
+small businesses, and volunteers are eager to bring more 
+life to their streets. But to fully realize this potential, the 
+city will have to spearhead a concerted effort to lower the 
+bureaucratic barriers that prevent New Yorkers of all 
+backgrounds from engaging with the public spaces 
+where they live, whether organizing a block party or 
+cultural celebration, testing out an Open Street, or using 
+streets for outdoor play and learning. These efforts 
+strengthen local economies and cultures while giving 
+communities a chance to experiment with new street uses, 
+build local buy-in, and lay the groundwork for future 
+public realm investments. 
+Making it easier to do so would deliver a bounty of 
+benefits for the city and its residents alike. It would 
+help create streets that are more dynamic, 
+prosperous, and welcoming; allow organizations, big and 
+small, to generate dollars from fundraisers and sponsored
+
+MAXIMIZING THE POTENTIAL OF NEW YORK CITY’S STREETS THROUGH PERMITTING REFORM  2
+events for community revitalization and programming; 
+and reduce the city’s reliance on taxpayer dollars alone to 
+help care for and program the public realm.
+That matters because New York City already relies on 
+a vast network of outside partners to bring free, 
+community-led programming to its streets, sidewalks, and 
+plazas. Across the five boroughs, BIDs, cultural 
+organizations, nonprofits, schools, block associations, and 
+volunteer groups help make public life happen—from the 
+Lunar New Year celebration organized by the Flushing 
+BID on Main Street to Trick-or-Streets activities led by 
+volunteers, schools, and public realm partners every 
+Halloween. These locally-led efforts often reflect 
+community needs better than city agencies can on their 
+own; provide a platform for local businesses, 
+entrepreneurs, and artists; and generate revenue that 
+can be reinvested in neighborhood programming, 
+beautification, and maintenance. 
+Recent major events have made the stakes even 
+clearer. The World Cup and the Knicks’ championship 
+run have underscored the enormous potential of 
+streets, plazas, and parks to bring New Yorkers together 
+in shared public moments, from watch parties and 
+neighborhood celebrations to citywide gatherings. But they 
+have also exposed the limits of the current permitting 
+system, with a moratorium in place for any additional events 
+and constraints around sponsorship, live performances, and 
+dining. 
+This report’s data analysis is based primarily on 
+SAPO permit data from 2019 through 2025, but the 
+challenges it identifies have accumulated over decades, as 
+New York’s streets have become increasingly important 
+venues for public life while the permitting system has 
+failed to keep pace. Encouragingly, the Mamdani 
+administration has already shown signs of a different 
+approach, opening up public spaces during the Knicks’ 
+championship run and building on the World Cup 
+moment with free public events and street activations 
+across the five boroughs. The opportunity now is to 
+bring that same energy to the everyday permitting 
+system, so more New Yorkers can activate their own 
+streets year-round. 
+The path forward begins with reforming SAPO. 
+Established to create a centralized point within City 
+Hall for managing events in the public right of way, 
+SAPO now sits at the center of New York City’s street 
+activation system. Groups of all sizes, from volunteer 
+groups to BIDs, must navigate the office to host street 
+events. Too often, applicants face unclear timelines, high or 
+unpredictable costs, insurance requirements that are not
+calibrated to the actual risk of an event, and a one-size-
+fits-all process that treats small neighborhood gatherings 
+and complex commercial activations with too little 
+distinction. A permitting system meant to manage public 
+space has become one of the most prohibitive barriers to 
+using the city’s streets for anything other than vehicular 
+traffic—and the current process is limiting the benefits 
+of vibrant streets, especially in neighborhoods outside 
+Manhattan. 
+SAPO-approved street activity remains 
+concentrated in Manhattan 
+Our data analysis shows that, while the number of SAPO-
+approved events remains higher than before the 
+pandemic, the city has struggled to spread these gains 
+evenly across the five boroughs. Some concentration in 
+Manhattan is expected, given the borough’s density, 
+tourism activity, commercial corridors, major public 
+spaces, and large number of BIDs and other institutional 
+partners. But the scale of the imbalance is striking—and 
+interviews with public realm leaders suggest that the 
+complexity, cost, and unpredictability of the SAPO process 
+can make it especially difficult for smaller organizations, 
+volunteer-led groups, and less-resourced 
+neighborhoods to organize events where they live. 
+Nearly half of all SAPO-permitted events from 2019 
+to 2025 occurred in Manhattan, even though the borough 
+is home to just one-fifth of the city’s population. When 
+adjusting for population, Manhattan had 17.8 
+approved events per 1,000 residents, compared to 6.9 in 
+Brooklyn, 4.8 in the Bronx, 3.6 in Queens, and 2.5 on 
+Staten Island. In other words, Manhattan hosts five times 
+as many street events per person as Queens and seven 
+times as many as Staten Island. 
+The disparities are especially striking across event 
+types that can help make streets more vibrant and 
+economically dynamic. Manhattan is home to about half of 
+SAPO-approved farmers’ markets, 57.2 percent of street 
+festivals, 54.8 percent of the city’s Open Culture events, 
+and 77.3 percent of permitted sidewalk sales. Block parties 
+are the only major event type not concentrated in 
+Manhattan, occurring most frequently in Brooklyn. But 
+this deeply rooted form of street activity has declined, with 
+permitted block parties down 22 percent since 2019. 
+3 MAXIMIZING THE POTENTIAL OF NEW YORK CITY’S STREETS THROUGH PERMITTING REFORM 
+SAPO-permitted event growth at risk of stalling
+Manhattan hosts more than double the citywide rate of street events per person
+Total events approved by SAPO annually
+Number of SAPO-approved events per 1,000 residents 
+MAXIMIZING THE POTENTIAL OF NEW YORK CITY’S STREETS THROUGH PERMITTING REFORM  4
+Three SAPO-related barriers stand in the way 
+of more vibrant streets 
+In interviews with nearly a dozen organizations, from Open 
+Street groups and plaza partners to BIDs and production 
+companies, livable streets leaders and community advocates 
+say the permit process discourages everyday New Yorkers 
+from organizing events where they live, restricts the ability 
+of public realm partners to deliver city-backed programs, 
+and dissuades companies from hosting events here. Three 
+challenges stand out: unclear and unrealistic approval 
+timelines; unrealistic expectations placed on applicants; 
+and fees that are often too high, unpredictable, or poorly 
+explained. 
+“Every time I apply for an event permit, I encounter 
+at least one issue from a long list of barriers at some point 
+in the SAPO process,” says Sarose Klein, a producer who 
+organizes both community-oriented and corporate-sponsored 
+public events. “From staggeringly high fees and inconsistent 
+qualifications—and disqualifications—to mandatory 
+community board and precinct reviews and inflexible 
+timelines, there’s always at least one roadblock. And then 
+typically there are more.” 
+APPROVAL TIMELINES ARE UNCLEAR AND UNREALISTIC, OFTEN 
+LEAVING GROUPS IN THE DARK UNTIL THE LAST MINUTE. 
+Across the board, from local groups hosting street events to 
+production companies organizing brand activations on public 
+plazas, subjects echoed the same concern: SAPO permits are 
+often reviewed and processed at the last minute, even when 
+applications have to be submitted weeks or months in advance. 
+A block party or community cleanup, for example, requires 
+60 days’ notice. But applicants say the process rarely provides 
+clear milestones between submission and approval, making 
+planning perilous and unpredictable. Groups are often forced 
+to make crucial decisions—like paying programmers, renting 
+equipment, securing vendors, and notifying neighbors—
+without knowing whether their event will actually be approved. 
+A recent experience on a popular Open Street exemplified 
+these challenges. Ahead of a larger event planned for an area 
+already limited to car traffic, organizers said they did their 
+due diligence: notifying city agencies, seeking the necessary 
+sound permits from the New York Police Department (NYPD), 
+and avoiding food so health permits would not be required. 
+A SAPO application was submitted well ahead of time, and 
+organizers said they received no early objections or guidance 
+suggesting the event would not be allowed. 
+Then the eve of the event arrived. “We received a barrage 
+of questions, requests for changes, lists of things we had 
+to remove, and demands for insurance,” an Open Street 
+organizer says. (Like others interviewed for this report, this 
+individual requested anonymity to speak candidly without 
+jeopardizing their relationships with city officials involved 
+in permitting.) After exhaustively trying to meet the office’s 
+demands, they were informed their event could not be held 
+as planned. “We were told it just wasn’t allowed at all. Again, 
+no apology that they didn’t respond for weeks and weeks. 
+Just simply, it can’t happen on an Open Street.” 
+SAPO officials instead suggested moving the event to a 
+side street, which would have required a new closure to car 
+traffic. Knowing the pushback they were likely to receive 
+from neighbors with no advance notice given, the organizers 
+refused and went ahead with the original plan to host the 
+event on the Open Street, despite SAPO’s objections. It ended 
+up being a huge success. “But the SAPO experience took years 
+off our lives,” the organizer says. 
+Several other street activity leaders say that when faced 
+with an unpredictable process, they sometimes omit details, 
+scale back activities, or dilute an event to avoid drawing 
+additional scrutiny from SAPO—a risky gamble that many 
+New Yorkers are not willing to take. An approach of “ask 
+for forgiveness, not permission” encourages an informal 
+workaround system for something that should be clear, 
+transparent, and accessible. “The process has taught us 
+valuable lessons that I won’t put in writing,” a longtime 
+applicant says. “But let’s just say it’s a twist on the proverb: 
+honesty is the best policy.” 
+SAPO TOO OFTEN TREATS SMALL COMMUNITY EVENTS LIKE 
+MAJOR PRODUCTIONS. Although SAPO rules include different 
+categories for different event types, leaders of organizations 
+that regularly interact with the office say the process often 
+feels poorly calibrated to the scale and risk of an event. A 
+community block party in Queens can face requirements 
+that feel better suited to a sponsored brand activation in 
+Midtown, with applicants asked to satisfy complex insurance, 
+site plan, and liability demands regardless of the event’s size, 
+purpose, or capacity. Street activity leaders also say they 
+often receive conflicting or shifting guidance about common 
+5 MAXIMIZING THE POTENTIAL OF NEW YORK CITY’S STREETS THROUGH PERMITTING REFORM 
+event elements—from face painting, dancing, and musical 
+performances to free food, water coolers, shade structures, 
+and the number of chairs on-site—making the process feel 
+less like a support system than a series of potential violations 
+to avoid. 
+That is especially frustrating when the events are helping 
+to deliver city-backed programs. Open Streets, for example, 
+is administered through the Department of Transportation 
+(NYCDOT), yet programming on those streets still often 
+requires applicants to navigate SAPO. 
+SAPO traces back to a 1990 executive order intended to 
+centralize street-activity permitting within City Hall. Today, 
+the office is housed within the Mayor’s Office of Citywide 
+Event Coordination and Management (CECM) and sits at 
+the center of New York City’s street activation system. But 
+as insurance and legal costs have increased, subjects say 
+the permit process has increasingly shifted liability and 
+administrative burdens onto private citizens and community 
+organizations. Under SAPO rules, most permitted events are 
+required to carry $1 million in liability insurance, unless SAPO 
+grants a waiver—coverage that interviewees say can run 
+three or four figures a month, even for a small resource fair or 
+neighborhood event. For groups operating on tight budgets, 
+that requirement can be the difference between bringing 
+neighbors together and giving up on the idea altogether. 
+This plays out in a variety of scenarios. Since the 
+pandemic, NYCDOT has supported “Trick-or-Streets,” where 
+streets are closed to traffic by schools, Open Street groups, 
+and other community-based organizations so children can 
+safely enjoy Halloween festivities without fear of a car crash 
+or injury. The agency instructs partners to submit SAPO 
+applications ahead of time to avoid interruption. But this 
+past October, problems arose quickly: “SAPO asked us to have 
+parents sign liability waivers for their kids to accept candy,” 
+says one Open Street organizer in Brooklyn. Ultimately, after 
+pushback from NYCDOT, the requirement was dropped. 
+Subjects say required site plans are often intensely 
+scrutinized, down to the number of chairs being used. Even 
+for something as simple as a block party, barriers persist. 
+When a community member in Queens expressed interest 
+in hosting one on a new street she had moved to, SAPO 
+officials asked if she had a block association—something she 
+did not have the know-how or bandwidth to create. She gave 
+up on trying, as so many others do. “How was I supposed to 
+respond to that?” she says. “Should it really be that hard to 
+meet my neighbors?” 
+FEES ARE HIGH, UNPREDICTABLE, AND POORLY EXPLAINED. 
+The SAPO application process offers a variety of categories 
+for applicants to choose from, ranging from health fairs and 
+farmers’ markets to plaza and street events. Each comes with 
+a different price tag: a “small” street event costs $3,100, while 
+a “medium” street event costs $11,000 and a “large” street 
+event costs $25,000. Extra-large events can cost as much as 
+$66,000 per location. Every application also requires a $25 
+non-refundable processing fee. 
+Those costs can shut out community and volunteer 
+groups with limited budgets, unless they are able to secure 
+help from a city agency or elected official. But experts say 
+the larger problem is not the amount of the fees: it is the 
+unpredictability of how they are applied. Applicants describe 
+a shifting landscape of event categories, plaza classifications, 
+and fee determinations that can change the economics of 
+an event with little explanation, jeopardizing plans even for 
+better-resourced production groups and BIDs. 
+That lack of transparency sows distrust. In one instance, 
+an event organizer said they were suddenly charged more 
+than $50,000 for a public art installation, while another 
+applicant paid $12,000 for a similar project. In another 
+instance, producers were told the fee for a sidewalk line 
+queue—often used for pop-up stores or product launches and 
+demarcated with a retractable stanchion—was now $3,100, 
+when it had previously been around $500. Experts say the 
+current approach can feel like a blunt instrument, imposing 
+the same steep costs on very different kinds of activity—like 
+a major global brand staging a high-profile activation versus 
+a small business managing an unexpected rush after going 
+viral online. 
+The issue of unexplained fee hikes has worsened over the 
+last few years, according to several public realm leaders. In 
+recent months, major BIDs that manage and program city-
+owned plazas, including the Flatiron NoMad Partnership 
+and the Meatpacking District Management Association, 
+saw their status “recategorized” to a higher price threshold. 
+What had previously cost $5,000 for a small event can now 
+cost $15,000—a price point that can make or break a budget, 
+or send a company or nonprofit partner looking elsewhere. 
+The issue, applicants say, is that fee determinations 
+often feel opaque, inconsistent, and disconnected from the 
+actual scale, risk, impact, or public benefit of an event. A 
+clearer, tiered structure could charge appropriately for major 
+commercial uses while keeping lower-risk, neighborhood-
+serving activity affordable. 
+MAXIMIZING THE POTENTIAL OF NEW YORK CITY’S STREETS THROUGH PERMITTING REFORM  6
+Signs of progress point to a path forward 
+In recent years, the city has made efforts to smooth out 
+parts of the permitting process so more New Yorkers 
+can activate and enliven the city’s streets. The most 
+notable progress has come through programs like Open 
+Streets and Open Culture, which helped turn pandemic-
+era experiments into lasting public realm tools. Both 
+programs are now codified in the SAPO rules as their 
+own event categories, with only the $25 processing 
+fee attached. 
+Agencies are also offering more technical assistance 
+to organizations that have to navigate the process. 
+NYCDOT, for example, provides guidance to new and 
+prospective Open Street groups and plaza partners. If 
+a less-resourced organization struggles with SAPO’s 
+requirements, agency staff will sometimes advocate 
+on its behalf or apply directly to SAPO to seek a fee or 
+insurance waiver. These workarounds can make a real 
+difference for individual groups, but they also point 
+to a larger problem: the system often requires inside 
+knowledge, agency intervention, or a well-positioned 
+partner to make it work. 
+Recent public realm efforts have also shown the 
+value of having City Hall play a stronger coordinating 
+role. Under the Adams administration, the city created 
+a public realm office to help break through interagency 
+logjams and move projects forward. That effort was more 
+successful in moving forward capital projects than in 
+reforming the permitting process, but it demonstrated 
+the importance of having a visible problem-solver 
+inside City Hall with the authority to convene agencies, 
+identify bottlenecks, and respond to outside partners. 
+The Mamdani administration now has an 
+opportunity to build on that lesson. On the campaign 
+trail, Mayor Mamdani pledged to simplify permitting 
+and cut red tape ahead of the World Cup so community 
+groups could host watch parties and other fan events. 
+The administration appointed the city’s first World 
+Cup czar and launched a citywide slate of free watch 
+parties and fan events in parks, plazas, public markets, 
+and other public spaces. Those efforts show that City 
+Hall understands the value of bringing New Yorkers 
+together in the public realm. The next step is to make 
+that easier not only for globally significant events but 
+for the community groups, BIDs, schools, nonprofits, 
+artists, small businesses, and volunteers trying to 
+activate their own streets year-round. 
+
+7 MAXIMIZING THE POTENTIAL OF NEW YORK CITY’S STREETS THROUGH PERMITTING REFORM 
+Recommendations to Maximize the 
+Potential of New York City’s Streets 
+Through Permitting Reform 
+In communities citywide, streets offer an untapped resource to create a fairer, more 
+livable city for all. But to reach their full potential, the city should make it easier for 
+groups large and small to activate and program this vital public space. Here are four 
+ways city government can lower barriers to access. 
+STREAMLINE SAPO TO INCREASE PUBLIC SPACE 
+PERMIT APPLICATIONS AND APPROVALS CITYWIDE.  
+If City Hall is intent on delivering the “government 
+excellence” it touts, the Mamdani administration 
+should revisit the intent and purpose of SAPO. An executive 
+order from City Hall could initiate the pathway to a more 
+effective and equitable permitting process by realigning the 
+office’s goals around a “get to yes” mindset—one that helps 
+New Yorkers safely activate public space rather than simply 
+warning them what they cannot do. 
+Mayor Mamdani should appoint a Chief Customer 
+Service Officer to oversee and modernize SAPO operations, 
+starting with the outdated E-Apply portal and the confusing 
+web of guidance that applicants must navigate. Whether 
+housed in City Hall, the Mayor’s Office of Nonprofit Services, 
+or in a cross-agency role, this official should be empowered to 
+improve the applicant experience, ensure consistent guidance 
+across agencies, and drive a culture shift within the relevant 
+offices and agencies. 
+Beyond that, the Mayor’s Office of Mass Engagement 
+should help SAPO develop a community outreach plan, 
+including virtual and in-person information sessions that 
+meet New Yorkers where they are and demystify the process 
+for anyone interested in hosting something in the street. 
+SAPO should also publish clearer, plain-language guidance in 
+multiple languages, including checklists for common event 
+elements such as music, face painting, free food, tables, chairs, 
+shade structures, water stations, and amplified sound. And 
+the Mayor’s Office should work closely with the NYPD to set 
+city policy around how police can better support activations 
+of public space. 
+CREATE CLEARER TIMELINES AND A TIERED 
+APPROVAL SYSTEM BASED ON SCALE AND RISK.  
+SAPO should establish predictable deadlines 
+for initial review, documentation requests, 
+interagency sign-offs, and final approval so applicants are not 
+forced to make major financial and logistical commitments 
+without knowing whether their event can proceed. Application 
+response rates and approval timelines should also be tracked 
+in the Mayor’s Management Report to bolster accountability. 
+Just as important, the city should move toward a 
+tiered, risk-based permitting structure. A small block party, 
+volunteer-led Open Street event, school activity, or low-risk 
+community program should not have to navigate a process 
+that feels designed for a major commercial activation or large-
+scale parade. SAPO should create clearer low-risk categories 
+with simplified requirements; standardized checklists for 
+common event elements; and more predictable rules for 
+when insurance, site plans, agency approvals, or added fees 
+are required. The goal should be to right-size the process 
+to the actual scale, risk, public benefit, and administrative 
+burden of the event. 
+CONDUCT A 30- TO 60-DAY REVIEW TO MAKE SAPO 
+FEES, INSURANCE REQUIREMENTS, AND WAIVERS 
+MORE TRANSPARENT AND PREDICTABLE. The 
+logic for fees in the SAPO process is not without 
+reason. When public land is used by private entities or for 
+revenue-generating activity—especially where city resources 
+are required for review, coordination, sanitation, or police 
+support—the city should be reimbursed for legitimate costs. 
+But applicants say the current system is too often opaque, 
+unpredictable, and poorly calibrated to the event itself. 
+The Mamdani administration should launch a 30- to 
+60-day review of SAPO fees, insurance requirements, and
+1 2
+3
+4
+MAXIMIZING THE POTENTIAL OF NEW YORK CITY’S STREETS THROUGH PERMITTING REFORM  8
+waiver practices, with input from BIDs, plaza partners, 
+Open Street groups, parks conservancies, cultural 
+organizations, community-based nonprofits, production 
+companies, and small businesses. The review should produce 
+recommendations for a transparent fee schedule that charges 
+appropriately for major commercial activations while keeping 
+low-risk community programming, small nonprofit events, 
+and neighborhood-serving uses affordable—and minimizes 
+other imposed costs, including insurance requirements. 
+To create more transparency and public benefit, the city 
+should work with private partners to establish a Fund for 
+the Public Realm, where a portion of SAPO fees—especially 
+from higher-cost commercial and promotional activations—is 
+reinvested back into communities through programming, 
+beautification, maintenance, technical assistance, and small 
+grants for local groups seeking to activate public space. A 
+fund like this would help ensure that permitting revenue 
+does not simply disappear into the general budget, but visibly 
+strengthens the streets, sidewalks, and plazas where public 
+life happens. 
+LAUNCH A PUBLIC-PRIVATE TASK FORCE TO BUILD A 
+ONE-STOP SHOP FOR PUBLIC SPACE PERMITTING—
+AND CREATE A SEASONAL PERMIT FOR TRUSTED 
+PARTNERS. SAPO reform should be the starting 
+point, not the end point. In past years, event producers 
+say that SAPO held roundtable discussions with industry 
+leaders and public realm partners to gather feedback and 
+build relationships. But those conversations have largely 
+lapsed since the pandemic, cutting off an important channel 
+for hearing directly from the people who use the process 
+most often. 
+scratch for every small event, the city could pre-approve 
+a menu of common activities and elements—such as 
+tables, chairs, water stations, and shade structures for 
+performances, classes, and small-scale community 
+programming—subject to clear rules and reporting 
+requirements. This would reduce paperwork, give partners 
+more certainty, and allow SAPO to focus more attention on 
+higher-risk or more complex events. 
+The long-term goal should be a true one-stop shop 
+for public space permitting: a single, user-friendly place 
+where applicants can understand what approvals they need, 
+submit materials once, track application status, receive 
+consistent guidance, and coordinate with the relevant city 
+agencies for events held in streets and parks, on 
+sidewalks and plazas, and along the waterfront. This 
+effort should also include digital site-planning tools, 
+multilingual guidance, and focused remedies for soaring 
+insurance costs. 
+4
+1  This report defines permitted events as unique events held on a 
+given time and day. Repeat events are counted individually.
+The Mamdani administration should revive those 
+discussions through a public-private task force made up of 
+relevant city agencies, BIDs, community-based 
+organizations, cultural producers, public realm managers, 
+small business representatives, and event producers. The 
+task force should identify immediate SAPO fixes and 
+propose longer-term reforms to permitting across city 
+properties, including streets, sidewalks, plazas, and parks, as 
+well as areas like food safety, vending, amplified sound, 
+sanitation, revenue generation, and other approvals that 
+often intersect with public space activation. 
+One priority should be creating a seasonal or recurring 
+activation permit for trusted partners that regularly manage 
+low-risk programming in the same locations, such as Open 
+Street groups, plaza partners, BIDs, schools, and cultural 
+organizations. Instead of forcing these groups to start from 
+Learn more at nycfuture.org
+Maximizing the Potential of New York City’s Streets Through Permitting 
+Reform is a publication of the Center for an Urban Future. Researched and 
+written by John Surico. Data analysis by Rachel Neches and Yona Litwin. 
+Edited by Eli Dvorkin and Jonathan Bowles.
+Center for an Urban Future (CUF) is a leading think tank focused on 
+building a stronger and more equitable economy in New York City and 
+expanding economic opportunity for all New Yorkers.
+This commentary is the second publication of the Project for Livable Streets,  
+a joint research initiative of the Center for an Urban Future and Tech:NYC, 
+with support from the London Plane Foundation, Gotham Gives, and Jared 
+Weinstein. General operating support for the Center for an Urban Future  
+has been provided by The Clark Foundation, Robin Hood and the Altman 
+Foundation.
+9 MAXIMIZING THE POTENTIAL OF NEW YORK CITY’S STREETS THROUGH PERMITTING REFORM

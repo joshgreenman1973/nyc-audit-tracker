@@ -68,5 +68,45 @@
     "reason": "The text is a resource guide that lists 29 youth and 43 adult digital skills training programs with descriptions and contact details, and it makes no recommendations to New York City government.",
     "model": "claude-sonnet-5-5",
     "date": "2026-11-15"
+  },
+  {
+    "title": "Beyond the Commie Corridor: Where Cycling Could Grow Next in New York City",
+    "url": "https://nycfuture.org/research/where-cycling-could-grow-next-in-new-york-city",
+    "publisher": "cuf",
+    "issued": "2026-12-01",
+    "decision": "not_a_report",
+    "reason": "The source text repeatedly describes itself as a commentary (\"This commentary, part of the Center for an Urban Future's Project for Livable Streets\"), a short publication type that this layer excludes even though the landing page tags it \"Report\".",
+    "model": "claude-sonnet-5-5",
+    "date": "2026-12-02"
+  },
+  {
+    "title": "How Accident-Prone Is America’s Housing Finance System? The Unnoticed Erosion of Stability Since 2022 (Part 2 of 2)",
+    "url": "https://www.furmancenter.org/publication/us-housing-finance-system-stability-part-2/",
+    "publisher": "furman",
+    "issued": "2026-11-17",
+    "decision": "not_nyc_government",
+    "reason": "The report examines the stability of the U.S. housing finance system and directs its recommendations to federal bodies such as the Financial Stability Oversight Council, Treasury and the Federal Reserve, not to New York City government.",
+    "model": "claude-sonnet-5-5",
+    "date": "2026-12-02"
+  },
+  {
+    "title": "The Economic Value of Free Child Care in New York City",
+    "url": "https://fiveboro.nyc/the-economic-value-of-free-child-care-in-new-york-city/",
+    "publisher": "fiveboro",
+    "issued": "2026-11-16",
+    "decision": "source_incomplete",
+    "reason": "only 34 characters of text could be fetched",
+    "model": "claude-sonnet-5-5",
+    "date": "2026-12-02"
+  },
+  {
+    "title": "Record breaking Super PAC spending hit New York’s 2026 State Elections; Millions of Dark Money Dollars Remain Hidden from Public View",
+    "url": "https://citizensunion.org/document/2026-11-16/record-breaking-super-pac-spending-hit-new-yorks-2026-state-elections-millions-of-dark-money-dollars-remain-hidden-from-public-view/",
+    "publisher": "citizensunion",
+    "issued": "2026-11-16",
+    "decision": "not_nyc_government",
+    "reason": "The report is about New York State elections and its seven recommendations are addressed to Albany (the state legislature, the governor and the State Board of Elections), not to New York City government.",
+    "model": "claude-sonnet-5-5",
+    "date": "2026-12-02"
   }
 ]
