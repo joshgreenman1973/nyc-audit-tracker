@@ -750,94 +750,24 @@
   "status_date": "2022-10-28"
  },
  {
-  "title": "Audit of the Department of Buildings' Enforcement of City Building Code",
-  "audit_num": "ME24-059A",
+  "title": "Audit of the Department of Buildings' Enforcement of Building Codes",
+  "audit_num": "E25PAR10049/ME24-059A",
   "agency": "Department of Buildings",
-  "issued": "2025-04-02",
-  "recommendation": "DOB should consider options to track the source of complaints and other remedies that could be taken to ensure the 311-complaint system is not abused to target certain communities.",
-  "response": "Disagreed With",
-  "response_status": "Implemented",
-  "status_date": "2026-08-07"
- },
- {
-  "title": "Audit of the Department of Buildings' Enforcement of City Building Code",
-  "audit_num": "ME24-059A",
-  "agency": "Department of Buildings",
-  "issued": "2025-04-02",
-  "recommendation": "DOB should establish education and engagement strategies in the communities most affected by illegal conversions to emphasize the financial impact of code violations, fines, and penalties.",
-  "response": "Partially Agreed With",
-  "response_status": "Implemented",
-  "status_date": "2026-08-07"
- },
- {
-  "title": "Audit of the Department of Buildings' Enforcement of City Building Code",
-  "audit_num": "ME24-059A",
-  "agency": "Department of Buildings",
-  "issued": "2025-04-02",
-  "recommendation": "DOB should formally survey persons who participate in initiatives designed to assist property owners to identify their satisfaction with the initiatives and potentially identify areas for improvement.",
-  "response": "Agreed With",
-  "response_status": "Implemented",
-  "status_date": "2026-08-07"
- },
- {
-  "title": "Audit of the Department of Buildings' Enforcement of City Building Code",
-  "audit_num": "ME24-059A",
-  "agency": "Department of Buildings",
-  "issued": "2025-04-02",
-  "recommendation": "DOB should identify the reasons for the variances in review time among the boroughs and make reasonable efforts to reduce those variances, minimize plan review times, and establish time targets for the agency’s review of plan submissions.",
-  "response": "Disagreed With",
-  "response_status": "Not Implemented",
-  "status_date": "2026-08-07"
- },
- {
-  "title": "Audit of the Department of Buildings' Enforcement of City Building Code",
-  "audit_num": "ME24-059A",
-  "agency": "Department of Buildings",
-  "issued": "2025-04-02",
-  "recommendation": "DOB should implement process changes to ensure that “Failure to Comply” summonses are not issued while plans to correct the underlying violation(s) are still pending review by DOB, and not within 60 days of DOB approving a plan needed to correct the underlying violation(s).",
-  "response": "Disagreed With",
-  "response_status": "Not Implemented",
-  "status_date": "2026-08-07"
- },
- {
-  "title": "Audit of the Department of Buildings' Enforcement of City Building Code",
-  "audit_num": "ME24-059A",
-  "agency": "Department of Buildings",
-  "issued": "2025-04-02",
-  "recommendation": "DOB should re-evaluate the 100% reliance on complaints as the driver of code enforcement and consider other additional approaches.",
-  "response": "Disagreed With",
-  "response_status": "Implemented",
-  "status_date": "2026-08-07"
- },
- {
-  "title": "Audit of the Department of Buildings' Enforcement of City Building Code",
-  "audit_num": "ME24-059A",
-  "agency": "Department of Buildings",
-  "issued": "2025-04-02",
-  "recommendation": "DOB should set Key Performance Indicators for the HRP initiative to assess the effectiveness of the program",
-  "response": "Agreed With",
-  "response_status": "Pending",
-  "status_date": "2026-08-07"
- },
- {
-  "title": "Audit of the Department of Buildings' Enforcement of City Building Code",
-  "audit_num": "ME24-059A",
-  "agency": "Department of Buildings",
-  "issued": "2025-04-02",
-  "recommendation": "DOB should work with OATH to educate the public concerning the financial consequences of defaulting on summonses issued to address DOB violations.",
-  "response": "Agreed With",
-  "response_status": "Partially Implemented",
-  "status_date": "2026-08-07"
- },
- {
-  "title": "Audit of the Department of Buildings' Enforcement of City Building Code",
-  "audit_num": "ME24-059A",
-  "agency": "Department of Buildings",
-  "issued": "2025-04-02",
-  "recommendation": "DOB should, for transparency, restore the practice of reporting and updating the service levels including plan approval times to the tracker on the agency’s website.",
+  "issued": "2025-04-21",
+  "recommendation": "For transparency, restore the practice of reporting and updating the service levels including plan approval times to the tracker on the agency's website.",
   "response": "Partially Agreed With",
   "response_status": "Pending",
-  "status_date": "2026-08-07"
+  "status_date": "2026-09-16"
+ },
+ {
+  "title": "Audit of the Department of Buildings' Enforcement of Building Codes",
+  "audit_num": "E25PAR10049/ME24-059A",
+  "agency": "Department of Buildings",
+  "issued": "2025-04-21",
+  "recommendation": "Set Key Performance Indicators for the HRP initiative to assess the effectiveness of the program.",
+  "response": "Agreed With",
+  "response_status": "Pending",
+  "status_date": "2026-09-16"
  },
  {
   "title": "Audit of the Department of Education's Oversight over its Contracted School Bus Services",
@@ -3074,10 +3004,230 @@
   "audit_num": "FK25PAR20005/FK25-073A",
   "agency": "Civilian Complaint Review Board",
   "issued": "2025-12-30",
+  "recommendation": "Authorities responsible for appointing Board Members should ensure the Board Chair vacancy is filled within the Charter mandates to facilitate the timely progression of CCRB operations and to maintain CCRB's independence.",
+  "response": "Not Addressed",
+  "response_status": "Pending",
+  "status_date": "2026-08-26"
+ },
+ {
+  "title": "Audit on the Timeliness of Civilian Complaint Review Board's Investigations and New York Police Department's Implementation of the Board's Recommendations",
+  "audit_num": "FK25PAR20005/FK25-073A",
+  "agency": "Civilian Complaint Review Board",
+  "issued": "2025-12-30",
+  "recommendation": "Authorities responsible for appointing Board Members should fill existing board vacancies and ensure that future vacancies are filled within 60 days to support scheduling the maximum number of Board Review Panels each month.",
+  "response": "Not Addressed",
+  "response_status": "Pending",
+  "status_date": "2026-08-26"
+ },
+ {
+  "title": "Audit on the Timeliness of Civilian Complaint Review Board's Investigations and New York Police Department's Implementation of the Board's Recommendations",
+  "audit_num": "FK25PAR20005/FK25-073A",
+  "agency": "Civilian Complaint Review Board",
+  "issued": "2025-12-30",
+  "recommendation": "CCRB and NYPD should enter a formal agreement concerning timeframes for requesting and submitting requested evidentiary materials, other than body-worn camera footage",
+  "response": "Not Addressed",
+  "response_status": "Pending",
+  "status_date": "2026-08-26"
+ },
+ {
+  "title": "Audit on the Timeliness of Civilian Complaint Review Board's Investigations and New York Police Department's Implementation of the Board's Recommendations",
+  "audit_num": "FK25PAR20005/FK25-073A",
+  "agency": "Civilian Complaint Review Board",
+  "issued": "2025-12-30",
+  "recommendation": "CCRB and NYPD should enter into a formal agreement with NYPD outlining standardized communication protocols for reporting final Police Commissioner recommendations for CCRB cases",
+  "response": "Not Addressed",
+  "response_status": "Not Implemented",
+  "status_date": "2026-08-19"
+ },
+ {
+  "title": "Audit on the Timeliness of Civilian Complaint Review Board's Investigations and New York Police Department's Implementation of the Board's Recommendations",
+  "audit_num": "FK25PAR20005/FK25-073A",
+  "agency": "Civilian Complaint Review Board",
+  "issued": "2025-12-30",
+  "recommendation": "CCRB and NYPD should reach agreement concerning deadlines for case submissions from CCRB to NYPD.",
+  "response": "Not Addressed",
+  "response_status": "Not Implemented",
+  "status_date": "2026-08-21"
+ },
+ {
+  "title": "Audit on the Timeliness of Civilian Complaint Review Board's Investigations and New York Police Department's Implementation of the Board's Recommendations",
+  "audit_num": "FK25PAR20005/FK25-073A",
+  "agency": "Civilian Complaint Review Board",
+  "issued": "2025-12-30",
+  "recommendation": "CCRB and NYPD should work together on integrating a system for tracking dispositions of cases submitted to NYPD by CCRB.",
+  "response": "Not Addressed",
+  "response_status": "Pending",
+  "status_date": "2026-08-25"
+ },
+ {
+  "title": "Audit on the Timeliness of Civilian Complaint Review Board's Investigations and New York Police Department's Implementation of the Board's Recommendations",
+  "audit_num": "FK25PAR20005/FK25-073A",
+  "agency": "Civilian Complaint Review Board",
+  "issued": "2025-12-30",
   "recommendation": "CCRB should continue to seek additional funding to ensure that the board can investigate all complaints under its jurisdiction and NYPD can review, analyze, and process the board's recommendations within the statute of limitations.",
   "response": "Agreed With",
   "response_status": "Implemented",
   "status_date": "2026-06-23"
+ },
+ {
+  "title": "Audit on the Timeliness of Civilian Complaint Review Board's Investigations and New York Police Department's Implementation of the Board's Recommendations",
+  "audit_num": "FK25PAR20005/FK25-073A",
+  "agency": "Civilian Complaint Review Board",
+  "issued": "2025-12-30",
+  "recommendation": "CCRB should design and implement internal policies and procedures providing guidance on how the board should handle the cases without outstanding final allegation dispositions and MOS penalties.",
+  "response": "Not Addressed",
+  "response_status": "Pending",
+  "status_date": "2026-08-26"
+ },
+ {
+  "title": "Audit on the Timeliness of Civilian Complaint Review Board's Investigations and New York Police Department's Implementation of the Board's Recommendations",
+  "audit_num": "FK25PAR20005/FK25-073A",
+  "agency": "Civilian Complaint Review Board",
+  "issued": "2025-12-30",
+  "recommendation": "CCRB should establish formal timeframes for requesting evidentiary documentation from NYPD to address the bottlenecks identified by the auditors.",
+  "response": "Not Addressed",
+  "response_status": "Pending",
+  "status_date": "2026-08-25"
+ },
+ {
+  "title": "Audit on the Timeliness of Civilian Complaint Review Board's Investigations and New York Police Department's Implementation of the Board's Recommendations",
+  "audit_num": "FK25PAR20005/FK25-073A",
+  "agency": "Civilian Complaint Review Board",
+  "issued": "2025-12-30",
+  "recommendation": "NYPD should develop and implement internal policies and procedures requiring the department to comply with the New York City Charter and Rules and report specific MOS penalties to CCRB.",
+  "response": "Not Addressed",
+  "response_status": null,
+  "status_date": "2026-08-26"
+ },
+ {
+  "title": "Audit on the Timeliness of Civilian Complaint Review Board's Investigations and New York Police Department's Implementation of the Board's Recommendations",
+  "audit_num": "FK25PAR20005/FK25-073A",
+  "agency": "Civilian Complaint Review Board",
+  "issued": "2025-12-30",
+  "recommendation": "NYPD should develop and implement recordkeeping system application controls and features allowing automated and streamlined reporting on CCRB cases, including the Police Commissioner's final decision.",
+  "response": "Not Addressed",
+  "response_status": null,
+  "status_date": "2026-08-19"
+ },
+ {
+  "title": "Audit on the Timeliness of Civilian Complaint Review Board's Investigations and New York Police Department's Implementation of the Board's Recommendations",
+  "audit_num": "FK25PAR20005/FK25-073A",
+  "agency": "Civilian Complaint Review Board",
+  "issued": "2025-12-30",
+  "recommendation": "NYPD should develop written internal policies and procedures providing timeframe guidelines for CCRB cases approaching the expiration of SOL.",
+  "response": "Not Addressed",
+  "response_status": "Not Implemented",
+  "status_date": "2026-06-23"
+ },
+ {
+  "title": "Audit on the Timeliness of Civilian Complaint Review Board's Investigations and New York Police Department's Implementation of the Board's Recommendations",
+  "audit_num": "FK25PAR20005/FK25-073A",
+  "agency": "Civilian Complaint Review Board",
+  "issued": "2025-12-30",
+  "recommendation": "NYPD should enhance recruitment efforts for DAO legal staff and seek additional funding to ensure adequate staffing levels, for both new hires and retention of existing staff.",
+  "response": "Not Addressed",
+  "response_status": "Partially Implemented",
+  "status_date": "2026-08-26"
+ },
+ {
+  "title": "Audit on the Timeliness of Civilian Complaint Review Board's Investigations and New York Police Department's Implementation of the Board's Recommendations",
+  "audit_num": "FK25PAR20005/FK25-073A",
+  "agency": "Civilian Complaint Review Board",
+  "issued": "2025-12-30",
+  "recommendation": "NYPD should ensure that its recordkeeping system tracks compliance with applicable New York City Rules and the Charter when preparing and sharing information with CCRB on CCRB cases.",
+  "response": "Not Addressed",
+  "response_status": null,
+  "status_date": "2026-08-26"
+ },
+ {
+  "title": "Audit on the Timeliness of Civilian Complaint Review Board's Investigations and New York Police Department's Implementation of the Board's Recommendations",
+  "audit_num": "FK25PAR20005/FK25-073A",
+  "agency": "Civilian Complaint Review Board",
+  "issued": "2025-12-30",
+  "recommendation": "NYPD should establish formal internal deadlines for responding to CCRB requests for evidentiary materials",
+  "response": "Not Addressed",
+  "response_status": "Pending",
+  "status_date": "2026-08-19"
+ },
+ {
+  "title": "Audit on the Timeliness of Civilian Complaint Review Board's Investigations and New York Police Department's Implementation of the Board's Recommendations",
+  "audit_num": "FK25PAR20005/FK25-073A",
+  "agency": "Civilian Complaint Review Board",
+  "issued": "2025-12-30",
+  "recommendation": "The city should comply with Charter mandated funding levels for CCRB to account for the historical increases in the number of complaints and the board's expanded responsibilities, and to ensure that the board can investigate all complaints received under its jurisdiction within the statute of limitations.",
+  "response": "Not Addressed",
+  "response_status": "Pending",
+  "status_date": "2026-08-26"
+ },
+ {
+  "title": "Audit on the Timeliness of Civilian Complaint Review Board's Investigations and New York Police Department's Implementation of the Board's Recommendations",
+  "audit_num": "FK25PAR20005/FK25-073A",
+  "agency": "Civilian Complaint Review Board",
+  "issued": "2025-12-30",
+  "recommendation": "The City should consider increasing the number of CCRB members to enable the board to convene more panels and complete investigations faster.",
+  "response": "Not Addressed",
+  "response_status": "Pending",
+  "status_date": "2026-08-26"
+ },
+ {
+  "title": "Audit on the Timeliness of Civilian Complaint Review Board's Investigations and New York Police Department's Implementation of the Board's Recommendations",
+  "audit_num": "FK25PAR20005/FK25-073A",
+  "agency": "New York City Police Department",
+  "issued": "2025-12-30",
+  "recommendation": "Authorities responsible for appointing Board Members should ensure the Board Chair vacancy is filled within the Charter mandates to facilitate the timely progression of CCRB operations and to maintain CCRB's independence.",
+  "response": "Not Addressed",
+  "response_status": "Pending",
+  "status_date": "2026-08-26"
+ },
+ {
+  "title": "Audit on the Timeliness of Civilian Complaint Review Board's Investigations and New York Police Department's Implementation of the Board's Recommendations",
+  "audit_num": "FK25PAR20005/FK25-073A",
+  "agency": "New York City Police Department",
+  "issued": "2025-12-30",
+  "recommendation": "Authorities responsible for appointing Board Members should fill existing board vacancies and ensure that future vacancies are filled within 60 days to support scheduling the maximum number of Board Review Panels each month.",
+  "response": "Not Addressed",
+  "response_status": "Pending",
+  "status_date": "2026-08-26"
+ },
+ {
+  "title": "Audit on the Timeliness of Civilian Complaint Review Board's Investigations and New York Police Department's Implementation of the Board's Recommendations",
+  "audit_num": "FK25PAR20005/FK25-073A",
+  "agency": "New York City Police Department",
+  "issued": "2025-12-30",
+  "recommendation": "CCRB and NYPD should enter a formal agreement concerning timeframes for requesting and submitting requested evidentiary materials, other than body-worn camera footage",
+  "response": "Not Addressed",
+  "response_status": "Pending",
+  "status_date": "2026-08-26"
+ },
+ {
+  "title": "Audit on the Timeliness of Civilian Complaint Review Board's Investigations and New York Police Department's Implementation of the Board's Recommendations",
+  "audit_num": "FK25PAR20005/FK25-073A",
+  "agency": "New York City Police Department",
+  "issued": "2025-12-30",
+  "recommendation": "CCRB and NYPD should enter into a formal agreement with NYPD outlining standardized communication protocols for reporting final Police Commissioner recommendations for CCRB cases",
+  "response": "Not Addressed",
+  "response_status": "Not Implemented",
+  "status_date": "2026-08-19"
+ },
+ {
+  "title": "Audit on the Timeliness of Civilian Complaint Review Board's Investigations and New York Police Department's Implementation of the Board's Recommendations",
+  "audit_num": "FK25PAR20005/FK25-073A",
+  "agency": "New York City Police Department",
+  "issued": "2025-12-30",
+  "recommendation": "CCRB and NYPD should reach agreement concerning deadlines for case submissions from CCRB to NYPD.",
+  "response": "Not Addressed",
+  "response_status": "Not Implemented",
+  "status_date": "2026-08-21"
+ },
+ {
+  "title": "Audit on the Timeliness of Civilian Complaint Review Board's Investigations and New York Police Department's Implementation of the Board's Recommendations",
+  "audit_num": "FK25PAR20005/FK25-073A",
+  "agency": "New York City Police Department",
+  "issued": "2025-12-30",
+  "recommendation": "CCRB and NYPD should work together on integrating a system for tracking dispositions of cases submitted to NYPD by CCRB.",
+  "response": "Not Addressed",
+  "response_status": "Pending",
+  "status_date": "2026-08-25"
  },
  {
   "title": "Audit on the Timeliness of Civilian Complaint Review Board's Investigations and New York Police Department's Implementation of the Board's Recommendations",
@@ -3088,6 +3238,106 @@
   "response": "Agreed With",
   "response_status": "Implemented",
   "status_date": "2026-06-23"
+ },
+ {
+  "title": "Audit on the Timeliness of Civilian Complaint Review Board's Investigations and New York Police Department's Implementation of the Board's Recommendations",
+  "audit_num": "FK25PAR20005/FK25-073A",
+  "agency": "New York City Police Department",
+  "issued": "2025-12-30",
+  "recommendation": "CCRB should design and implement internal policies and procedures providing guidance on how the board should handle the cases without outstanding final allegation dispositions and MOS penalties.",
+  "response": "Not Addressed",
+  "response_status": "Pending",
+  "status_date": "2026-08-26"
+ },
+ {
+  "title": "Audit on the Timeliness of Civilian Complaint Review Board's Investigations and New York Police Department's Implementation of the Board's Recommendations",
+  "audit_num": "FK25PAR20005/FK25-073A",
+  "agency": "New York City Police Department",
+  "issued": "2025-12-30",
+  "recommendation": "CCRB should establish formal timeframes for requesting evidentiary documentation from NYPD to address the bottlenecks identified by the auditors.",
+  "response": "Not Addressed",
+  "response_status": "Pending",
+  "status_date": "2026-08-25"
+ },
+ {
+  "title": "Audit on the Timeliness of Civilian Complaint Review Board's Investigations and New York Police Department's Implementation of the Board's Recommendations",
+  "audit_num": "FK25PAR20005/FK25-073A",
+  "agency": "New York City Police Department",
+  "issued": "2025-12-30",
+  "recommendation": "NYPD should develop and implement internal policies and procedures requiring the department to comply with the New York City Charter and Rules and report specific MOS penalties to CCRB.",
+  "response": "Not Addressed",
+  "response_status": null,
+  "status_date": "2026-08-26"
+ },
+ {
+  "title": "Audit on the Timeliness of Civilian Complaint Review Board's Investigations and New York Police Department's Implementation of the Board's Recommendations",
+  "audit_num": "FK25PAR20005/FK25-073A",
+  "agency": "New York City Police Department",
+  "issued": "2025-12-30",
+  "recommendation": "NYPD should develop and implement recordkeeping system application controls and features allowing automated and streamlined reporting on CCRB cases, including the Police Commissioner's final decision.",
+  "response": "Not Addressed",
+  "response_status": null,
+  "status_date": "2026-08-19"
+ },
+ {
+  "title": "Audit on the Timeliness of Civilian Complaint Review Board's Investigations and New York Police Department's Implementation of the Board's Recommendations",
+  "audit_num": "FK25PAR20005/FK25-073A",
+  "agency": "New York City Police Department",
+  "issued": "2025-12-30",
+  "recommendation": "NYPD should develop written internal policies and procedures providing timeframe guidelines for CCRB cases approaching the expiration of SOL.",
+  "response": "Not Addressed",
+  "response_status": "Not Implemented",
+  "status_date": "2026-06-23"
+ },
+ {
+  "title": "Audit on the Timeliness of Civilian Complaint Review Board's Investigations and New York Police Department's Implementation of the Board's Recommendations",
+  "audit_num": "FK25PAR20005/FK25-073A",
+  "agency": "New York City Police Department",
+  "issued": "2025-12-30",
+  "recommendation": "NYPD should enhance recruitment efforts for DAO legal staff and seek additional funding to ensure adequate staffing levels, for both new hires and retention of existing staff.",
+  "response": "Not Addressed",
+  "response_status": "Partially Implemented",
+  "status_date": "2026-08-26"
+ },
+ {
+  "title": "Audit on the Timeliness of Civilian Complaint Review Board's Investigations and New York Police Department's Implementation of the Board's Recommendations",
+  "audit_num": "FK25PAR20005/FK25-073A",
+  "agency": "New York City Police Department",
+  "issued": "2025-12-30",
+  "recommendation": "NYPD should ensure that its recordkeeping system tracks compliance with applicable New York City Rules and the Charter when preparing and sharing information with CCRB on CCRB cases.",
+  "response": "Not Addressed",
+  "response_status": null,
+  "status_date": "2026-08-26"
+ },
+ {
+  "title": "Audit on the Timeliness of Civilian Complaint Review Board's Investigations and New York Police Department's Implementation of the Board's Recommendations",
+  "audit_num": "FK25PAR20005/FK25-073A",
+  "agency": "New York City Police Department",
+  "issued": "2025-12-30",
+  "recommendation": "NYPD should establish formal internal deadlines for responding to CCRB requests for evidentiary materials",
+  "response": "Not Addressed",
+  "response_status": "Pending",
+  "status_date": "2026-08-19"
+ },
+ {
+  "title": "Audit on the Timeliness of Civilian Complaint Review Board's Investigations and New York Police Department's Implementation of the Board's Recommendations",
+  "audit_num": "FK25PAR20005/FK25-073A",
+  "agency": "New York City Police Department",
+  "issued": "2025-12-30",
+  "recommendation": "The city should comply with Charter mandated funding levels for CCRB to account for the historical increases in the number of complaints and the board's expanded responsibilities, and to ensure that the board can investigate all complaints received under its jurisdiction within the statute of limitations.",
+  "response": "Not Addressed",
+  "response_status": "Pending",
+  "status_date": "2026-08-26"
+ },
+ {
+  "title": "Audit on the Timeliness of Civilian Complaint Review Board's Investigations and New York Police Department's Implementation of the Board's Recommendations",
+  "audit_num": "FK25PAR20005/FK25-073A",
+  "agency": "New York City Police Department",
+  "issued": "2025-12-30",
+  "recommendation": "The City should consider increasing the number of CCRB members to enable the board to convene more panels and complete investigations faster.",
+  "response": "Not Addressed",
+  "response_status": "Pending",
+  "status_date": "2026-08-26"
  },
  {
   "title": "Audit Report of the Civil Service Practices by the Civil Service Commission",
