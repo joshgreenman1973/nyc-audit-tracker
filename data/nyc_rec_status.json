@@ -1966,8 +1966,8 @@
   "issued": "2023-08-01",
   "recommendation": "CUNY should more closely monitor the part-time enrollment status of the College Discovery Program students so that: (1) required waivers are obtained; (2) the waivers include plans to help students stay on track to graduate (i.e., within seven terms);  and (3) the students receive the counseling and tutoring  needed to help them graduate on time (i.e., within seven terms).",
   "response": "Agreed With",
-  "response_status": "Pending",
-  "status_date": "2026-03-02"
+  "response_status": "Implemented",
+  "status_date": "2026-12-07"
  },
  {
   "title": "Audit of the Processing of Permit Applications by the Landmarks Preservation Commission",
@@ -3396,8 +3396,8 @@
   "issued": "2025-09-05",
   "recommendation": "DOE should develop and implement a centralized tracking system for waitlist and transfer requests in ATS and enhance oversight to ensure all bilingual program preferences are honored timely.",
   "response": "Agreed With",
-  "response_status": "Pending",
-  "status_date": "2026-02-03"
+  "response_status": "Implemented",
+  "status_date": "2026-12-07"
  },
  {
   "title": "Audit Report of the Department of Education’s Compliance with Regulations Concerning English Language Learners",
@@ -3406,8 +3406,8 @@
   "issued": "2025-09-05",
   "recommendation": "DOE should establish a centralized process to collect, analyze, and act on data from the Parent Survey and Program Agreement Forms across all schools.",
   "response": "Agreed With",
-  "response_status": "Pending",
-  "status_date": "2026-02-03"
+  "response_status": "Implemented",
+  "status_date": "2026-12-07"
  },
  {
   "title": "Audit Report of the Department of Education’s Compliance with Regulations Concerning English Language Learners",
@@ -6281,23 +6281,73 @@
  },
  {
   "title": "Audit Report on the New York City Teachers' Retirement System (TRS) Other Than Personal Service (OTPS) Expenditures",
-  "audit_num": "N25Vendor0084/FN24-075A",
+  "audit_num": "FN24-075A",
   "agency": "Teachers' Retirement System",
   "issued": "2025-06-30",
-  "recommendation": "To demonstrate the benefits of attending out-of-town conferences and to increase transparency and accountability, TRS should: Obtain post-travel attendance reports from each person who attends out-of-town conferences to demonstrate how the information learned can be implemented to benefit TRS.",
-  "response": "Agreed With",
-  "response_status": "Pending",
-  "status_date": "2026-05-18"
+  "recommendation": "TRS should comply with Directive 6 requirements limiting the total number of employees to attend the same conference and the total number of conferences each employee can attend each year.",
+  "response": "Partially Agreed With",
+  "response_status": "Implemented",
+  "status_date": "2025-12-02"
  },
  {
   "title": "Audit Report on the New York City Teachers' Retirement System (TRS) Other Than Personal Service (OTPS) Expenditures",
-  "audit_num": "N25Vendor0084/FN24-075A",
+  "audit_num": "FN24-075A",
   "agency": "Teachers' Retirement System",
   "issued": "2025-06-30",
-  "recommendation": "To demonstrate the benefits of attending out-of-town conferences and to increase transparency and accountability, TRS should: Request and obtain all necessary documents before processing payments and reimbursements to avoid paying unnecessary expenses.",
+  "recommendation": "TRS should ensure that all out-of-town travel is justified and the associated costs are approved.",
+  "response": "Disagreed With",
+  "response_status": "Not Implemented",
+  "status_date": "2025-12-02"
+ },
+ {
+  "title": "Audit Report on the New York City Teachers' Retirement System (TRS) Other Than Personal Service (OTPS) Expenditures",
+  "audit_num": "FN24-075A",
+  "agency": "Teachers' Retirement System",
+  "issued": "2025-06-30",
+  "recommendation": "TRS should ensure that invoices are received prior to initiating payment and properly maintain invoices that are received and paid.",
+  "response": "Disagreed With",
+  "response_status": "Not Implemented",
+  "status_date": "2025-12-02"
+ },
+ {
+  "title": "Audit Report on the New York City Teachers' Retirement System (TRS) Other Than Personal Service (OTPS) Expenditures",
+  "audit_num": "FN24-075A",
+  "agency": "Teachers' Retirement System",
+  "issued": "2025-06-30",
+  "recommendation": "TRS should immediately cease its practice of purchasing gift cards.",
   "response": "Agreed With",
-  "response_status": "Pending",
-  "status_date": "2026-05-18"
+  "response_status": "Implemented",
+  "status_date": "2025-12-02"
+ },
+ {
+  "title": "Audit Report on the New York City Teachers' Retirement System (TRS) Other Than Personal Service (OTPS) Expenditures",
+  "audit_num": "FN24-075A",
+  "agency": "Teachers' Retirement System",
+  "issued": "2025-06-30",
+  "recommendation": "TRS should obtain post-travel attendance reports from each person who attends out-of-town conferences to demonstrate how the information learned can be implemented to benefit TRS.",
+  "response": "Agreed With",
+  "response_status": "Implemented",
+  "status_date": "2026-12-09"
+ },
+ {
+  "title": "Audit Report on the New York City Teachers' Retirement System (TRS) Other Than Personal Service (OTPS) Expenditures",
+  "audit_num": "FN24-075A",
+  "agency": "Teachers' Retirement System",
+  "issued": "2025-06-30",
+  "recommendation": "TRS should process payments to vendors within 30 days after receiving the invoices.",
+  "response": "Disagreed With",
+  "response_status": "Not Implemented",
+  "status_date": "2025-12-02"
+ },
+ {
+  "title": "Audit Report on the New York City Teachers' Retirement System (TRS) Other Than Personal Service (OTPS) Expenditures",
+  "audit_num": "FN24-075A",
+  "agency": "Teachers' Retirement System",
+  "issued": "2025-06-30",
+  "recommendation": "TRS should request and obtain all necessary documents before processing payments and reimbursements to avoid paying unnecessary expenses.",
+  "response": "Agreed With",
+  "response_status": "Implemented",
+  "status_date": "2026-12-09"
  },
  {
   "title": "Audit Report on the Office of the Special Narcotic Prosecutor's Provision of Language Access Services",
@@ -7381,93 +7431,93 @@
  },
  {
   "title": "Follow-up Audit Report on the Department of Education's Efforts to Maximize Medicaid Reimbursement Claims for Special Education Services",
-  "audit_num": "FN24-058F",
+  "audit_num": "N25Vendor0008/FN24-058F",
   "agency": "Department of Education",
-  "issued": "2026-07-16",
-  "recommendation": "NYCPS should conduct periodic reviews of provider licensure and NPI information for existing employees and establish procedures to promptly correct inaccurate or incomplete provider records in NYCPS systems.",
+  "issued": "2026-07-22",
+  "recommendation": "Conduct periodic reviews of provider licensure and NPI information for existing employees and establish procedures to promptly correct inaccurate or incomplete provider records in NYCPS systems.",
   "response": "Agreed With",
-  "response_status": "Pending",
-  "status_date": "2026-07-22"
+  "response_status": "Implemented",
+  "status_date": "2026-08-27"
  },
  {
   "title": "Follow-up Audit Report on the Department of Education's Efforts to Maximize Medicaid Reimbursement Claims for Special Education Services",
-  "audit_num": "FN24-058F",
+  "audit_num": "N25Vendor0008/FN24-058F",
   "agency": "Department of Education",
-  "issued": "2026-07-16",
-  "recommendation": "NYCPS should continue efforts to obtain parental consent forms, and again, establish monitoring controls, such as sample-based reviews, to monitor compliance.",
+  "issued": "2026-07-22",
+  "recommendation": "Continue efforts to obtain parental consent forms, and again, establish monitoring controls, such as sample-based reviews, to monitor compliance.",
   "response": "Disagreed With",
-  "response_status": "Pending",
-  "status_date": "2026-07-22"
+  "response_status": "Not Implemented",
+  "status_date": "2026-08-27"
  },
  {
   "title": "Follow-up Audit Report on the Department of Education's Efforts to Maximize Medicaid Reimbursement Claims for Special Education Services",
-  "audit_num": "FN24-058F",
+  "audit_num": "N25Vendor0008/FN24-058F",
   "agency": "Department of Education",
-  "issued": "2026-07-16",
-  "recommendation": "NYCPS should develop and implement an interim action plan, with milestones and timelines, to strengthen existing claim validation controls and reduce unclaimed service encounters pending full implementation of MedSys.",
+  "issued": "2026-07-22",
+  "recommendation": "Develop and implement an interim action plan, with milestones and timelines, to strengthen existing claim validation controls and reduce unclaimed service encounters pending full implementation of MedSys.",
   "response": "Partially Agreed With",
-  "response_status": "Pending",
-  "status_date": "2026-07-22"
+  "response_status": "Partially Implemented",
+  "status_date": "2026-08-27"
  },
  {
   "title": "Follow-up Audit Report on the Department of Education's Efforts to Maximize Medicaid Reimbursement Claims for Special Education Services",
-  "audit_num": "FN24-058F",
+  "audit_num": "N25Vendor0008/FN24-058F",
   "agency": "Department of Education",
-  "issued": "2026-07-16",
-  "recommendation": "NYCPS should establish routine monitoring controls, such as sample-based reviews, to ensure that all OT, PT, and ST service encounters are supported by required written orders or referrals prior to submission for Medicaid reimbursement.",
+  "issued": "2026-07-22",
+  "recommendation": "Establish routine monitoring controls, such as sample-based reviews, to ensure that all OT, PT, and ST service encounters are supported by required written orders or referrals prior to submission for Medicaid reimbursement.",
   "response": "Agreed With",
-  "response_status": "Pending",
-  "status_date": "2026-07-22"
+  "response_status": "Implemented",
+  "status_date": "2026-08-27"
  },
  {
   "title": "Follow-up Audit Report on the Department of Education's Efforts to Maximize Medicaid Reimbursement Claims for Special Education Services",
-  "audit_num": "FN24-058F",
+  "audit_num": "N25Vendor0008/FN24-058F",
   "agency": "Department of Education",
-  "issued": "2026-07-16",
-  "recommendation": "NYCPS should perform a cost-benefit analysis to assess the sources of foregone Medicaid reimbursement revenue, determine resources needed to expand claiming, determine whether it is fiscally reasonable to do so, and develop a plan for staged expansion of claiming.",
+  "issued": "2026-07-22",
+  "recommendation": "Perform a cost-benefit analysis to assess the sources of foregone Medicaid reimbursement revenue, determine resources needed to expand claiming, determine whether it is fiscally reasonable to do so, and develop a plan for staged expansion of claiming.",
   "response": "Partially Agreed With",
-  "response_status": "Pending",
-  "status_date": "2026-07-22"
+  "response_status": "Partially Implemented",
+  "status_date": "2026-08-27"
  },
  {
   "title": "Follow-up Audit Report on the Department of Education's Efforts to Maximize Medicaid Reimbursement Claims for Special Education Services",
-  "audit_num": "FN24-058F",
+  "audit_num": "N25Vendor0008/FN24-058F",
   "agency": "Department of Education",
-  "issued": "2026-07-16",
-  "recommendation": "NYCPS should promptly provide information and documents that are necessary for the auditors to complete legally authorized audits, in the interest of ensuring transparency for all New Yorkers.",
+  "issued": "2026-07-22",
+  "recommendation": "Promptly provide information and documents that are necessary for the auditors to complete legally authorized audits, in the interest of ensuring transparency for all New Yorkers.",
   "response": "Partially Agreed With",
-  "response_status": "Pending",
-  "status_date": "2026-07-22"
+  "response_status": "Implemented",
+  "status_date": "2026-08-27"
  },
  {
   "title": "Follow-up Audit Report on the Department of Education's Efforts to Maximize Medicaid Reimbursement Claims for Special Education Services",
-  "audit_num": "FN24-058F",
+  "audit_num": "N25Vendor0008/FN24-058F",
   "agency": "Department of Education",
-  "issued": "2026-07-16",
-  "recommendation": "NYCPS should reassess the feasibility of implementing the recommendations that remain not implemented once the Medicaid claiming team is fully staffed and operational and the new Special Education system has been rolled out.",
+  "issued": "2026-07-22",
+  "recommendation": "Reassess the feasibility of implementing the recommendations that remain not implemented once the Medicaid claiming team is fully staffed and operational and the new Special Education system has been rolled out.",
   "response": "Partially Agreed With",
-  "response_status": "Pending",
-  "status_date": "2026-07-22"
+  "response_status": "Partially Implemented",
+  "status_date": "2026-08-27"
  },
  {
   "title": "Follow-up Audit Report on the Department of Education's Efforts to Maximize Medicaid Reimbursement Claims for Special Education Services",
-  "audit_num": "FN24-058F",
+  "audit_num": "N25Vendor0008/FN24-058F",
   "agency": "Department of Education",
-  "issued": "2026-07-16",
-  "recommendation": "NYCPS should record all service sessions in EasyTrac and SESIS. In relation to the service encounters found not to be recorded during the audit, NYCPS should conduct reviews to determine if services were provided but not recorded or not provided in accordance with IEP mandates. If provided but not recorded, NYCPS should take steps to ensure schools and providers are aware of the problem. If mandated services were not provided, NYCPS should investigate why not and take appropriate action.",
+  "issued": "2026-07-22",
+  "recommendation": "Record all service sessions in EasyTrac and SESIS. For service encounters found not to be recorded, determine whether services were provided but not recorded or were not provided in accordance with students' IEPs. If services were provided but not recorded, take steps to ensure schools and providers are aware of the deficiencies. If mandated services were not provided, investigate the cause and take appropriate corrective action.",
   "response": "Agreed With",
-  "response_status": "Pending",
-  "status_date": "2026-07-22"
+  "response_status": "Implemented",
+  "status_date": "2026-08-27"
  },
  {
   "title": "Follow-up Audit Report on the Department of Education's Efforts to Maximize Medicaid Reimbursement Claims for Special Education Services",
-  "audit_num": "FN24-058F",
+  "audit_num": "N25Vendor0008/FN24-058F",
   "agency": "Department of Education",
-  "issued": "2026-07-16",
-  "recommendation": "NYCPS should take all necessary steps to ensure that Medicaid documentation and claiming requirements are met for all covered services for K-12 and for all eligible preschool-age students and submit Medicaid reimbursement claims for those services where appropriate within the billable window and resubmit correctable claims. This is necessary to maximize Medicaid reimbursement for the City.",
+  "issued": "2026-07-22",
+  "recommendation": "Take all necessary steps to ensure that Medicaid documentation and claiming requirements are met for all covered services provided to K–12 and eligible preschool-age students, and submit Medicaid reimbursement claims for all eligible services within the allowable billing window. Where documentation deficiencies can be corrected, obtain the necessary documentation and submit or resubmit corrected claims as appropriate.",
   "response": "Agreed With",
-  "response_status": "Pending",
-  "status_date": "2026-07-22"
+  "response_status": "Implemented",
+  "status_date": "2026-08-27"
  },
  {
   "title": "Follow-up Audit Report on the Financial and Operating Practices of the 47th Street Business Improvement District",
@@ -7800,16 +7850,6 @@
   "status_date": "2026-08-12"
  },
  {
-  "title": "Mitigation of Delays and Cost Overruns on Capital Construction Projects",
-  "audit_num": "E25Vendor0082/SE23-073A",
-  "agency": "Department of Design and Construction",
-  "issued": "2025-12-26",
-  "recommendation": "Work with City Hall to compel the private utility companies to provide better documentation and engineering of their systems (\"pre-engineering\") during the design phase. Support a permanent or long-term extension of the Joint Bidding Law, which allows City work and utility work to be bid within the same contract.",
-  "response": "Agreed With",
-  "response_status": "Implemented",
-  "status_date": "2026-08-12"
- },
- {
   "title": "Oversight of Prime Vendors' Use of Subcontractors on Health and Human Services Contracts",
   "audit_num": "P25Vendor0089/FP24-061A",
   "agency": "Department of Homeless Services",
@@ -7848,16 +7888,6 @@
   "response": "Partially Agreed With",
   "response_status": "Implemented",
   "status_date": "2026-02-09"
- },
- {
-  "title": "Oversight of Prime Vendors' Use of Subcontractors on Health and Human Services Contracts",
-  "audit_num": "P25Vendor0089/FP24-061A",
-  "agency": "Department of Homeless Services",
-  "issued": "2025-09-25",
-  "recommendation": "Review subcontract agreements for prompt payment stipulations and ensure that prime contractors are paying their subcontractors in accordance with those stipulations.For the sake of transparency and tracking, DSS should establish mechanisms for enforcing the requirement that prime vendors report payments and submit proof of payment to subcontractors in PASSPort (previously PIP). This would allow DSS to better assess whether subcontractors are being paid for the essential services they provide.",
-  "response": "Partially Agreed With",
-  "response_status": "Partially Implemented",
-  "status_date": "2026-05-18"
  },
  {
   "title": "Oversight of Prime Vendors' Use of Subcontractors on Health and Human Services Contracts",
@@ -7902,16 +7932,6 @@
  {
   "title": "Oversight of Prime Vendors' Use of Subcontractors on Health and Human Services Contracts",
   "audit_num": "P25Vendor0089/FP24-061A",
-  "agency": "Department of Social Services",
-  "issued": "2025-09-25",
-  "recommendation": "Review subcontract agreements for prompt payment stipulations and ensure that prime contractors are paying their subcontractors in accordance with those stipulations.For the sake of transparency and tracking, DSS should establish mechanisms for enforcing the requirement that prime vendors report payments and submit proof of payment to subcontractors in PASSPort (previously PIP). This would allow DSS to better assess whether subcontractors are being paid for the essential services they provide.",
-  "response": "Partially Agreed With",
-  "response_status": "Partially Implemented",
-  "status_date": "2026-05-18"
- },
- {
-  "title": "Oversight of Prime Vendors' Use of Subcontractors on Health and Human Services Contracts",
-  "audit_num": "P25Vendor0089/FP24-061A",
   "agency": "Human Resources Administration",
   "issued": "2025-09-25",
   "recommendation": "Continue to increase its use of M/WBE contractors and encourage the agency's prime vendors to increase their use of M/WBE subcontractors in Human Service contracts.",
@@ -7948,16 +7968,6 @@
   "response": "Partially Agreed With",
   "response_status": "Implemented",
   "status_date": "2026-02-09"
- },
- {
-  "title": "Oversight of Prime Vendors' Use of Subcontractors on Health and Human Services Contracts",
-  "audit_num": "P25Vendor0089/FP24-061A",
-  "agency": "Human Resources Administration",
-  "issued": "2025-09-25",
-  "recommendation": "Review subcontract agreements for prompt payment stipulations and ensure that prime contractors are paying their subcontractors in accordance with those stipulations.For the sake of transparency and tracking, DSS should establish mechanisms for enforcing the requirement that prime vendors report payments and submit proof of payment to subcontractors in PASSPort (previously PIP). This would allow DSS to better assess whether subcontractors are being paid for the essential services they provide.",
-  "response": "Partially Agreed With",
-  "response_status": "Partially Implemented",
-  "status_date": "2026-05-18"
  },
  {
   "title": "Overview of Access to Services Provided by Department of Homeless Services",
@@ -8094,10 +8104,50 @@
   "audit_num": "P25Vendor0088/FP24-068A",
   "agency": "Department of Health and Mental Hygiene",
   "issued": "2025-09-25",
+  "recommendation": "Consider increasing its use of M/WBE contractors and continue to encourage the agency's prime vendors to increase their use of M/WBE subcontractors.",
+  "response": "Disagreed With",
+  "response_status": "Implemented",
+  "status_date": "2026-03-03"
+ },
+ {
+  "title": "Prime Vendors' Use of Subcontractors on HHS Contracts",
+  "audit_num": "P25Vendor0088/FP24-068A",
+  "agency": "Department of Health and Mental Hygiene",
+  "issued": "2025-09-25",
   "recommendation": "Document the process of vetting and conducting background checks of proposed subcontractors.",
   "response": "Disagreed With",
   "response_status": "Implemented",
   "status_date": "2026-03-18"
+ },
+ {
+  "title": "Prime Vendors' Use of Subcontractors on HHS Contracts",
+  "audit_num": "P25Vendor0088/FP24-068A",
+  "agency": "Department of Health and Mental Hygiene",
+  "issued": "2025-09-25",
+  "recommendation": "Document the process of vetting and conducting background checks of proposed subcontractors.Ensure that competitive bidding is conducted by prime vendors when selecting subcontractors.",
+  "response": "Agreed With",
+  "response_status": "Implemented",
+  "status_date": "2026-03-03"
+ },
+ {
+  "title": "Prime Vendors' Use of Subcontractors on HHS Contracts",
+  "audit_num": "P25Vendor0088/FP24-068A",
+  "agency": "Department of Health and Mental Hygiene",
+  "issued": "2025-09-25",
+  "recommendation": "Ensure that payments on contracts for subcontracting expenses are for vendors that have been approved by DOHMH to be subcontractors on those contracts.Prevent payments to unapproved subcontractors by carefully reviewing HHS invoices submitted by the primes. Continue to periodically review prime vendors' general ledgers and request and review subcontractors' agreements and invoices.To prevent payments to primes for unapproved subcontractors, DOHMH should carefully review information entered into the system and ensure that the subcontractors are approved and paid under the correct contract numbers and correct classifications.",
+  "response": "Agreed With",
+  "response_status": "Implemented",
+  "status_date": "2026-03-18"
+ },
+ {
+  "title": "Prime Vendors' Use of Subcontractors on HHS Contracts",
+  "audit_num": "P25Vendor0088/FP24-068A",
+  "agency": "Department of Health and Mental Hygiene",
+  "issued": "2025-09-25",
+  "recommendation": "Ensure that prime vendors are submitting subcontractors' information including sub agreements and payment information as required in PASSPort (previously PIP and HHS systems).It is crucial that DOHMH exercises better oversight over prime vendors' documentation of their subcontractors. DOHMH should ensure that prime vendors update the system and inform the agency of any changes in a timely manner, as required, especially when dealing with populations that depend on the services provided by the subcontractors. A key component of oversight is monitoring services provided—specifically, who is providing these services and whether any changes are made.",
+  "response": "Agreed With",
+  "response_status": "Implemented",
+  "status_date": "2026-03-03"
  },
  {
   "title": "Prime Vendors' Use of Subcontractors on HHS Contracts",
@@ -8110,6 +8160,26 @@
   "status_date": "2026-03-03"
  },
  {
+  "title": "Prime Vendors' Use of Subcontractors on HHS Contracts",
+  "audit_num": "P25Vendor0088/FP24-068A",
+  "agency": "Department of Health and Mental Hygiene",
+  "issued": "2025-09-25",
+  "recommendation": "Not applicable",
+  "response": "Agreed With",
+  "response_status": "Implemented",
+  "status_date": "2026-03-18"
+ },
+ {
+  "title": "Prime Vendors' Use of Subcontractors on HHS Contracts",
+  "audit_num": "P25Vendor0088/FP24-068A",
+  "agency": "Department of Health and Mental Hygiene",
+  "issued": "2025-09-25",
+  "recommendation": "Review sub agreements and ensure that prime contractors are providing prompt payments to its subcontractors.",
+  "response": "Agreed With",
+  "response_status": "Implemented",
+  "status_date": "2026-03-18"
+ },
+ {
   "title": "Review of City Agencies' Compliance with Terms and Conditions of Award Method 72",
   "audit_num": "FP24-078S",
   "agency": "Board of Elections",
@@ -8550,74 +8620,54 @@
   "status_date": "2025-02-18"
  },
  {
-  "title": "Review of Mayor's Office for People with Disabilities (MOPD) ATWORK Program",
-  "audit_num": "ME25-079S",
+  "title": "Review of Mayor's Office for People with Disabilities ATWORK Program",
+  "audit_num": "E25PAR10037/ME25-079S",
   "agency": "Mayor's Office",
-  "issued": "2026-04-08",
-  "recommendation": "MOPD should analyze skills gaps between job opportunities and job seeker skills and develop a strategy for addressing them.",
+  "issued": "2026-07-29",
+  "recommendation": "Conduct annual surveys of participants to assess success from their perspectives.",
   "response": "Agreed With",
-  "response_status": "Pending",
-  "status_date": "2026-07-29"
+  "response_status": "Implemented",
+  "status_date": "2026-08-27"
  },
  {
-  "title": "Review of Mayor's Office for People with Disabilities (MOPD) ATWORK Program",
-  "audit_num": "ME25-079S",
+  "title": "Review of Mayor's Office for People with Disabilities ATWORK Program",
+  "audit_num": "E25PAR10037/ME25-079S",
   "agency": "Mayor's Office",
-  "issued": "2026-04-08",
-  "recommendation": "MOPD should conduct annual surveys of participants to assess success from their perspectives.",
+  "issued": "2026-07-29",
+  "recommendation": "Increase Spanish language outreach to relevant job seekers.",
   "response": "Agreed With",
   "response_status": "Pending",
-  "status_date": "2026-07-29"
+  "status_date": "2026-08-27"
  },
  {
-  "title": "Review of Mayor's Office for People with Disabilities (MOPD) ATWORK Program",
-  "audit_num": "ME25-079S",
+  "title": "Review of Mayor's Office for People with Disabilities ATWORK Program",
+  "audit_num": "E25PAR10037/ME25-079S",
   "agency": "Mayor's Office",
-  "issued": "2026-04-08",
-  "recommendation": "MOPD should ensure that the newly adopted Worksource1 database captures key performance indicators to evaluate the effectiveness of the program.",
+  "issued": "2026-07-29",
+  "recommendation": "Minimize any misunderstanding between job seekers' expectations and program services by adding the following statement to the Job Seeker acknowledgment form: \"I understand that interviews with prospective employers and/or employment are not guaranteed.\"",
   "response": "Agreed With",
   "response_status": "Pending",
-  "status_date": "2026-07-29"
+  "status_date": "2026-08-26"
  },
  {
-  "title": "Review of Mayor's Office for People with Disabilities (MOPD) ATWORK Program",
-  "audit_num": "ME25-079S",
+  "title": "Review of Mayor's Office for People with Disabilities ATWORK Program",
+  "audit_num": "E25PAR10037/ME25-079S",
   "agency": "Mayor's Office",
-  "issued": "2026-04-08",
-  "recommendation": "MOPD should increase Spanish language outreach to relevant job seekers.",
+  "issued": "2026-07-29",
+  "recommendation": "Work with other city agencies and employer partners to effectively reduce identified barriers to employment for job seekers with disabilities.",
   "response": "Agreed With",
   "response_status": "Pending",
-  "status_date": "2026-07-29"
+  "status_date": "2026-08-27"
  },
  {
-  "title": "Review of Mayor's Office for People with Disabilities (MOPD) ATWORK Program",
-  "audit_num": "ME25-079S",
+  "title": "Review of Mayor's Office for People with Disabilities ATWORK Program",
+  "audit_num": "E25PAR10037/ME25-079S",
   "agency": "Mayor's Office",
-  "issued": "2026-04-08",
-  "recommendation": "MOPD should minimize any misunderstanding between job seekers’ expectations and program services by adding the following statement to the Job Seeker Acknowledgement form: “I understand that interviews with prospective employers and/or employment are not guaranteed.”",
+  "issued": "2026-07-29",
+  "recommendation": "Work with the City Council to obtain additional funding to enhance the effectiveness of the ATWORK program and provide additional services to meet the needs of job seekers with disabilities.",
   "response": "Agreed With",
-  "response_status": "Pending",
-  "status_date": "2026-07-29"
- },
- {
-  "title": "Review of Mayor's Office for People with Disabilities (MOPD) ATWORK Program",
-  "audit_num": "ME25-079S",
-  "agency": "Mayor's Office",
-  "issued": "2026-04-08",
-  "recommendation": "MOPD should work with other city agencies and employer partners to effectively reduce identified barriers to employment for job seekers with disabilities.",
-  "response": "Agreed With",
-  "response_status": "Pending",
-  "status_date": "2026-07-29"
- },
- {
-  "title": "Review of Mayor's Office for People with Disabilities (MOPD) ATWORK Program",
-  "audit_num": "ME25-079S",
-  "agency": "Mayor's Office",
-  "issued": "2026-04-08",
-  "recommendation": "MOPD should work with the City Council to obtain additional funding to enhance the effectiveness of the ATWORK program and provide additional services to meet the needs of job seekers with disabilities.",
-  "response": "Agreed With",
-  "response_status": "Pending",
-  "status_date": "2026-07-29"
+  "response_status": "Implemented",
+  "status_date": "2026-08-27"
  },
  {
   "title": "Review of New York City Housing Authority's Calculation on Rent Increment on Public Housing Tenants Reside at the Red Hood Houses",

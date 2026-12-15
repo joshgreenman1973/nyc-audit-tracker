@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-08",
+ "generated": "2026-12-15",
  "cutoff": "2025-01-01",
  "audits": [
   {
@@ -2123,54 +2123,6 @@
    ],
    "is_followup": false,
    "compliance_note": "",
-   "rec_statuses": [
-    {
-     "n": null,
-     "status": "Pending",
-     "status_date": "2026-07-29",
-     "agency_response": "Agreed With"
-    },
-    {
-     "n": null,
-     "status": "Pending",
-     "status_date": "2026-07-29",
-     "agency_response": "Agreed With"
-    },
-    {
-     "n": null,
-     "status": "Pending",
-     "status_date": "2026-07-29",
-     "agency_response": "Agreed With"
-    },
-    {
-     "n": null,
-     "status": "Pending",
-     "status_date": "2026-07-29",
-     "agency_response": "Agreed With"
-    },
-    {
-     "n": null,
-     "status": "Pending",
-     "status_date": "2026-07-29",
-     "agency_response": "Agreed With"
-    },
-    {
-     "n": null,
-     "status": "Pending",
-     "status_date": "2026-07-29",
-     "agency_response": "Agreed With"
-    },
-    {
-     "n": null,
-     "status": "Pending",
-     "status_date": "2026-07-29",
-     "agency_response": "Agreed With"
-    }
-   ],
-   "status_tally": {
-    "Pending": 7
-   },
-   "status_as_of": "2026-07-29",
    "rec_display": [
     {
      "n": 1,
@@ -14840,14 +14792,14 @@
     },
     {
      "n": null,
-     "status": "Pending",
-     "status_date": "2026-02-03",
+     "status": "Implemented",
+     "status_date": "2026-12-07",
      "agency_response": "Agreed With"
     },
     {
      "n": null,
-     "status": "Pending",
-     "status_date": "2026-02-03",
+     "status": "Implemented",
+     "status_date": "2026-12-07",
      "agency_response": "Agreed With"
     },
     {
@@ -14882,11 +14834,11 @@
     }
    ],
    "status_tally": {
-    "Implemented": 5,
+    "Implemented": 7,
     "Not Implemented": 1,
-    "Pending": 4
+    "Pending": 2
    },
-   "status_as_of": "2026-02-03",
+   "status_as_of": "2026-12-07",
    "rec_display": [
     {
      "n": 1,
@@ -16586,6 +16538,55 @@
    ],
    "is_followup": false,
    "compliance_note": "",
+   "rec_statuses": [
+    {
+     "n": null,
+     "status": "Implemented",
+     "status_date": "2025-12-02",
+     "agency_response": "Partially Agreed With"
+    },
+    {
+     "n": null,
+     "status": "Not Implemented",
+     "status_date": "2025-12-02",
+     "agency_response": "Disagreed With"
+    },
+    {
+     "n": null,
+     "status": "Not Implemented",
+     "status_date": "2025-12-02",
+     "agency_response": "Disagreed With"
+    },
+    {
+     "n": null,
+     "status": "Implemented",
+     "status_date": "2025-12-02",
+     "agency_response": "Agreed With"
+    },
+    {
+     "n": null,
+     "status": "Implemented",
+     "status_date": "2026-12-09",
+     "agency_response": "Agreed With"
+    },
+    {
+     "n": null,
+     "status": "Not Implemented",
+     "status_date": "2025-12-02",
+     "agency_response": "Disagreed With"
+    },
+    {
+     "n": null,
+     "status": "Implemented",
+     "status_date": "2026-12-09",
+     "agency_response": "Agreed With"
+    }
+   ],
+   "status_tally": {
+    "Implemented": 4,
+    "Not Implemented": 3
+   },
+   "status_as_of": "2026-12-09",
    "rec_display": [
     {
      "n": 1,
