@@ -108,5 +108,15 @@
     "reason": "The report is about New York State elections and its seven recommendations are addressed to Albany (the state legislature, the governor and the State Board of Elections), not to New York City government.",
     "model": "claude-sonnet-5-5",
     "date": "2026-12-02"
+  },
+  {
+    "title": "Slipping Into and Out of Arrears: The Dynamics of Arrears Spells in Subsidized Housing",
+    "url": "https://www.furmancenter.org/publication/lihtc-rent-arrears-deep-rental-subsidies-tenant-protections/",
+    "publisher": "furman",
+    "issued": "2026-12-10",
+    "decision": "no_recommendations",
+    "reason": "The paper is an empirical study of rent arrears in a multi-state affordable housing portfolio and makes no formal recommendations, only a call for future work to test whether patterns hold more broadly, and none are addressed to New York City government.",
+    "model": "claude-sonnet-5-5",
+    "date": "2026-12-16"
   }
 ]

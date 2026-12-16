@@ -1,4 +1,4 @@
-# Outside reports needing review (2026-12-02)
+# Outside reports needing review (2026-12-16)
 
 ## Crawl failures
 These publishers could not be crawled this run, so their new reports (if any) are missing from the list below:
@@ -6,9 +6,11 @@ These publishers could not be crawled this run, so their new reports (if any) ar
 - fpi: zero qualifying items since 2025-01-01
 - cnycaffairs: HTTPError HTTP Error 404: Not Found
 
-11 candidate reports published since 2026-03-30 are not yet summarized or ruled out:
+12 candidate reports published since 2026-03-30 are not yet summarized or ruled out:
 
-## NYU Furman Center (7)
+## NYU Furman Center (8)
+- 2026-12-10 [Slipping Into and Out of Arrears: The Dynamics of Arrears Spells in Subsidized Housing](https://www.furmancenter.org/publication/lihtc-rent-arrears-deep-rental-subsidies-tenant-protections/)
+  - automated triage suggests ruling out (no recommendations): The paper is an empirical study of rent arrears in a multi-state affordable housing portfolio and makes no formal recommendations, only a call for future work to test whether patterns hold more broadly, and none are addressed to New York City government. To confirm, move the entry from data/outside_triage.json to data/outside_no_recs.json.
 - 2026-11-17 [How Accident-Prone Is America’s Housing Finance System? The Unnoticed Erosion of Stability Since 2022 (Part 2 of 2)](https://www.furmancenter.org/publication/us-housing-finance-system-stability-part-2/)
   - automated triage suggests ruling out (not nyc government): The report examines the stability of the U.S. housing finance system and directs its recommendations to federal bodies such as the Financial Stability Oversight Council, Treasury and the Federal Reserve, not to New York City government. To confirm, move the entry from data/outside_triage.json to data/outside_no_recs.json.
 - 2026-11-09 [Built to Last: Designing a Financially Sustainable, Long-Term Operating Model to Maintain the Nation’s Aging Housing Stock](https://www.furmancenter.org/publication/operational-sustainability-aging-housing-stock/)
