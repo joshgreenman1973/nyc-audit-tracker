@@ -12,6 +12,7 @@ Fails loud on empty or malformed responses.
 """
 import json
 import sys
+import time
 import urllib.request
 from datetime import datetime, timezone
 from pathlib import Path
@@ -51,7 +52,17 @@ def query():
         data=json.dumps(body).encode(),
         headers={"X-PowerBI-ResourceKey": KEY, "Content-Type": "application/json",
                  "User-Agent": "Mozilla/5.0 (audit-tracker)"})
-    return json.loads(urllib.request.urlopen(req, timeout=120).read())
+    # The Power BI endpoint answers in a couple of seconds but occasionally
+    # hangs a connection; retry a few times, then fail loud.
+    last = None
+    for attempt in range(1, 5):
+        try:
+            return json.loads(urllib.request.urlopen(req, timeout=60).read())
+        except (TimeoutError, OSError) as e:
+            last = e
+            print(f"attempt {attempt} failed: {e!r}", file=sys.stderr)
+            time.sleep(15 * attempt)
+    raise last
 
 
 def decode(d):
