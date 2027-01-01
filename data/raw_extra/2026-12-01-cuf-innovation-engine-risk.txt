@@ -1,0 +1,1476 @@
+===== SOURCE: landing page =====
+Innovative Ideas. Independent Policy.
+•
+Home
+•
+About
+•
+Research
+•
+Events
+•
+Press
+•
+Impact
+•
+Support
+•
+Contact
+Report
+- December 2026
+New York City’s Innovation Engine At Risk
+Few cities have more to lose from the White House's attacks on science than New York. This report documents the critical role of academic research institutions to NYC's economy and shows that the basic research that underpins so many of New York’s breakthroughs in science and technology now faces an unprecedented threat.
+by Alejandra Díaz-Pizarro
+Tags:
+innovation economy
+federal policy
+science research
+higher education
+• Read the full report here.
+• Read the report's recommendations here.
+F ew cities have more to lose from the White House's attacks on science than New York. Since taking office, the second Trump administration has proposed slashing the budgets of federal science agencies, canceled or frozen grants to major research institutions, and curtailed how research funds can be spent. These policies have destabilized science research nationwide, but the threat looms especially large in New York City.
+No other American city can match New York’s concentration of top-flight academic institutions for scientific research—from Columbia University, New York University (NYU), and The Rockefeller University to the Sloan Kettering Institute and CUNY’s Advanced Science Research Center. While often overshadowed by Wall Street and other high-profile economic sectors, the city’s academic research institutions play a huge—and growing—role in New York’s economy.
+These institutions inject billions of dollars into New York’s economy each year and attract some of the world’s foremost scientific talent to the five boroughs—at a time when the city’s greatest economic asset is arguably its unmatched talent pool. They are also the foundation for the city’s large and growing life sciences sector and other key parts of the city’s innovation economy. Equally important, the discoveries made in the city’s academic labs have sparked dozens of scientific and technological breakthroughs in recent years, seeding a wave of high-growth start-ups and fueling New York’s emergence as a global innovation hub.
+The value of New York’s research institutions is sometimes clear to the public and policymakers when a scientist makes a breakthrough cancer discovery, a technology discovered in an academic lab is licensed to a pharmaceutical company for tens of millions of dollars, or a scientist founds a high-profile start-up to develop their discovery. But far less understood is that these eventual breakthroughs, investments, and start-up formations only happen after years, and sometimes decades, of far less glamorous research that takes place in academic labs.
+This “basic research” is the foundation for so many of the cutting-edge advances in science and technology that occur in New York. But it is now facing a generational threat.
+Basic research relies on federal dollars: in 2024, Columbia University spent $1.44 billion in research expenditures, with nearly three-quarters of that amount—74.3 percent, or $1.07 billion—coming from federal grants. Citywide, federal funding accounted for 62.6 percent of the $4.9 billion spent on research by colleges and universities in 2023. 1
+The damage is already considerable. In the first 14 months of the Trump administration, the city’s academic institutions saw 1,262 scientific research grants disrupted. Though most have been restored or unfrozen, 102 grants remain terminated as of March 2026, for a loss of $108.7 million. 2 Even more concerning, there has been a significant decline in overall federal dollars flowing into the city. In 2025, new federal grants to New York City’s academic research institutions totaled $566 million—their lowest level since 2006, and the first time since that year that this total was not in the billions. Indeed, last year’s tally was about half of the $1.12 billion in new federal research grants that the city’s institutions received the previous year (2024), and a third of the average total for new grants over the past decade ($1.9 billion). 3
+In addition to hindering innovation, federal cuts are shrinking the city’s science, technology, engineering, and mathematics (STEM) workforce. Already, universities have slashed their doctoral programs in response to funding uncertainty. At one of the city’s leading engineering schools, officials say that its 2025 doctoral class was 25 to 30 percent smaller than the previous year’s cohort. Just as troubling, several researchers have left New York City—and the United States—to continue their work in less uncertain environments, depriving the city of the world-class talent it has worked so hard to attract and cultivate.
+In recent decades, city and state leaders have bet big on tech, life sciences, and other emerging fields in the innovation economy, recognizing that these industries have become among the most reliable sources of new high-wage jobs nationally—and that New York is uniquely positioned to capture a large share of that growth. Indeed, these industries have become powerful engines of New York City’s economy, helping transform the city into a global tech hub and attracting billions of dollars in investment from companies like Google, Meta, and Amazon, eager to tap into its extraordinary talent pool. But New York will not be able to fully harness its vast potential in the innovation economy without the basic research that underpins it. And the seismic retreat from federal investment in scientific research could significantly weaken this economic engine for decades to come.
+City and state policymakers, along with economic development leaders, will need to respond to this massive new economic threat. Although local leaders do not have the resources to fully restore lost federal funding, there are steps they can and should take to help strengthen the city’s academic research institutions. This report outlines some of those options—from establishing a $1 billion state fund for basic research to expanding public-private research partnerships and providing emergency support to retain top scientific talent. At the same time, just as city leaders have been highly vocal in opposing federal proposals on immigration, Medicaid, and cash assistance, they should make their voices heard in opposition to the Trump administration’s attacks on basic science research.
+From its first weeks in office, the Trump administration has launched a dizzying array of attacks on cities, from gutting social services to clawing back funding for major infrastructure projects. But to date, there has been very little focus on another federal action that could dramatically impact New York’s future: massive cuts to federal support for science research, compounded by policies and executive orders that severely restrict the reach of what funding remains. Especially concerning is a proposed new rule from the White House Office of Management and Budget (OMB), originally set to take effect on October 1, 2026, but now delayed until mid-March of 2027, that would give political appointees overarching control over federal grants.
+These cuts stand to do substantial damage to the New York City metro area, which has 23 universities and other institutions classified as R1 or R2—the highest levels of research activity—more than any other metro area in the country. Los Angeles, in second place, has 13; Boston–Cambridge, in third, has 10. 4 Each year, through these institutions, the city receives billions of dollars from the federal government’s scientific research agencies, including the National Institutes of Health (NIH), the National Science Foundation (NSF), and the research arms of the Departments of Energy and Defense.
+By and large, these grants support basic research—the kind of fundamental scientific inquiry that takes place in academic labs to advance our understanding of how the world works. The aim of basic research is to advance scientific understanding, rather than meet technological, medical, or commercial goals. But the applied arm of science, which delivers improvements to the ways we live, could not exist without basic research before it.
+“Basic scientific research underpins the success of New York’s economy,” says Kevin Ryan, one of the city’s leading tech entrepreneurs and investors, and the founder and CEO of venture capital firm AlleyCorp. “Any cuts to these programs simply reduce the growth and success of our economy over the next 20 years.”
+This report, supported by a grant from the Simons Foundation and Tech:NYC, sheds light on the importance of basic research for New York’s economy, and on the threats the city faces if the federal funding that supports this research is reduced or eliminated. Alongside interviews with top scientists and research officials in the city, the Center for an Urban Future analyzed data on federal spending and awards, universities’ research expenditures, and reported grant cancellations.
+Beyond the immediate impacts, cuts to science research funding stand to disrupt New York’s innovation landscape long after the end of the Trump administration. Grants today enable research that will power the breakthroughs of tomorrow.
+“At its core, all innovations find their roots in basic scientific research,” says Juan de Pablo, Anne and Joel Ehrenkranz executive vice president for global science and technology at NYU and executive dean of the Tandon School of Engineering. “Computers as we know them today were born from initial research that sat dormant for decades until the materials that made the transistor possible were discovered. Early research in mathematics, computer science, and cryptography led to the modern cybersecurity protecting our vital infrastructure and your identity. Electromagnetism, signal processing, and wave propagation research enabled the wireless communication each of us takes for granted daily. Basic understanding of the way cells function, DNA, and the immune system led to current successful treatments for cancer.”
+“That research relies on funding at a scale that only the federal government can provide,” de Pablo adds. “Municipalities, states, foundations, and the private sector all play critical roles in supporting discovery and innovation, but federal agency grants remain the lifeblood of academic research, providing the continuity and long-term investment needed to pursue ambitious ideas into treatments, technologies, and other necessities we rely on every day.”
+Indeed, the most transformative innovations are all built on basic research. Today’s powerful artificial intelligence (AI) tools are founded on neural networks research from 40 years ago. CRISPR gene editing technology emerged from studying the immune systems of bacteria in yogurt cultures. And today’s blockbuster GLP-1 drugs can trace part of their origins to basic research on Gila monster saliva, which helped produce the first medication in this revolutionary class.
+“We’re pushing all these new innovations and new technologies and all these things that people want, and yet people often don’t make the connection that we get these things from [science that] starts with basic research,” says Scott Banta, chair of the department of chemical engineering at Columbia University and co-founder of the sustainable copper extraction start-up Still Bright.
+The same is true for revolutionary cures and treatments. “If you want the next breakthrough discovery, that high-risk innovation is not coming from pharma. It’s going to come from an academic lab, through public funding,” says Shruti Naik, professor of immunology and immunotherapy at Mount Sinai’s Icahn School of Medicine.
+In addition to driving scientific innovation, basic research helps spawn new companies, known as spinouts, that commercialize discoveries emerging from university labs and fuel growth in the city’s innovation economy. In 2024, New York City institutions launched 43 start-ups, second only to Boston–Cambridge (88) and ahead of the Bay Area (36) and Los Angeles (29). 5
+This could not happen without basic research. “When you’re talking about a spinout, you’re talking about the tail end of what started as a basic research project,” says Jeannette Wing, executive vice president for research at Columbia University.
+From lab to start-up, federal dollars are unmatched as a source of research funding. With years- or decades-long timelines, federal funding offers patient capital for the most ambitious research, whereas private or industry grants are shorter or more targeted. It also covers most of the indirect costs of research, like electricity or waste disposal, so scientists can concentrate their grant money on advancing research. And no other source of funding—neither industry, philanthropy, nor city or state—can match the sheer scale of federal dollars.
+But that crucial support is now in jeopardy. The White House has repeatedly proposed slashing the budget of federal science agencies, like the NSF and NASA. While Congress has managed to keep these agencies’ allocations at roughly the same level, political considerations are increasingly shaping the grant review process, and there is no guarantee that the money will flow even if allotted. The distribution of grants is also changing to favor a few big projects over multiple smaller ones, leaving many scientists in the lurch. And there have been proposals to reduce the rate of overhead costs covered by the federal government, which could squeeze universities’ research budgets further.
+These threats have emerged in a remarkably short time, but their consequences could be felt for decades, given the long timelines required to conduct basic research and translate scientific discoveries into new technologies and therapies.
+“It took me 10 years to build this program—it could be broken down in a week [if federal cuts go through],” says Gordana Vunjak-Novakovic, a biomedical engineer at Columbia University, who built one of the world’s leading programs in tissue engineering and spun out four New York-based companies to turn their discoveries into clinical applications. “And if you stop working, it would take me probably longer than 10 years to restart.”
+Without federal dollars for basic research, New York City research institutions will produce fewer innovations in science, technology, and medicine. They will also train fewer scientists: amid the uncertainty, universities are admitting fewer PhD students, and some researchers are opting to leave the city and the country.
+Amid this challenging backdrop, city and state policymakers would be wise to identify local policies and investments that help protect the city against damaging changes to federal funding for basic research and bolster New York’s scientific research institutions.
+Read the full PDF of the report here .
+6 Ideas for How New York City and State Can Protect Scientific Research and Strengthen NYC's Innovation Economy
+1. Invest $1 billion in a New York Discovery Initiative to strengthen basic scientific research.
+There is no match for federal funding in supporting basic research. But given the outsized importance of basic research to New York’s economy and talent pipeline, state leaders should take steps to fill a portion of the gap left by federal cuts. Governor Kathy Hochul and the State Legislature should establish a New York Discovery Initiative, committing at least $1 billion over five years to support foundational scientific research at universities and research institutions statewide. Unlike most existing state investments in science and technology, which focus on specific industries or commercial applications, this initiative should primarily support investigator-led basic research across scientific disciplines, from biomedicine and engineering to physics and computer science. Funding should be awarded through independent, competitive peer review, with dedicated support for promising early-career scientists and research projects threatened by federal cuts.
+New York could build on the example of California and Texas, which have made major long-term investments in scientific research, and Massachusetts, where Governor Maura Healey proposed a $400 million initiative to sustain research and retain scientific talent amid federal funding uncertainty. New York has already demonstrated its capacity for ambitious research investments through Empire AI, a public-private initiative backed by more than $500 million. But the state has no comparably ambitious program dedicated to fundamental scientific discovery across disciplines. The proposed Empire Biomedical Research Institute is another promising effort worthy of consideration. A broader Discovery Initiative would help ensure that New York continues generating the scientific breakthroughs that fuel new industries, lifesaving treatments, and long-term economic growth.
+2. Launch a $100 million global competition to co-invest in NYC’s next generation of scientific research hubs.
+New York City’s extraordinary concentration of research institutions is among its greatest economic assets, but the specialized equipment and facilities needed to conduct cutting-edge science are increasingly expensive. At a time of mounting pressure on university research budgets, NYCEDC should launch a $100 million competition to co-invest in major new scientific research facilities and initiatives. The program should build on the city’s recent $45 million commitment to Gotham Foundry and its $29.2 million commitment to NYU’s new Quantum Fabrication Facility, which is leveraging $255 million from NYU. These projects demonstrate how targeted city investments can attract much larger institutional commitments while building research capabilities that would otherwise be difficult to finance.
+Modeled in part on the international competition that led to Cornell Tech, NYCEDC should invite universities, research institutions, and their partners from New York and around the world to propose ambitious projects that would substantially strengthen the city’s capacity for basic scientific research. Proposals might include shared laboratories equipped with sophisticated instruments too costly for individual institutions to finance, multidisciplinary research centers bringing together scientists from different institutions, or specialized facilities enabling experiments currently beyond researchers’ reach. Priority should go to projects that leverage substantial outside investment, expand access to cutting-edge research capabilities—including for CUNY researchers—and demonstrate how city funding would enable research that might otherwise not take place. Building on the recent NYU agreement, NYCEDC should also consider negotiating a public share of potential commercial returns from city-funded research assets, so that New Yorkers can share in the financial upside when publicly supported discoveries lead to successful new technologies in the future.
+3. Keep promising scientists and research teams in NYC with targeted bridge funding.
+Federal funding cuts are forcing New York’s universities to shrink doctoral programs, eliminate research positions, and scale back promising scientific work. Once laboratories lose specialized researchers or disband entire teams, restoring their capacity can take years. NYCEDC should partner with leading research institutions and philanthropies to establish a targeted research continuity initiative that helps retain scientists and research teams at immediate risk of leaving New York or abandoning their work. Rather than attempting to replace federal research funding broadly, the initiative should concentrate on preserving exceptional scientific talent and research capabilities that could otherwise be permanently lost.
+The program could provide 12- to 24-month bridge grants to support promising early-career faculty, postdoctoral researchers, and essential laboratory personnel whose federally funded projects have been interrupted or terminated. Universities seeking support should demonstrate the scientific value of the threatened research, a credible plan for securing longer-term funding, and a commitment to share the cost. NYCEDC should seek philanthropic matching contributions and prioritize projects where relatively modest investments could prevent the loss of years of accumulated research capacity. This targeted approach would complement a statewide Discovery Initiative while addressing the immediate danger that New York will lose scientists and research teams that are extraordinarily difficult to replace.
+4. Bring industry and universities together to unlock new funding for basic research.
+At a time of declining federal support, New York’s universities and research institutions should do more to attract private investment in scientific research. Although industry funding cannot replace the federal government’s support for basic science, companies can help finance longer-term, foundational research when multiple firms share an interest in overcoming the same scientific or technological challenges. NYCEDC should work with universities and major employers to establish industry-supported research consortia that pool corporate funding for research conducted across multiple academic institutions.
+A promising model is the National Science Foundation’s Industry–University Cooperative Research Centers program, which brings together companies and university researchers to conduct fundamental, precompetitive research in areas of shared interest. Participating companies pay membership fees to support a common research agenda, allowing them to share the costs and benefits of scientific discovery. NYCEDC should help establish similar partnerships in fields where New York has significant research strengths and potential industry sponsors, such as advanced materials, biomedical technologies, artificial intelligence, and quantum science. The city could help recruit corporate partners, provide modest start-up support, and work with participating universities to simplify sponsored-research agreements and establish clearer intellectual-property arrangements. These partnerships could unlock additional private investment in academic research while preserving opportunities for open publication and scientific collaboration.
+5. Open up NYC’s cutting-edge research equipment to more scientists.
+Cutting-edge scientific research often depends on specialized instruments and laboratory facilities that are extremely costly to acquire, maintain, and operate. Although many New York institutions already make these resources available to outside researchers, access can remain expensive or difficult for scientists with limited funding—especially those facing budget cuts due to federal funding declines. NYCEDC should partner with CUNY and the city’s major research institutions to make better use of existing scientific infrastructure, lowering the cost of research and expanding access to sophisticated equipment across institutional boundaries.
+CUNY’s Advanced Science Research Center offers a useful starting point: its nanofabrication facility already provides outside access and small seed grants to help researchers generate preliminary findings needed to compete for larger research awards. Building on New York Bio Connect, the statewide research facilities directory developed with NYCEDC’s support, the city should launch a two-year pilot offering competitive research access vouchers of up to $15,000 to cover equipment time, sample processing, and technical assistance at participating facilities. The program should prioritize early-career scientists, researchers at less-resourced institutions, and projects disrupted by federal funding cuts. Participating universities would agree to transparent pricing and streamlined access for outside researchers, while NYCEDC would track whether the vouchers enabled new experiments, publications, and competitive grant applications.
+6. Mobilize New York’s business and political leaders to defend federal science funding.
+City and state investments can help protect New York’s research institutions, but they cannot come close to replacing the federal dollars that sustain scientific discovery. Mayor Zohran Mamdani, Governor Hochul, and New York’s congressional delegation should make protecting federal science funding a much more prominent economic priority. Just as city and state leaders have forcefully opposed federal actions affecting immigration, social services, and major infrastructure investments, they should speak out against policies that threaten the scientific research underpinning New York’s innovation economy. Mayor Mamdani should leverage his working relationship with President Trump to press for the restoration of disrupted research funding, while state and congressional leaders should defend federal science appropriations, merit-based grantmaking, and funding for universities’ research costs.
+To turn that commitment into action, Governor Hochul and Mayor Mamdani should help catalyze a business-led campaign to defend federal research funding and support that effort through Empire State Development and NYCEDC. New York’s leaders should encourage the Partnership for New York City, Tech:NYC, NewYorkBIO, and major employers in health care, finance, and other sectors to establish a strong New York City presence within the national Business for Federal Research Funding Coalition. Spearheaded by the Greater Boston Chamber of Commerce, the coalition has already organized business delegations to Washington to advocate for federal science funding. With support from city and state government, New York’s business leaders should work with leading research institutions, philanthropic foundations, and civic groups to document how threatened federal grants affect private-sector jobs, local suppliers, emerging companies, and the scientific talent pipeline—and use that evidence to continue building a strong economic case for restoring and protecting federal research funding.
+Endnotes
+• Center for an Urban Future analysis of the National Science Foundation’s Higher Education Research and Development (HERD) survey.
+• Center for an Urban Future analysis of Grant Witness data.
+• Center for an Urban Future analysis of data from the U.S. Department of the Treasury’s USAspending.gov public database.
+• Center for an Urban Future analysis of R1 and R2 Carnegie Classification data on IPEDS. In the Carnegie Classification, R1 designates universities with “very high spending and doctorate production,” which, in a single year, spend at least $50 million on research and development and award at least 70 research doctorates. R2 designates universities with “high spending and doctorate production,” which, in a single year, spend at least $5 million on research and development and award at least 20 research doctorates.
+• Center for an Urban Future analysis of the AUTM Licensing Activity Survey.
+New York City’s Innovation Engine at Risk is a publication of the Center for an Urban Future. Researched and written by Alejandra Díaz-Pizarro. Edited by Jonathan Bowles and Eli Dvorkin. Additional research by Rachel Neches and Danielle Jenkins. Designed by Stislow Design. Cover image by Lance Kam, courtesy of Columbia Engineering.
+Center for an Urban Future (CUF) is a leading think tank focused on building a stronger and more equitable economy in New York City and expanding economic opportunity for all New Yorkers.
+This report is supported by a grant from the Simons Foundation and Tech:NYC . General operating support for the Center for an Urban Future has been provided by The Clark Foundation , Robin Hood , and the Altman Foundation .
+Related Press
+NYC Risks a Science and Tech Brain Drain Over Big Trump Research Cuts, Report Says
+The City Reporter ,
+by Greg David,
+December 22, 2026
+Federal science grants to NYC universities drop to $566M 20-year low
+Bushwick Daily ,
+December 24, 2026
+New York Research Grants Drop to Lowest Level Since 2006
+BK Reader ,
+December 26, 2026
+This report is supported by a grant from the Simons Foundation and Tech:NYC .
+Related Publications
+7552|7454|7170
+•
+NYC’s Safety Net on the Brink
+•
+5 Ideas to Advance Economic Mobility in NYC Amid Harmful Federal Policies
+•
+Big Ideas to Help NYC Thrive in the Post-Pandemic Economy
+Related Events
+•
+How NYC Can Strengthen its Scientific Research Institutions Amid Funding Uncertainty
+Related Press
+NYC Risks a Science and Tech Brain Drain Over Big Trump Research Cuts, Report Says
+The City Reporter
+Federal science grants to NYC universities drop to $566M 20-year low
+Bushwick Daily
+New York Research Grants Drop to Lowest Level Since 2006
+BK Reader
+View More Related Press
+Related Press
+NYC Risks a Science and Tech Brain Drain Over Big Trump Research Cuts, Report Says
+The City Reporter
+Federal science grants to NYC universities drop to $566M 20-year low
+Bushwick Daily
+New York Research Grants Drop to Lowest Level Since 2006
+BK Reader
+Search
+@nycfuture
+Follow @nycfuture
+CUF in the News
+Popular Ice Cream Chain Closes 96 Shops Across 26 States, Including 13 in Christmas Week Alone
+Wide Open Country
+Nearly 100 Baskin-Robbins shops closed in 2026 as demand for ice cream softens nationwide
+New York Post
+Iconic ice cream chain closed 96 locations
+TheStreet
+Dunkin’ adds to NYC store count, topping Starbucks, as city’s overall chain locations slip
+New York Post
+Dunkin’ Pulls Ahead of Starbucks by 356 Stores as NYC Chains Keep Shrinking
+Hoodline
+Brooklyn Chain Stores Hold Steady as NYC Records Another Annual Decline
+BK Reader
+New York Research Grants Drop to Lowest Level Since 2006
+BK Reader
+View More Press
+•
+© All Rights Reserved.
+Content
+• Reports • Commentary/Op-Ed • Testimony • Data • Events • Impact
+Topics
+• Economic Growth • Economic Opportunity • Entrepreneurship • Immigrants • Boroughs • Small Business • Human Capital • Higher Education • Creative Economy • Tech
+Follow
+Support
+• Internships
+• Support the Center
+• Contact
+Center for an
+Urban Future
+80 Eighth Avenue, Suite 704
+New York, NY 10011
+212-479-3344
+[email protected]
+© All Rights Reserved.
+x
+
+===== SOURCE: report PDF =====
+DECEMBER 2026
+Understanding the vital and growing importance 
+of academic research to NYC’s economy—and 
+what’s needed to protect and strengthen these 
+assets in the face of seismic new threats
+New York City’s  
+Innovation Engine  
+at Risk 
+
+New York City’s Innovation Engine at Risk  
+is a publication of the Center for an Urban Future. 
+Researched and written by Alejandra Díaz-Pizarro. 
+Edited by Jonathan Bowles and Eli Dvorkin. 
+Additional research by Rachel Neches and 
+Danielle Jenkins. Designed by Stislow Design.
+Center for an Urban Future (CUF) is a  
+leading think tank focused on building a  
+stronger and more equitable economy in  
+New York City and expanding economic 
+opportunity for all New Yorkers.
+ 
+ 
+This report is supported by a grant from  
+the Simons Foundation and Tech:NYC.
+General operating support for the Center  
+for an Urban Future has been provided  
+by The Clark Foundation, Robin Hood,  
+and the Altman Foundation.
+EXECUTIVE DIRECTOR
+Jonathan Bowles
+EDITORIAL & POLICY DIRECTOR
+Eli Dvorkin
+CHIEF OF STAFF
+Stephanie Arevalo
+SENIOR DATA & POLICY RESEARCHER
+Rachel Neches 
+POLICY RESEARCHER
+Alejandra Díaz-Pizarro
+RESEARCH AND OPERATIONS ASSOCIATE
+Sophia Tumolo 
+BOARD OF DIRECTORS
+Gifford Miller (Chairman)
+Jonathan Bowles 
+Rafael E. Cestero 
+Russell Dubner 
+Garnesha Ezediaro 
+Susan Fine 
+Kyle Kimball 
+Katy Knight 
+Jessie Lazarus 
+David Lebenstein 
+Eric S. Lee 
+Josh Moskowitz 
+Monisha Nariani 
+Max Neukirchen 
+Andrew Reicher 
+Peter Schubert 
+John Siegal 
+Thomas Vecchione 
+Sherry Wang 
+Kate Wittels
+Cover: Biomedical engineers at Columbia design a new, biomaterials-based system that takes 
+a soft approach to improving cell manufacturing and may bring new hope to cancer patients for 
+T-cell therapy. Credit: Lance Kam/Columbia Engineering.
+
+New York City’s Innovation Engine at Risk
+Introduction  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  1
+The Importance of Federal Funding for Basic Research in New York City  . . . .  4
+Threats to New York City’s Research Ecosystem  . . . . . . . . . . . . . . . . . .  7
+Threats to New York City’s Science Workforce  . . . . . . . . . . . . . . . . . .   11
+Recommendations   . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .   14
+Table of Contents
+1
+NEW YORK CITY’S INNOVATION ENGINE AT RISK1
+New York City’s Innovation Engine at Risk
+1
+FEW CITIES HAVE MORE TO LOSE FROM THE WHITE HOUSE’S ATTACKS ON SCIENCE THAN NEW YORK. SINCE TAKING 
+office, the second Trump administration has proposed slashing the budgets of federal science agencies, canceled or frozen 
+grants to major research institutions, and curtailed how research funds can be spent. These policies have destabilized 
+science research nationwide, but the threat looms especially large in New York City.
+No other American city can match New York’s concentration of top-flight academic institutions for scientific research—
+from Columbia University, New York University (NYU), and The Rockefeller University to the Sloan Kettering Institute and 
+CUNY’s Advanced Science Research Center. While often overshadowed by Wall Street and other high-profile economic 
+sectors, the city’s academic research institutions play a huge—and growing—role in New York’s economy.
+These institutions inject billions of dollars into New York’s economy each year and attract some of the world’s foremost 
+scientific talent to the five boroughs—at a time when the city’s greatest economic asset is arguably its unmatched talent 
+pool. They are also the foundation for the city’s large and growing life sciences sector and other key parts of the city’s  
+innovation economy. Equally important, the discoveries made in the city’s academic labs have sparked dozens of scientific 
+and technological breakthroughs in recent years, seeding a wave of high-growth start-ups and fueling New York’s emergence 
+as a global innovation hub. 
+The value of New York’s research institutions is sometimes clear to the public and policymakers when a scientist makes 
+a breakthrough cancer discovery, a technology discovered in an academic lab is licensed to a pharmaceutical company for 
+tens of millions of dollars, or a scientist founds a high-profile start-up to develop their discovery. But far less understood is 
+that these eventual breakthroughs, investments, and start-up formations only happen after years, and sometimes decades, 
+of far less glamorous research that takes place in academic labs. 
+This “basic research” is the foundation for so many of the cutting-edge advances in science and technology that occur 
+in New York. But it is now facing a generational threat. 
+Basic research relies on federal dollars: in 2024, Columbia University spent $1.44 billion in research expenditures, 
+with nearly three-quarters of that amount—74.3 percent, or $1.07 billion—coming from federal grants. Citywide, federal 
+funding accounted for 62.6 percent of the $4.9 billion spent on research by colleges and universities in 2023.1 
+The damage is already considerable. In the first 14 months of the Trump administration, the city’s academic institutions 
+saw 1,262 scientific research grants disrupted. Though most have been restored or unfrozen, 102 grants remain terminated 
+as of March 2026, for a loss of $108.7 million.2 Even more concerning, there has been a significant decline in overall fed-
+eral dollars flowing into the city. In 2025, new federal grants to New York City’s academic research institutions totaled $566 
+million—their lowest level since 2006, and the first time since that year that this total was not in the billions. Indeed, last 
+year’s tally was about half of the $1.12 billion in new federal research grants that the city’s institutions received the previ-
+ous year (2024), and a third of the average total for new grants over the past decade ($1.9 billion).3 
+In addition to hindering innovation, federal cuts are shrinking the city’s science, technology, engineering, and mathematics 
+(STEM) workforce. Already, universities have slashed their doctoral programs in response to funding uncertainty. At one of the 
+city’s leading engineering schools, officials say that its 2025 doctoral class was 25 to 30 percent smaller than the previous 
+year’s cohort. Just as troubling, several researchers have left New York City—and the United States—to continue their work 
+in less uncertain environments, depriving the city of the world-class talent it has worked so hard to attract and cultivate.
+In recent decades, city and state leaders have bet big on tech, life sciences, and other emerging fields in the innovation 
+economy, recognizing that these industries have become among the most reliable sources of new high-wage jobs nationally—
+and that New York is uniquely positioned to capture a large share of that growth. Indeed, these industries have become 
+powerful engines of New York City’s economy, helping transform the city into a global tech hub and attracting billions of 
+dollars in investment from companies like Google, Meta, and Amazon, eager to tap into its extraordinary talent pool. But 
+New York will not be able to fully harness its vast potential in the innovation economy without the basic research that underpins 
+it. And the seismic retreat from federal investment in scientific research could significantly weaken this economic engine for 
+decades to come. 
+2
+City and state policymakers, along with economic  
+development leaders, will need to respond to this massive 
+new economic threat. Although local leaders do not have 
+the resources to fully restore lost federal funding, there are 
+steps they can and should take to help strengthen the city’s 
+academic research institutions. This report outlines some of 
+those options—from establishing a $1 billion state fund for 
+basic research to expanding public-private research part-
+nerships and providing emergency support to retain top  
+scientific talent. At the same time, just as city leaders have 
+been highly vocal in opposing federal proposals on immigra-
+tion, Medicaid, and cash assistance, they should make their 
+voices heard in opposition to the Trump administration’s  
+attacks on basic science research. 
+From its first weeks in office, the Trump administration 
+has launched a dizzying array of attacks on cities, from  
+gutting social services to clawing back funding for major  
+infrastructure projects. But to date, there has been very little 
+focus on another federal action that could dramatically  
+impact New York’s future: massive cuts to federal support 
+for science research, compounded by policies and executive 
+orders that severely restrict the reach of what funding  
+remains. Especially concerning is a proposed new rule from 
+the White House Office of Management and Budget (OMB), 
+originally set to take effect on October 1, 2026, but now 
+delayed until mid-March of 2027, that would give political 
+appointees overarching control over federal grants.
+These cuts stand to do substantial damage to the New 
+York City metro area, which has 23 universities and other 
+institutions classified as R1 or R2—the highest levels of  
+research activity—more than any other metro area in the 
+country. Los Angeles, in second place, has 13; Boston–
+Cambridge, in third, has 10.4 Each year, through these  
+institutions, the city receives billions of dollars from the 
+ federal government’s scientific research agencies, including 
+the National Institutes of Health (NIH), the National Science 
+Foundation (NSF), and the research arms of the Departments 
+of Energy and Defense.
+By and large, these grants support basic research—the 
+kind of fundamental scientific inquiry that takes place in  
+academic labs to advance our understanding of how the 
+world works. The aim of basic research is to advance scientific 
+understanding, rather than meet technological, medical, or 
+commercial goals. But the applied arm of science, which 
+delivers improvements to the ways we live, could not exist 
+without basic research before it. 
+“Basic scientific research underpins the success of 
+New York’s economy,” says Kevin Ryan, one of the city’s 
+leading tech entrepreneurs and investors, and the founder 
+and CEO of venture capital firm AlleyCorp. “Any cuts to these 
+programs simply reduce the growth and success of our 
+economy over the next 20 years.”
+This report, supported by a grant from the Simons 
+Foundation and Tech:NYC, sheds light on the importance of 
+basic research for New York’s economy, and on the threats 
+the city faces if the federal funding that supports this  
+research is reduced or eliminated. Alongside interviews with 
+top scientists and research officials in the city, the Center 
+for an Urban Future analyzed data on federal spending and 
+awards, universities’ research expenditures, and reported 
+grant cancellations. 
+Beyond the immediate impacts, cuts to science research 
+funding stand to disrupt New York’s innovation landscape long 
+after the end of the Trump administration. Grants today enable 
+research that will power the breakthroughs of tomorrow. 
+“At its core, all innovations find their roots in basic  
+scientific research,” says Juan de Pablo, Anne and Joel  
+Ehrenkranz executive vice president for global science and 
+technology at NYU and executive dean of the Tandon School 
+of Engineering. “Computers as we know them today were born 
+from initial research that sat dormant for decades until the 
+materials that made the transistor possible were discovered. 
+Early research in mathematics, computer science, and  
+cryptography led to the modern cybersecurity protecting our 
+vital infrastructure and your identity. Electromagnetism,  
+signal processing, and wave propagation research enabled 
+the wireless communication each of us takes for granted 
+daily. Basic understanding of the way cells function, DNA, 
+and the immune system led to current successful treat-
+ments for cancer.” 
+“That research relies on funding at a scale that only the 
+federal government can provide,” de Pablo adds. “Munici-
+palities, states, foundations, and the private sector all play 
+critical roles in supporting discovery and innovation, but  
+federal agency grants remain the lifeblood of academic  
+research, providing the continuity and long-term investment 
+needed to pursue ambitious ideas into treatments, technol-
+ogies, and other necessities we rely on every day.”
+Indeed, the most transformative innovations are all built 
+on basic research. Today’s powerful artificial intelligence 
+(AI) tools are founded on neural networks research from 40 
+years ago. CRISPR gene editing technology emerged from 
+3
+NEW YORK CITY’S INNOVATION ENGINE AT RISK
+studying the immune systems of bacteria in yogurt cultures. 
+And today’s blockbuster GLP-1 drugs can trace part of their 
+origins to basic research on Gila monster saliva, which helped 
+produce the first medication in this revolutionary class. 
+“We’re pushing all these new innovations and new  
+technologies and all these things that people want, and yet  
+people often don’t make the connection that we get these 
+things from [science that] starts with basic research,” says 
+Scott Banta, chair of the department of chemical engineering 
+at Columbia University and co-founder of the sustainable 
+copper extraction start-up Still Bright. 
+The same is true for revolutionary cures and treatments. 
+“If you want the next breakthrough discovery, that high-risk 
+innovation is not coming from pharma. It’s going to come 
+from an academic lab, through public funding,” says Shruti 
+Naik, professor of immunology and immunotherapy at 
+Mount Sinai’s Icahn School of Medicine. 
+In addition to driving scientific innovation, basic research 
+helps spawn new companies, known as spinouts, that  
+commercialize discoveries emerging from university labs 
+and fuel growth in the city’s innovation economy. In 2024, 
+New York City institutions launched 43 start-ups, second 
+only to Boston–Cambridge (88) and ahead of the Bay Area 
+(36) and Los Angeles (29).5 
+This could not happen without basic research. “When 
+you’re talking about a spinout, you’re talking about the tail 
+end of what started as a basic research project,” says  
+Jeannette Wing, executive vice president for research at 
+Columbia University. 
+From lab to start-up, federal dollars are unmatched as 
+a source of research funding. With years- or decades-long 
+timelines, federal funding offers patient capital for the most 
+ambitious research, whereas private or industry grants are 
+shorter or more targeted. It also covers most of the indirect 
+costs of research, like electricity or waste disposal, so  
+scientists can concentrate their grant money on advancing  
+research. And no other source of funding—neither industry, 
+philanthropy, nor city or state—can match the sheer scale of 
+federal dollars.
+But that crucial support is now in jeopardy. The White 
+House has repeatedly proposed slashing the budget of  
+federal science agencies, like the NSF and NASA. While  
+Congress has managed to keep these agencies’ allocations 
+at roughly the same level, political considerations are  
+increasingly shaping the grant review process, and there is 
+no guarantee that the money will flow even if allotted. The 
+distribution of grants is also changing to favor a few big  
+projects over multiple smaller ones, leaving many scientists 
+in the lurch. And there have been proposals to reduce the 
+rate of overhead costs covered by the federal government, 
+which could squeeze universities’ research budgets further. 
+These threats have emerged in a remarkably short 
+time, but their consequences could be felt for decades, 
+given the long timelines required to conduct basic research 
+and translate scientific discoveries into new technologies 
+and therapies.
+“It took me 10 years to build this program—it could be 
+broken down in a week [if federal cuts go through],” says 
+Gordana Vunjak-Novakovic, a biomedical engineer at  
+Columbia University, who built one of the world’s leading 
+programs in tissue engineering and spun out four New York-
+based companies to turn their discoveries into clinical appli-
+cations. “And if you stop working, it would take me probably 
+longer than 10 years to restart.” 
+Without federal dollars for basic research, New York 
+City research institutions will produce fewer innovations in 
+science, technology, and medicine. They will also train fewer 
+scientists: amid the uncertainty, universities are admitting 
+fewer PhD students, and some researchers are opting to 
+leave the city and the country. 
+Amid this challenging backdrop, city and state policy-
+makers would be wise to identify local policies and investments 
+that help protect the city against damaging changes to  
+federal funding for basic research and bolster New York’s 
+scientific research institutions. 
+Basic scientific research underpins the success  
+of New York’s economy. Any cuts to these programs 
+simply reduce the growth and success of our economy 
+over the next 20 years.”
+— KEVIN RYAN, FOUNDER AND CEO, ALLEYCORP
+4
+The Importance of Federal Funding  
+for Basic Research in New York City
+NEW YORK CITY’S ACADEMIC INSTITUTIONS ARE HOME 
+to some of the world’s leading scientists, who are paving the 
+way for revolutionary innovations in a wide range of fields. 
+Over the past two decades, the city’s scientists have made 
+staggering leaps in quantum computing; developed first-in-
+class medications to treat cancer; and invented new ways to 
+produce sustainable energy, to name just a few examples. 
+Across disciplines and institutions, these scientists all agree 
+on two things: basic research is indispensable to their work, 
+and it would not happen without federal funding.
+A crucial aspect of federal grants is the stability they offer 
+over time. Because there is no one lab-to-spinout timeline, 
+scientists begin their basic research without knowing exactly 
+what innovations will come from it, or when they will emerge. 
+“Federal dollars fund ideas whose impact you may not  
+see for decades,” says Columbia’s Jeannette Wing. “And the  
+impact is transformative.”
+With research timelines that can span years or even 
+decades, only federal funding can provide the reliable,  
+long-term funding needed to go from lab to application.  
+“Innovation takes patience. It takes years. It takes expertise 
+that [is] really diverse. It takes creativity,” says Mount Sinai’s 
+Shruti Naik. “And the only entity patient enough to invest in 
+that is the federal government, because it has historically 
+worked as funding science for a public good.”
+It took Kevin Gardner, the inaugural director of the 
+Structural Biology Initiative of the CUNY Advanced Science 
+Research Center, 17 years to go from basic research on cell 
+sensors to a first-in-class cancer drug—and he did not initially 
+set off to accomplish that. “If I’d said on day one, ‘We’re 
+doing this to develop a cancer drug,’ that would have 
+seemed either incredibly naïve or arrogant,” Gardner says. 
+Gardner had long been studying a protein that helps 
+cells adapt to low oxygen levels but can also contribute to 
+tumor growth when improperly regulated. Working with  
+academic colleagues, his lab developed small-molecule 
+“tool compounds”—experimental molecules used to investi-
+gate protein function—that targeted a vulnerability his team 
+had identified in the protein, blocking its activity in cells.  
+He later helped launch Peloton Therapeutics, a spinout  
+that built on this research to develop belzutifan, a first-in- 
+class cancer drug approved by the U.S. Food and Drug  
+Administration (FDA) in 2021 to treat certain tumors, including  
+kidney cancer, associated with a rare inherited condition.
+Gardner could not have predicted the magnitude of this 
+outcome. “We knew on that first day that maybe, maybe, 
+maybe, maybe, if we really cracked this nut, maybe we could 
+get something that might have that kind of impact,” he says. 
+But none of this would have been possible without years of 
+NIH-funded basic research. As Gardner puts it, “the heavy 
+lift there is federal funding.”
+Federal funding has also allowed bioengineer Gordana 
+Vunjak-Novakovic to build one of the world’s leading tissue 
+engineering and stem cell research labs at Columbia University 
+over the past 20 years. The lab houses the NIH Tissue  
+Engineering Resource Center, and its advances in using 
+stem cells to engineer human tissues for transplantation 
+are helping chart the future of regenerative medicine.
+Vunjak-Novakovic has also been enterprising in ensuring 
+her work can reach people, and four different biotech start-
+ups have spun out of her group’s research since 2013, all 
+based in New York City: EpiBone (2013), a bone reconstruc-
+tion company developing technology that could enable  
+patients to “grow their own bone”; TARA Biosystems (2014), 
+which provided a modeling platform for heart disease  
+on which drugs could be tested, and was acquired by  
+Valo Health in 2022; Xylyx Bio (2016), which is developing 
+bioengineered human organ grafts for transplantation; and 
+IMMPLACATE (2018), which is developing a cell therapy to 
+treat unwanted immune responses—for example, in bone 
+marrow transplant patients.
+Unlike the federal government, companies and philan-
+thropies typically fund research with specific goals in mind, 
+making them less likely to support high-risk projects with 
+uncertain applications. Yet some of the most transformative 
+scientific breakthroughs emerge from precisely this kind of 
+research, often in unexpected ways and over decades.
+Twelve years ago, Columbia engineering professors 
+Scott Banta and Alan West received a grant from the  
+Department of Energy (DOE) to develop biofuels. They started 
+by looking at bacteria that could do the job. One of the types 
+of bacteria they were working with could oxidize metal, and 
+as they began thinking about applications for their research, 
+they learned that these bacteria were used in 20 percent of 
+the world’s copper mining, in a process called bioleaching.
+Although their initial spinout company was unsuccessful, 
+Banta and West pivoted toward an untapped opportunity  
+in copper mining. The industry had long struggled to extract 
+copper from chalcopyrite, one of the principal copper ores, 
+creating an opening for a technology that could improve  
+extraction yields. In 2019, West and Banta made the first 
+invention disclosure on an electrochemical process for the 
+5
+NEW YORK CITY’S INNOVATION ENGINE AT RISK
+extraction of copper from chalcopyrite. And in 2022, West, 
+Banta, and their former doctoral student Jon Vardner spun 
+out the research into Still Bright, a start-up to commercialize 
+the technology for their copper extraction process. In July 
+2025, Still Bright raised $18.7 million in seed funding and 
+now employs a full-time staff of 12.
+Banta and West’s work holds tremendous potential for 
+the U.S. energy sector and critical materials supply: it could 
+help fill the copper supply gap and reinvigorate domestic 
+copper production, while reducing the environmental  
+impacts of conventional extraction and processing. But it 
+would not have been possible without federal funding for 
+the 12 years of basic research that came before. Though 
+they couldn’t have predicted it, their work with bacteria  
+“essentially led to a key discovery,” says West. Federal  
+funding was “the secret sauce that may allow us to actually 
+change the way we process the world’s copper.” 
+Just as they cannot provide the same stability, neither 
+can other sources match the scale of federal funding. While 
+it’s good for research institutions to diversify their funding 
+sources by looking to industry, nonprofits, philanthropy, or 
+endowments, says Wing, “none of those sectors will ever 
+come close to making up the difference for the volume that 
+federal research dollars have provided for 75 years.”
+Even the largest private funders of basic research cannot 
+match the scale of federal support. In 2024, the Howard 
+Hughes Medical Institute, one of the nation’s largest private 
+supporters of biomedical research, spent $806.6 million on 
+medical research, supporting more than 270 researchers at 
+over 60 institutions.6 By comparison, Columbia University 
+alone received $690.4 million from the NIH that same year.7
+For New York to stay at the forefront of innovation, scale 
+matters. As science advances, only federal dollars are large 
+enough to cover the huge foundational costs of cutting-edge 
+research. Javad Shabani, a professor of physics at NYU, is  
+a leading quantum researcher and director of the NYU 
+Quantum Institute. The quantum field holds immense 
+potential for tech, manufacturing, energy, cybersecurity, 
+and virtually every sector that relies on computing power, 
+and Shabani’s research is supported by grants from the  
+Department of Defense. 
+The majority of his lab’s expenses come from the 
+high-precision instruments he needs to control the most  
+basic elements of his research. “When it comes time to  
+control a single electron or a single spin, because at quantum 
+levels you have to have extreme precision, it’s very expensive 
+research, but equally foundational and very important,” 
+says Shabani. For example, his lab uses a molecular beam 
+epitaxy (MBE) machine to produce the wafers used in semi- 
+and superconductors with atomic precision. This machine  
+is vital to advanced semiconductor research, but it carries  
+a hefty price tag: a new basic III-V MBE is $1.6 million.  
+Equipping it for academic research brings the price to  
+$2 million; equipping it for industry, to $3–$4 million.  
+Combined with installation, maintenance, and personnel 
+costs, this crucial piece of equipment entails a steep overhead 
+cost for a cutting-edge lab.
+The scale of federal funding also supports researchers 
+throughout their entire careers. A doctoral student could 
+take five to six years to complete a program; industry money 
+or philanthropic dollars could only support part of their  
+studies, with federal funding covering the balance. Similarly, 
+while established researchers can receive private or philan-
+thropic support, their careers largely rely on federal grants.
+Agnel Sfeir, the PaineWebber chair in cancer genetics 
+at the Sloan Kettering Institute, says federal funding has 
+paid her salary, and that of her entire 12-person team, since 
+2012, when she started her lab at NYU to study the genetic 
+mechanisms behind cancer. NIH grants allowed her to form 
+her lab and grow her research team, and Sfeir is adamant 
+that this is irreplaceable: “Without federal funding, there’s 
+no research.”
+Sfeir’s research has opened up a promising new avenue 
+for treating certain breast and ovarian cancers. In 2015, 
+she and her colleagues discovered that blocking an enzyme 
+called polymerase theta could undermine the survival of 
+cancer cells with certain genetic mutations. The discovery 
+helped lay the foundation for Repare Therapeutics, a biotech 
+start-up Sfeir co-founded in 2016 that went public in 2020. 
+Repare subsequently developed an experimental drug  
+targeting the enzyme, which entered Phase I clinical trials  
+in 2024. In December 2025, pharmaceutical giant Gilead 
+Sciences acquired the drug program for up to $30 million.
+It took more than 10 years to go from basic discovery to 
+a drug that could treat breast and ovarian cancer, and Sfeir 
+is clear that federal funding underwrote the entire timeline. 
+State and city funding, while important pieces in New 
+York’s research ecosystem, cannot compete either. Generally, 
+non-federal agencies can only provide limited research 
+funding to address specific problems or meet short-term 
+goals. Banta and West have collaborated on energy  
+research at Columbia Engineering for more than 12  
+years, sometimes with funding from the New York State  
+Energy Research and Development Authority (NYSERDA).  
+“NYSERDA puts together some of these smaller programs 
+that can fund some energy or clean tech projects,” says 
+Banta, “but it’s just a fraction of what the federal government 
+could be able to do.” 
+Industry is also no substitute. Although major tech  
+companies like Google and IBM are investing heavily in 
+quantum computing, the field remains in its infancy, with 
+commercial applications still emerging and uncertain  
+prospects for profitability. Quantum start-ups generally lack 
+the revenues to support long-term basic research, while 
+larger companies tend to prioritize projects with clearer 
+commercial potential. That makes federal funding especially 
+6
+important for researchers like Shabani, whose foundational 
+work may not yield practical applications for years or  
+even decades.
+This means that research and talent developed at  
+academic labs become the innovations and professionals 
+that power industry. Michael Frei, chief research officer at 
+Arena Physica, a New York–based start-up that builds AI for 
+hardware innovation, says “academia is a massive driver of 
+fast knowledge creation and fast knowledge sharing,”  
+which greatly benefits industry. Frei says his own company’s 
+research relies heavily on papers coming from universities: 
+“Within a couple days or a couple weeks of something being 
+published, my team has already tried those approaches.”
+In New York City, scientific innovation takes many forms— 
+from spinouts and start-ups, to cutting-edge technology, to 
+revolutionary treatments and cures, to world-class industry 
+professionals. No matter their field, these transformative 
+impacts have one thing in common: they all began with  
+basic research, largely funded by the federal government.
+23
+RESEARCH INSTITUTIONS 
+classified as R1 or R2 in the NYC 
+ metro area—more than 
+ in any other U.S. metro area
+43
+START-UPS LAUNCHED  
+by NYC research institutions  
+in 2024, ahead of the Bay Area  
+and Los Angeles
+$4.9B
+SPENT ON RESEARCH  
+by NYC’s colleges and  
+universities in 2023
+62.6%
+SHARE OF NYC UNIVERSITY  
+RESEARCH EXPENDITURES  
+supported by federal funding  
+in 2023
+NYC’s Academic Research Engine 
+BY THE NUMBERS
+7
+NEW YORK CITY’S INNOVATION ENGINE AT RISK
+Threats to New York City’s 
+Research Ecosystem
+FEDERAL RESEARCH GRANTS ARE THE LIFEBLOOD OF 
+New York science and innovation, but this crucial source of 
+cash flow into the city’s research institutions—and its econo-
+my—faces a generational threat. The Trump administration 
+has proposed dramatic cuts to federal science agencies, 
+frozen or terminated existing grants, and slashed the 
+amount of new research grants issued. The reach of remain-
+ing funds has been restricted by executive orders dictating 
+how that money can be spent in accordance with the admin-
+istration’s political priorities. These actions have already 
+done significant damage to the city’s research ecosystem, 
+plunging it into uncertainty, and there may be even steeper 
+funding challenges in the months ahead. 
+New York City was among the first places to feel the 
+impact. In March 2025, the White House canceled roughly 
+$400 million in grants to Columbia University—nearly a third 
+of its total federal research awards. The action stemmed 
+from a Title VI dispute over the university’s response to cam-
+pus antisemitism, and the bulk of the funding was restored 
+in July 2025 after Columbia reached a $221 million settle-
+ment with the government. The episode abruptly interrupted 
+active research: within weeks, scores of federally funded 
+projects were halted.
+Columbia was not the only one affected. In the first 14 
+months since Trump took office, at least 1,262 scientific re-
+search grants were disrupted across New York City’s academic 
+institutions. Though most have been restored or unfrozen, at 
+least 102 grants remained terminated as of March 2026, 
+amounting to a loss of $108.7 million in unspent funds.8
+The city has also seen a dramatic decline in new federal 
+grants. In 2025, new federal grants to New York City’s research 
+institutions totaled roughly $566 million—their lowest level 
+since 2006, and the first time since that year that this total 
+was not in the billions. By comparison, New York institutions  
+received $1.12 billion in 2024, and an average of $1.9 billion 
+yearly since 2014.9 Every dollar spent on research produces 
+one-and-a-half to three times its value in economic impact, 
+so the loss in new grants also represents a steep loss for the 
+city’s economy.10 
+New federal grants to New York City research institutions plummeted in 2025 
+In 2025, new federal grants to New York City's research institutions totaled roughly  
+$566 million—their lowest level since 2006 ($289 million), and the first time since that 
+year that this total was not in the billions.
+ 
+Source: Center for an Urban Future analysis of USAspending.gov prime awards data. Created with Datawrapper.
+
+8
+Congress has acted to reverse the White House’s proposed 
+cuts to federal science agencies, giving research agencies 
+flat or nearly similar budgets to the year before. But in its 
+proposed budget for FY 2027, the administration has again 
+floated slashing research agencies’ allotments—including a 
+55 percent reduction in the NSF’s budget. Lawmakers may 
+reject these cuts again, but that’s no guarantee that scientists 
+will be able to count on the same amount of federal support 
+as in previous years, for several reasons.
+Even though Congress has passed budget bills that  
+allot a certain dollar amount for federal agencies like the 
+NIH and NSF, there are indications that the White House is 
+directing agencies not to spend their appropriation. Though 
+Congress sets their budget, science agencies work in the 
+executive branch, so they will follow executive instructions 
+for how much and what to spend on—if they spend at all. 
+When they do spend, science agencies’ disbursement 
+schemes are changing to favor size instead of breadth, 
+with funding going to a few large centers and big projects 
+rather than being distributed across multiple labs. This 
+means that, whereas $1 million in NIH funding could previ-
+ously allow four labs to start their research with $250,000 
+apiece, “now it is one lab getting a million. Congrats, you 
+won the jackpot. And the other three get zero,” says CUNY’s 
+Kevin Gardner. That’s three research projects that have to 
+start later, and countless potential innovations that will 
+have to wait. 
+With funding increasingly determined by a political 
+agenda, New York is at a disadvantage. Scientific funding 
+has historically been apportioned on a merit basis, governed 
+by peer review; now, final decisions can be made by a political 
+appointee, and non-merit considerations are overt across 
+agencies. In August 2025, the NIH director put out a memo 
+saying that merit-based peer review would no longer be the 
+sole practice, and grant assessments would also consider 
+geographical distribution and political priorities. And in May 
+2026, the federal OMB proposed a drastic rule change to 
+grantmaking that would give political appointees complete 
+control of the process, allowing them to bypass or ignore 
+peer review and to terminate any grant without justification. 
+The proposed rule has sparked widespread concern in the 
+scientific community, drawing intense opposition in media 
+coverage and in nearly half a million public comments.  
+Congress has delayed the rule twice: in September, and 
+again as part of the continuing resolution passed in December. 
+Currently, the rule cannot be finalized until after March 19, 
+2027. However, despite these delays in the rule’s formal  
+implementation, some federal research agencies have  
+already taken steps to give political priorities a greater role 
+in grantmaking.11 
+Slashing F&A rates means slashing research grants’ effective budgets 
+With lower F&A rates, the effective budget for a project with $100,000 in eligible direct 
+research costs is dramatically smaller, forcing universities to shoulder more of the costs of 
+federally funded research.
+ 
+Source: Center for an Urban Future visualization based on average on-campus F&A rates for research at Columbia University, 
+
+9
+NEW YORK CITY’S INNOVATION ENGINE AT RISK
+The city’s academic research institutions could also 
+lose hundreds of millions of dollars if another change  
+proposed by the White House is enacted: a sharp cut to the 
+federal reimbursement rate for overhead costs. 
+Indeed, in addition to the threat of cuts to new federal 
+grants, federal funding also supports facilities and adminis-
+trative (F&A) costs—the “indirect costs” of research, including 
+electricity, heat, buildings, maintenance, internet, adminis-
+trative expenses, patient care, and others. The federal  
+government reimburses universities for a portion—but not 
+all—of these costs incurred while conducting federally  
+funded research.
+Last year, the White House proposed flattening F&A 
+rates across all agencies to 15 percent. This would be a 
+massive reduction in the reimbursement rate for these  
+overhead costs. At Columbia, the on-campus F&A rate for 
+research is currently 64.5 percent. For a project with 
+$100,000 in eligible direct research costs, the university 
+could be reimbursed for $64,500 in indirect costs, boosting 
+the effective budget for the project to $164,500—with 39 
+percent of that budget in F&A alone. Columbia’s F&A rate is 
+commensurate with other New York institutions: at NYU, it’s 
+61 percent (or up to 38 percent of a grant’s effective  
+budget), and at CUNY’s research institutions, it’s 54–58 
+percent (or up to 35–37 percent of the effective budget).12
+High F&A rates reflect high-level research needs: to  
+produce cutting-edge research, scientists at leading  
+institutions like Columbia and NYU need state-of-the-art  
+facilities, high-precision instruments, and top personnel. A 
+reduction in F&A rates would directly translate into a decline 
+in the volume of research produced—and, though it would 
+harm universities nationwide, New York’s high cost of living 
+means it would be impossible for its universities to make up 
+the difference. “Things don’t cost the same in Alabama as 
+they do in New York,” says Jonathan Levitt, a professor of 
+biology at City College. 
+While the 15-percent measure has been blocked by 
+federal courts, the possibility of decreased F&A rates  
+remains a source of concern for research institutions,  
+especially with the OMB’s sweeping changes to the regulations 
+surrounding federal grants.
+Facing all these threats, universities are preparing for a 
+range of possible worst-case scenarios. But the uncertainty 
+around federal funding for basic research has already  
+affected the city’s science ecosystem, with potentially dev-
+astating effects in the years to come.
+Disruptions in federal funding  
+will seriously destabilize NYC’s 
+“research ecosystem,” with 
+repercussions across fields.
+Research does not happen in a vacuum; rather, universities 
+cultivate a “research ecosystem,” which must remain stable 
+for research to advance. “It’s not just the microscopes, and it’s 
+not just one star faculty: it’s the ecosystem” that can support 
+cutting-edge research over time, says Dmytro Pokhylko, senior 
+director of industry innovations at Columbia Engineering.
+This ecosystem is the product of decades of continued 
+research support, and even small disturbances can have 
+large ripples. “In what we do, continuity is very important,” 
+says Columbia’s Gordana Vunjak-Novakovic. Her lab works 
+with living tissues, which require constant attention and 
+maintenance, and involves a stream of researchers and  
+students being trained to keep the projects running. Even a 
+temporary funding freeze could do serious damage: the 
+samples could spoil and the research team could be  
+dismissed. And even if funding were restored, it would take 
+the lab time to return to normal operations: materials would 
+have to be replaced, while the research team may have 
+found work elsewhere.
+In some labs, this is already happening. One NYU scientist 
+lost three postdoctoral researchers due to the slowdown in 
+his grant disbursement, and says even if the funding came 
+back, the researchers might not. The loss and turnover of 
+talent is highly disruptive to a lab environment that relies  
+on continuity—and incredibly inefficient. “Every time you  
+arbitrarily change the people or focus of research, we lose 
+valuable expertise and momentum,” says Gardner. 
+Labs are seldom funded by one agency alone, but by  
+a patchwork of federal funding sources. A lab might be  
+overseen by a professor with an NSF or NIH grant, run by a 
+grad student funded by the NSF or Department of Education, 
+and training an undergrad funded by an NIH program. This 
+means that cuts to “non-scientific” agencies can also impact 
+science research. “I was part of one grant from the Depart-
+ment of Education. That one was immediately cut,” says 
+Shabani. “But there were two students of mine on that  
+fellowship—they just lost it overnight.” Shabani had to find 
+another source of funding, with no guarantee they could 
+continue their training after that.
+Most importantly, the research ecosystem is built on 
+the foundation of prior research, which has taken decades 
+to amass and spans multiple disciplines. “The best science 
+10
+happens exactly at the boundaries of disciplines,” where 
+different fields are brought together, says Vunjak-Novakovic. 
+Hurting research now will seriously limit the potential research, 
+across all fields, that the city’s scientists could be doing in 
+the future.
+In such an interconnected ecosystem, even research 
+areas that are considered politically insulated, like quantum 
+computing, critical materials, or AI, are at risk of disruption 
+from the blows to other fields. Shabani, whose quantum  
+research aligns with government priorities and still retains 
+funding, is worried: “I think quantum and AI are safer than 
+others, but even in our case, I think the supply chain disrup-
+tion—whether it’s through human workforce or it’s through 
+infrastructure building—is affected.”
+The uncertainty in funding will lead 
+to less ambitious research, yielding 
+fewer innovations.
+Proposed cuts to funding and executive orders restricting how 
+that funding can be disbursed have produced tremendous 
+uncertainty among researchers in New York—a stark departure 
+from the way scientists are used to working. 
+A stable stream of funding gives researchers the security 
+they need to pursue ambitious research. “Researchers 
+need stability in their environment so they can take big risks 
+in their research,” says Columbia’s Jeannette Wing. In basic 
+research, those big risks may not immediately pay off, but it 
+is bold research that leads to breakthroughs. Without federal 
+dollars to steady their research platform, scientists will be 
+forced to reduce the scope of their research or pursue 
+“safe” projects without the same potential for innovation.
+Some of the boldest—and riskiest—research is in clinical 
+trials, which spring out of basic discoveries funded by federal 
+dollars. “The reason that a large number of trials happen 
+here in New York is because our medical schools are consis-
+tently rated amongst the top in the world, and those ratings 
+come from the research enterprise and caliber of patient 
+care,” says Mount Sinai’s Shruti Naik. If the basic research 
+suffers, she says, the clinical trials will too, and “lifesaving 
+discoveries from New York will go away.”
+The uncertainty around federal funding is stifling  
+research potential even in high-interest fields that have not 
+lost government support. One prominent researcher, who 
+requested anonymity in order to speak candidly about  
+ongoing challenges, told us their federal grant, though still 
+active, has been slow to disburse, significantly hampering 
+the operations of their high-tech lab. The past two federal 
+government shutdowns mean the money has been even 
+slower to flow. Given all these hurdles, the project has  
+become “ad hoc research,” says the researcher, though ideally 
+“it’s something that has to be really integrated, planned, 
+structured” to reach its full potential for innovation.
+Federal funding cuts will disrupt  
+the “conveyor belt” that goes from 
+basic research to groundbreaking 
+innovation.
+Basic research may not have immediate applications, but it 
+lays the groundwork for future breakthroughs—a vital role 
+that scientists fear the Trump administration no longer rec-
+ognizes. Increasingly, the federal government is directing 
+funding toward applications and demonstrations of existing 
+technology, at the expense of the basic research that will 
+produce future innovations—and of the universities doing 
+that research.
+“There’s a sense sometimes that the basic research is 
+done, so they don’t need to fund that anymore,” says  
+Columbia’s Scott Banta. “But there’s always a conveyor belt: 
+the new ideas now are what’s going to power the innovations 
+10, 15 years from now. If you stop doing the basic science 
+now, then we’re going to run out of new things.”
+The cuts in 2025 were largely to new grants. Most  
+existing grants were allowed to continue, defraying the new 
+cuts’ immediate impact. But many of these grants are on 
+two- to four-year timelines, and there’s no funding to replace 
+that volume once they lapse, so the worst impact for  
+researchers could be yet to come.
+By defunding basic research to favor applications, the 
+federal government is limiting how far those innovations will 
+be able to go. “Both the NSF and the DOE have made it very 
+clear that quantum and AI are going to be huge priorities,” 
+says Banta. He sees AI as a potential tool for research, “but at 
+the end of the day, you have to have data and experiments to 
+feed the AI … If we stop collecting the data, if we stop doing 
+the primary experiments, then we’re not going to innovate.”
+11
+NEW YORK CITY’S INNOVATION ENGINE AT RISK
+Threats to New York City’s  
+Science Workforce
+FEDERAL FUNDING DOES MORE THAN POWER NEW YORK 
+City’s scientific innovation: it supports the people that make 
+it happen. Federal dollars support researchers at every 
+stage of an academic career, from training to tenure. They 
+support doctoral students who go on to work in the city’s 
+flagship industries, including tech, finance, consulting, and 
+health care. And they fund training programs that expand 
+underrepresented New Yorkers’ access to science careers, 
+opening pathways to economic mobility.
+Every scientist we spoke to was adamant that basic  
+research is not only an engine of innovation but the most 
+effective tool in training a science workforce—which the city 
+has bet big on. Now, federal policies that restrict funding are 
+slashing institutions’ capacity to provide this workforce 
+development, with serious consequences for the city’s  
+current—and future—STEM talent. “If you cut off federal 
+funding,” says Columbia’s Scott Banta, “not only are we  
+losing the innovations, but we’re also losing the next gener-
+ation of innovators.”
+Amid this uncertainty, morale has dropped among  
+scientists, many of whom are leaving the city and the country 
+altogether.13 Of 46 scientists recruited by the “Choose France 
+for Science” initiative, 41 are relocating from the U.S.; nine 
+previously worked in New York City institutions, with eight  
+at Columbia alone.14 The uncertainty has also shrunk PhD 
+programs and other training pipelines, threatening to weak-
+en the city’s science workforce for years to come.15
+Universities are admitting  
+fewer PhD students, shrinking  
+the pool of future STEM talent.
+A doctorate is an essential step in a research career, building 
+graduate students’ science expertise through intensive,  
+innovative research work. Because doctoral work is a full-time 
+obligation, universities commit to supporting PhD candidates 
+for the length of their program. That support largely comes from 
+federal funding; with that funding threatened, universities 
+are now admitting fewer PhD students.
+One of the city’s leading engineering schools told us 
+that their 2025 admitted cohort of PhD candidates was  
+25 to 30 percent smaller than the year before. At many  
+universities, that reduction is already being felt within  
+individual departments.
+“We’ve reduced the number of PhD students in our  
+program because we don’t know whether we can support 
+them,” says Columbia’s Alan West, a professor in the  
+department of chemical engineering. “That’s pretty devas-
+tating.” In 2024, the department admitted around 20  
+students; in 2025, they were down to fewer than 10. This 
+year, they’re aiming for 15, but there’s no guarantee that 
+they’ll be able to come back from the cuts soon. 
+“My research group is 50 percent smaller than it was a 
+year ago, and I suspect it’ll probably be the new normal until 
+this rebounds,” says Banta, who chairs the department. 
+“We have less money, so we’re supporting less people, so 
+we’re getting less done.”
+With high levels of uncertainty surrounding scientific 
+research, fewer students are considering it as a career, with 
+worrying implications for the next generation of scientists. “I 
+see more and more students and postdocs, they don’t want 
+to become an academic,” says NYU’s Javad Shabani. “And 
+that’s kind of a slow death. Because if our best people don’t 
+become the next best faculty, […] then we will fall behind 
+eventually in the science.”
+Already, PhD candidates are leaving programs, discour-
+aged by the instability of federal funding. “We had a new 
+PhD student last year join,” recalls Banta. “And once she 
+spent a year here, just looked around and said, ‘This seems 
+too stressful and uncertain. And I’m not sure an academic 
+career makes sense for me anymore.’ And so she left the 
+program. I think we lost two last year along those lines.”
+Many students who do stay are considering leaving the 
+U.S. altogether. One researcher who leads a lab at the Sloan 
+Kettering Institute says many of the students in their lab are 
+now considering careers in Europe or China, where support 
+for basic scientific research is stable and not facing an  
+uncertain future as it is here.
+Outside academia, fewer PhD admissions also mean 
+fewer top-notch professionals in New York City’s economy. 
+PhD graduates go on to work in many of the city’s flagship 
+industries, powering tech companies, financial institutions, 
+and consulting firms. Others spin out the research work  
+they did during their program into start-ups, an important 
+component of the city’s innovation economy. 
+With fewer PhDs, the city’s most innovative start-ups 
+stand to lose valuable talent. Michael Frei of Arena Physica 
+says PhDs with deep training in one area bring incredible 
+value to the company’s workflow and output. “We would 
+12
+lose a lot if that side was not there. We would lose a different 
+way of attacking these problems: somebody who struggled 
+through five to seven years of PhD work has a level of  
+academic rigor, resilience from having suffered setbacks on 
+really difficult problems, there is this reliance on self to figure 
+out what to do next and how to drive problems forward that 
+we would all be missing massively.” 
+While he anticipates the AI space will hire more easily 
+than other industries, Frei is still concerned with the future 
+implications of a reduction in PhD students, as Arena  
+continues to look for scientists with profound, specific  
+experience. “It’s already quite difficult to find the right talent 
+for things that we need,” he says. “Out of the hundreds of 
+applications, only a few candidates reach our on-site inter-
+views. If that funnel decreases even more, that impact 
+would definitely be felt across the board.”
+Most basic research may not lead to a spinout, but all 
+basic research trains students for a career in advancing  
+science. Fewer PhD admissions will translate into less high-
+ly qualified talent in the city’s most innovative industries—
+and fewer scientists in the future who can train that talent. 
+Uncertainty in federal funding is 
+disrupting established researchers’ 
+career paths, and many are leaving. 
+Federal funding is present at every stage of an academic 
+career, from building in a budget line for undergraduate lab 
+assistants to supporting graduate students to issuing grants 
+that enable the work of established scientists. With that 
+funding now in jeopardy, and future funding uncertain, many 
+established researchers’ career paths are being disrupted. 
+A reduction in PhDs affects the faculty who rely on grad 
+students to run their labs. Having more students “multiplies 
+your effect as a faculty member,” says Columbia’s Jeannette 
+Wing. “If I have five students, I can work on five research 
+projects at once. If I have one, I can work on only one.” 
+Research impact is especially important for junior  
+faculty who are starting to build their careers, and who  
+often push a department toward innovation. “[Junior faculty] 
+are full of ideas, they’ve got a lot of energy, and they can 
+work tirelessly with their grad students and postdocs in the 
+lab,” says Wing. Without the funding for PhD students, “it’s 
+almost like a waste of the energy and brilliance of these 
+young faculty.”
+Cuts to federal grants pose an added threat to early- 
+career researchers. Tenure evaluation generally considers 
+faculty’s ability to obtain federal research grants, which 
+have always been difficult to get. Now that they’re even 
+harder to secure, young faculty’s careers could be in danger. 
+Many scientists, discouraged by the challenges posed 
+by this uncertainty, are choosing to leave New York and the 
+U.S. altogether. For others, it hasn’t been a choice: the 
+Trump administration’s hostility toward immigration has 
+made securing visas and work permits harder for top-notch 
+international researchers, even when they want to stay on.
+The loss of science talent represents a loss in invest-
+ment for universities—and for the city. In academia, hiring a 
+researcher represents an incalculable investment in time, 
+effort, and infrastructure around nurturing their talent.  
+Universities are deliberate about who they hire, which 
+makes it even more of a blow to lose them. 
+The city and state have made similar investments, 
+amassing a formidable corps of scientific researchers. With-
+out the federal support to retain them, it might lose them—and 
+“once scientists leave, it’s hard to get them back,” says Naik.
+The cuts are closing pathways  
+into science for underrepresented 
+New Yorkers.
+Federally funded programs have long allowed students  
+from low-income and underrepresented backgrounds to  
+access careers in science. Now, with federal cuts targeting 
+those programs, these students are being left behind—as is 
+their talent.
+City College’s Jonathan Levitt runs the college’s branch 
+of the Undergraduate Research Training Initiative for Student 
+Enhancement (U-RISE) program. Funded by NIH, U-RISE 
+trains undergrads to participate in the biomedical research 
+workforce, providing mentorship, a stipend, and tuition  
+assistance to students who aim to earn an advanced degree 
+in biomedical sciences. 
+Support of this kind is especially important at CUNY, 
+says Levitt, where plenty of students “are living check to 
+check, don’t have a lot, and so they have to work. And so if 
+a program like mine can cover some of their tuition and give 
+them even a modest stipend so that they can be working 
+fewer hours at Starbucks, what we as a society get is someone 
+who’s much more likely” to stick with science.
+In May of last year, the federal government cut off 
+U-RISE funding entirely at five CUNY colleges—including City 
+College—as part of its push against “diversity, equity, and 
+inclusion” initiatives.16 Funding was restored at colleges 
+whose programs were in the middle of multi-year grants, but 
+it is not expected to return once the current cycle is over. 
+Instead, U-RISE has been largely replaced by a new NIH  
+Biomedical Undergraduate Research Training (BURT)  
+Program, which de-emphasizes diversity as a primary objec-
+tive. But researchers say that it’s in the best interest of  
+science for diversity-boosting programs to exist: they “make 
+13
+NEW YORK CITY’S INNOVATION ENGINE AT RISK
+sure that everybody who could possibly contribute can  
+contribute if they want to, that they’re not held back  
+because of some other reason,” says Levitt. “We don’t want 
+to leave any talent on the table.” 
+New York is betting on its science talent to fuel its  
+innovation economy. LifeSci NYC, the New York City Economic 
+Development Corporation’s (NYCEDC) $1.1 billion initiative 
+to establish the city as a global leader in life sciences,  
+includes a paid internship program for undergraduate and 
+graduate students as a key component of its workforce  
+development strategy—placing 1,000 students at more 
+than 220 companies as of February 2025. But without  
+equitable access to early training in basic research, the city 
+could miss out on the science talent of underrepresented  
+students. “If you don’t create pathways to bring in the best 
+and brightest who don’t have the same advantages as  
+everyone else, you’re actually going to lose talent, and you’re 
+going to lose innovation,” says Naik.
+A weaker research workforce 
+means a weaker NYC economy.
+For New York City, academic research is an important sector 
+in and of itself. Research institutions are also among the 
+city’s largest employers, hiring not only researchers but also 
+lab technicians, maintenance staff, IT teams, and adminis-
+trative personnel to keep the research running. Funding for 
+this work is built into research grants and F&A recovery 
+rates; with reduced federal funding, “the job losses will be 
+tremendous,” warns Mount Sinai’s Shruti Naik.
+In the face of federal cuts, labs are hiring less staff or 
+laying off their current personnel. In May 2025, two months 
+after the Trump administration cut $400 million in grant 
+funding to Columbia, the university laid off 180—about 20 
+percent—of the staff who had been working on the terminated 
+grants.17 Though a large portion of the $400 million has 
+been restored, Columbia’s Gordana Vunjak-Novakovic says 
+“a lot has been lost. There are many colleagues that just 
+had no choice but to let their lab members go, because they 
+just didn’t have any backup funding.”
+Researchers whose career is underwritten by federal 
+funding could also lose their income stability. “If you’re faculty 
+in a medical school, a quarter, a half, 75 percent of your 
+salary comes from grant money,” explains Levitt. “If they 
+can’t get grant money, their salary is 25 percent what it was. 
+These are middle-class folks—where are they going to go? How 
+does that affect the local economy? Because all these people 
+are paying rent, buying groceries… These are people’s lives.”
+Without federal funding, New York City’s economy won’t 
+just take a hit from decreased consumer spending, but from 
+diminished potential for local growth. Many of the city’s 
+most innovative start-ups are often too small to conduct 
+their own research or outfit their own labs, so they rely on 
+federal funding for connections with universities who can 
+support that crucial work. “They need to have university 
+partnerships, but they don’t have the money to directly pay 
+that,” explains West. “That’s where the government comes 
+in. And this has a huge impact on local employment.” Even 
+if start-ups do not directly receive federal dollars, this  
+funding enables universities to work with them, boosting 
+their potential; without these collaborations, the reach and 
+output of the city’s start-ups will suffer.
+The lab of Prof. Xueyue (Sherry) Zhang leverages the unique advantages of qubit-photon interactions to advance the frontiers of quantum 
+science and technology. Courtesy of Columbia Engineering.
+14
+Recommendations 
+6 Ideas for How New York City and State 
+Can Protect Scientific Research and 
+Strengthen NYC’s Innovation Economy
+1. Invest $1 billion in a New York Discovery Initiative to strengthen  
+basic scientific research.
+There is no match for federal funding in supporting basic research. But given the outsized importance of basic research to 
+New York’s economy and talent pipeline, state leaders should take steps to fill a portion of the gap left by federal cuts. 
+Governor Kathy Hochul and the State Legislature should establish a New York Discovery Initiative, committing at least $1 
+billion over five years to support foundational scientific research at universities and research institutions statewide. Unlike 
+most existing state investments in science and technology, which focus on specific industries or commercial applications, 
+this initiative should primarily support investigator-led basic research across scientific disciplines, from biomedicine and 
+engineering to physics and computer science. Funding should be awarded through independent, competitive peer review, 
+with dedicated support for promising early-career scientists and research projects threatened by federal cuts.
+New York could build on the example of California and Texas, which have made major long-term investments in scientific 
+research, and Massachusetts, where Governor Maura Healey proposed a $400 million initiative to sustain research and 
+retain scientific talent amid federal funding uncertainty. New York has already demonstrated its capacity for ambitious  
+research investments through Empire AI, a public-private initiative backed by more than $500 million. But the state has  
+no comparably ambitious program dedicated to fundamental scientific discovery across disciplines. The proposed Empire 
+Biomedical Research Institute is another promising effort worthy of consideration. A broader Discovery Initiative would help 
+ensure that New York continues generating the scientific breakthroughs that fuel new industries, lifesaving treatments, and 
+long-term economic growth.
+2. Launch a $100 million global competition to co-invest in NYC’s  
+next generation of scientific research hubs.
+New York City’s extraordinary concentration of research institutions is among its greatest economic assets, but the specialized 
+equipment and facilities needed to conduct cutting-edge science are increasingly expensive. At a time of mounting pressure 
+on university research budgets, NYCEDC should launch a $100 million competition to co-invest in major new scientific  
+research facilities and initiatives. The program should build on the city’s recent $45 million commitment to Gotham Foundry 
+and its $29.2 million commitment to NYU’s new Quantum Fabrication Facility, which is leveraging $255 million from NYU. 
+These projects demonstrate how targeted city investments can attract much larger institutional commitments while building 
+research capabilities that would otherwise be difficult to finance.
+Modeled in part on the international competition that led to Cornell Tech, NYCEDC should invite universities, research institutions, 
+and their partners from New York and around the world to propose ambitious projects that would substantially strengthen 
+the city’s capacity for basic scientific research. Proposals might include shared laboratories equipped with sophisticated 
+instruments too costly for individual institutions to finance, multidisciplinary research centers bringing together scientists 
+from different institutions, or specialized facilities enabling experiments currently beyond researchers’ reach. Priority should 
+go to projects that leverage substantial outside investment, expand access to cutting-edge research capabilities—including 
+for CUNY researchers—and demonstrate how city funding would enable research that might otherwise not take place.  
+15
+NEW YORK CITY’S INNOVATION ENGINE AT RISK
+Building on the recent NYU agreement, NYCEDC should also consider negotiating a public share of potential commercial 
+returns from city-funded research assets, so that New Yorkers can share in the financial upside when publicly supported 
+discoveries lead to successful new technologies in the future. 
+3. Keep promising scientists and research teams in NYC  
+with targeted bridge funding.
+Federal funding cuts are forcing New York’s universities to shrink doctoral programs, eliminate research positions, and scale 
+back promising scientific work. Once laboratories lose specialized researchers or disband entire teams, restoring their  
+capacity can take years. NYCEDC should partner with leading research institutions and philanthropies to establish a targeted 
+research continuity initiative that helps retain scientists and research teams at immediate risk of leaving New York or  
+abandoning their work. Rather than attempting to replace federal research funding broadly, the initiative should concentrate 
+on preserving exceptional scientific talent and research capabilities that could otherwise be permanently lost.
+The program could provide 12- to 24-month bridge grants to support promising early-career faculty, postdoctoral researchers, 
+and essential laboratory personnel whose federally funded projects have been interrupted or terminated. Universities seeking 
+support should demonstrate the scientific value of the threatened research, a credible plan for securing longer-term funding, 
+and a commitment to share the cost. NYCEDC should seek philanthropic matching contributions and prioritize projects 
+where relatively modest investments could prevent the loss of years of accumulated research capacity. This targeted  
+approach would complement a statewide Discovery Initiative while addressing the immediate danger that New York will lose 
+scientists and research teams that are extraordinarily difficult to replace.
+4. Bring industry and universities together to unlock new funding  
+for basic research.
+At a time of declining federal support, New York’s universities and research institutions should do more to attract private 
+investment in scientific research. Although industry funding cannot replace the federal government’s support for basic science, 
+companies can help finance longer-term, foundational research when multiple firms share an interest in overcoming the 
+same scientific or technological challenges. NYCEDC should work with universities and major employers to establish industry- 
+supported research consortia that pool corporate funding for research conducted across multiple academic institutions.
+A promising model is the National Science Foundation’s Industry–University Cooperative Research Centers program, which 
+brings together companies and university researchers to conduct fundamental, precompetitive research in areas of shared 
+interest. Participating companies pay membership fees to support a common research agenda, allowing them to share the 
+costs and benefits of scientific discovery. NYCEDC should help establish similar partnerships in fields where New York has 
+significant research strengths and potential industry sponsors, such as advanced materials, biomedical technologies,  
+artificial intelligence, and quantum science. The city could help recruit corporate partners, provide modest start-up support, 
+and work with participating universities to simplify sponsored-research agreements and establish clearer intellectual-prop-
+erty arrangements. These partnerships could unlock additional private investment in academic research while preserving 
+opportunities for open publication and scientific collaboration.
+16
+5. Open up NYC’s cutting-edge research equipment to more scientists.
+Cutting-edge scientific research often depends on specialized instruments and laboratory facilities that are extremely costly 
+to acquire, maintain, and operate. Although many New York institutions already make these resources available to outside 
+researchers, access can remain expensive or difficult for scientists with limited funding—especially those facing budget cuts 
+due to federal funding declines. NYCEDC should partner with CUNY and the city’s major research institutions to make better 
+use of existing scientific infrastructure, lowering the cost of research and expanding access to sophisticated equipment 
+across institutional boundaries.
+CUNY’s Advanced Science Research Center offers a useful starting point: its nanofabrication facility already provides outside 
+access and small seed grants to help researchers generate preliminary findings needed to compete for larger research 
+awards. Building on New York Bio Connect, the statewide research facilities directory developed with NYCEDC’s support, the 
+city should launch a two-year pilot offering competitive research access vouchers of up to $15,000 to cover equipment 
+time, sample processing, and technical assistance at participating facilities. The program should prioritize early-career  
+scientists, researchers at less-resourced institutions, and projects disrupted by federal funding cuts. Participating universities 
+would agree to transparent pricing and streamlined access for outside researchers, while NYCEDC would track whether the 
+vouchers enabled new experiments, publications, and competitive grant applications. 
+6. Mobilize New York’s business and political leaders to defend  
+federal science funding.
+City and state investments can help protect New York’s research institutions, but they cannot come close to replacing the 
+federal dollars that sustain scientific discovery. Mayor Zohran Mamdani, Governor Hochul, and New York’s congressional 
+delegation should make protecting federal science funding a much more prominent economic priority. Just as city and state 
+leaders have forcefully opposed federal actions affecting immigration, social services, and major infrastructure invest-
+ments, they should speak out against policies that threaten the scientific research underpinning New York’s innovation 
+economy. Mayor Mamdani should leverage his working relationship with President Trump to press for the restoration of 
+disrupted research funding, while state and congressional leaders should defend federal science appropriations, mer-
+it-based grantmaking, and funding for universities’ research costs.
+To turn that commitment into action, Governor Hochul and Mayor Mamdani should help catalyze a business-led campaign 
+to defend federal research funding and support that effort through Empire State Development and NYCEDC. New York’s 
+leaders should encourage the Partnership for New York City, Tech:NYC, NewYorkBIO, and major employers in health care, 
+finance, and other sectors to establish a strong New York City presence within the national Business for Federal Research 
+Funding Coalition. Spearheaded by the Greater Boston Chamber of Commerce, the coalition has already organized business 
+delegations to Washington to advocate for federal science funding. With support from city and state government, New York’s 
+business leaders should work with leading research institutions, philanthropic foundations, and civic groups to document how 
+threatened federal grants affect private-sector jobs, local suppliers, emerging companies, and the scientific talent pipeline—
+and use that evidence to continue building a strong economic case for restoring and protecting federal research funding.
+17
+NEW YORK CITY’S INNOVATION ENGINE AT RISK
+Endnotes
+1.  Center for an Urban Future analysis of the National 
+Science Foundation’s Higher Education Research and 
+Development (HERD) survey.
+2.  Center for an Urban Future analysis of Grant Witness data.
+3.  Center for an Urban Future analysis of data from the  
+U.S. Department of the Treasury’s USAspending.gov  
+public database.
+4.  Center for an Urban Future analysis of R1 and R2 Carnegie 
+Classification data on IPEDS. In the Carnegie Classification, 
+R1 designates universities with “very high spending and 
+doctorate production,” which, in a single year, spend at 
+least $50 million on research and development and award 
+at least 70 research doctorates. R2 designates universities 
+with “high spending and doctorate production,” which, in a 
+single year, spend at least $5 million on research and 
+development and award at least 20 research doctorates. 
+5.  Center for an Urban Future analysis of the AUTM Licensing 
+Activity Survey.
+6.  Howard Hughes Medical Institute, “Consolidated Financial 
+Statements for the Years Ended August 31, 2024 and 
+2023 and Report of Independent Auditors Thereon,” 
+2024, https://www.hhmi.org/sites/default/files/2024-11/
+fy-2024-hhmi-audited-financial-statements.pdf; Jeffrey 
+Mervis, “To Spread its Wealth, HHMI will Exclude Most Top 
+Schools in Special Funding Competition,” Science, 
+December 9, 2024, https://www.science.org/content/
+article/spread-its-wealth-hhmi-will-exclude-most-top-
+schools-special-funding-competition, doi: 10.1126/
+science.zl6fmu2.
+7.  Center for an Urban Future analysis of NIH awards data.
+8.  Center for an Urban Future analysis of Grant Witness data.
+9.  Center for an Urban Future analysis of USAspending.gov 
+data.
+10.  Economic impact is measured based on the idea of a 
+dollar multiplier—i.e., for every federal $1 spent on 
+research, the economy sees $(1 × multiplier) in economic 
+activity. For NIH grants, this is calculated as the grant 
+amount times 2.46, based on a 2023 estimate by the  
+NIH that every dollar in an NIH grant generates $2.46  
+in economic activity (https://www.nih.gov/about-nih/
+impact-nih-research/serving-society/direct-economic-con-
+tributions). For all other grants, this is calculated based  
+on the lower bound of a range of estimates given by the 
+Dallas Federal Reserve in a 2023 working paper  
+(https://www.dallasfed.org/-/media/documents/research/
+papers/2023/wp2305.pdf). The Dallas Fed estimates  
+that every $1 spent on federal research and development 
+creates $1.5–$3 in economic impact; the Center for  
+an Urban Future analysis takes the conservative  
+$1.5× bound.
+11.  Ryan Quinn, “Agencies Move to Implement OMB’s 
+Proposed Takeover of Grant Making,” Inside Higher Ed, 
+August 24, 2026. https://www.insidehighered.com/news/
+government/science-research-policy/2026/08/24/
+agencies-move-implement-ombs-proposed-grants.
+12.  Columbia Finance, “Facilities and Administrative Costs,” 
+Columbia University in the City of New York,  
+https://www.finance.columbia.edu/content/
+facilities-and-administrative-costs; NYU,  
+“Facilities & Administrative (F&A) Costs/Salary,”  
+https://www.nyu.edu/research/resources-and-support-of-
+fices/sponsored-programs/proposal-development/
+nyu-administrative-information-for-proposal-prepara-
+tion/f-and-a-salary.html?challenge=d-
+06e90d7-4d8f-4b88-9d8c-10b73beb60f1; Research 
+Foundation of CUNY, “Current F&A Rate Agreements by 
+CUNY Institution,” https://www.rfcuny.org/rfwebsite/
+resources/understanding-indirect-costs/current-f-a-rate-
+agreements-by-cuny-institution/. 
+13.  Anna Esaki-Smith, “Why a Nobel Laureate Is Leaving UC 
+Berkeley For China,” Forbes, July 15, 2026,  
+https://www.forbes.com/sites/annae-
+sakismith/2026/07/15/why-a-nobel-laureate-is-leaving-
+uc-berkeley-for-china/; Jon Hamilton, “After Trump’s 
+Reelection, These U.S. Scientists Found Jobs in the U.K.,” 
+NPR, June 30, 2026, https://www.npr.org/2026/06/30/
+nx-s1-5875206/trumps-cuts-science-researchers-move-
+abroad; Vivienne Walt, “Trump Slashed Science Funding. 
+Now the U.S. Could Face a Costly Brain Drain,”  
+The New York Times, April 4, 2026, https://www.nytimes.
+com/2026/04/04/business/dealbook/trump-brain-drain-
+academia.html; Veronique Greenwood, “Inside the Growing 
+Scientist Migration to Europe,” TIME, February 24, 2026, 
+https://time.com/7379376/scientist-migration-us-to-eu-
+rope/.
+14.  Ministère de l’Enseignement Supérieur, de la Recherche  
+et de l’Espace, Gouvernement de la France, “Profil des 46 
+premiers lauréats Choose France for Science,” Janvier 
+2026, https://www.enseignementsup-recherche.gouv.fr/
+sites/default/files/2026-01/choose-france-for-science-
+programme-profile-of-the-first-46-recipients-39160.pdf; 
+Elizabeth Gibney and Max Kozlov, “Dozens of Researchers 
+Will Move to France From US Following High-Profile Bid to 
+Lure Talent,” Nature, February 10, 2026,  
+https://www.nature.com/articles/d41586-026-00405-2, 
+doi: https://doi.org/10.1038/d41586-026-00405-2. 
+18
+15.  Vimal Patel, “Decline of Ph.D. Admissions Could Imperil a 
+‘Generation of New Talent,’” The New York Times, July 6, 
+2026, https://www.nytimes.com/2026/07/06/us/
+research-universities-fewer-phds-science.html; Emily Miller 
+and Tobin Smith, “New PhD Admissions Data Show Threat 
+to U.S. STEM Workforce, Breakthroughs, Innovations,” 
+Association of American Universities, July 7, 2026,  
+https://www.aau.edu/newsroom/leading-research-univer-
+sities-report/new-phd-admissions-data-show-threat-us-
+stem-workforce; Aidan Ryan, “‘A Loss For the Nation,’ MIT 
+President Says Research Has Fallen 10 Percent, and Grad 
+Student Enrollment Is Down,” The Boston Globe, May 14, 
+2026, http://www.bostonglobe.com/2026/05/14/
+business/mit-decreases-research-graduate-admissions/. 
+16.  Jonathan Custodio, “Trump Cuts Off Budding CUNY 
+Scientists from Mentorship and Aid,” The City Reporter, 
+May 14, 2025, https://www.thecityreporter.
+nyc/2025/05/14/cuny-urise-science-research-nih-trump/.
+17.  Office of the President, “Preserving Columbia’s Critical 
+Research Capabilities,” Columbia University in the City of 
+New York, May 6, 2025, https://president.columbia.edu/
+news/preserving-columbias-critical-research-capabilities.

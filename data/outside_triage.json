@@ -118,5 +118,15 @@
     "reason": "The paper is an empirical study of rent arrears in a multi-state affordable housing portfolio and makes no formal recommendations, only a call for future work to test whether patterns hold more broadly, and none are addressed to New York City government.",
     "model": "claude-sonnet-5-5",
     "date": "2026-12-16"
+  },
+  {
+    "title": "State of the Chains, 2026",
+    "url": "https://nycfuture.org/research/state-of-the-chains-2026",
+    "publisher": "cuf",
+    "issued": "2026-12-01",
+    "decision": "no_recommendations",
+    "reason": "The report is an annual data tally of national chain store counts in New York City by retailer, borough and zip code, and the text contains no recommendations to city government.",
+    "model": "claude-sonnet-5-5",
+    "date": "2027-01-01"
   }
 ]

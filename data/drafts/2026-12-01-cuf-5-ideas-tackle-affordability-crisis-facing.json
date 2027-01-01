@@ -1,0 +1,102 @@
+{
+  "slug": "2026-12-01-cuf-5-ideas-tackle-affordability-crisis-facing",
+  "url": "https://nycfuture.org/research/5-ideas-to-tackle-the-affordability-crisis-facing-new-york-citys-artists",
+  "title": "5 Ideas to Tackle the Affordability Crisis Facing New York City’s Artists and Cultural Organizations",
+  "problems": [
+    "plain_title must be 1-70 characters (has 72)"
+  ],
+  "summary": {
+    "id": "2026-12-01-cuf-5-ideas-tackle-affordability-crisis-facing",
+    "source": "outside",
+    "auditor": "Center for an Urban Future",
+    "title": "5 Ideas to Tackle the Affordability Crisis Facing New York City’s Artists and Cultural Organizations",
+    "plain_title": "Five ideas to cut costs and raise income for NYC artists and arts groups",
+    "agency": "New York City government",
+    "issued": "2026-12-01",
+    "url": "https://nycfuture.org/research/5-ideas-to-tackle-the-affordability-crisis-facing-new-york-citys-artists",
+    "pdf": "",
+    "what_they_audited": "A report from the Center for an Urban Future examining the rising costs facing New York City's artists and cultural organizations. It puts forward five policy ideas for the city to bring down costs and generate new revenue.",
+    "background": "The report says the costs of making and presenting art in New York are rising far faster than incomes and revenues. It says the pandemic destabilized an already fragile cultural ecosystem.",
+    "findings": [
+      {
+        "plain": "New York City's creative workers earn less than their counterparts nationally after adjusting for the cost of living, and the gap has widened over a decade.",
+        "quote": "Today, New York City’s creative workers earn about 23 percent less than their counterparts nationally after adjusting for the cost of living, a gap that has widened from 15 percent a decade ago."
+      },
+      {
+        "plain": "Among small and midsized cultural nonprofits served by ArtsPool, median operating expenses grew far faster than median revenues between 2019 and 2024.",
+        "quote": "median operating expenses soared 64 percent between 2019 and 2024, while median revenues increased just 2.2 percent."
+      },
+      {
+        "plain": "The city's resident artist population fell after years of growth, with steep drops among dancers and actors.",
+        "quote": "After growing by nearly 35 percent between 2004 and 2019, New York City’s resident artist population declined by 4.4 percent between 2019 and 2024"
+      },
+      {
+        "plain": "None of the dedicated artist housing developed nationwide over the past decade is in New York City, and the city's 2015 artist housing initiative produced no new housing units.",
+        "quote": "Yet the initiative ultimately produced just 293 artist studios and no new housing units."
+      },
+      {
+        "plain": "The city's public schools contain thousands of dedicated arts spaces spread across the five boroughs, and many sit idle after school hours.",
+        "quote": "New CUF research finds that the city’s public schools contain 4,910 dedicated arts spaces"
+      },
+      {
+        "plain": "Insurance premiums for some venues and cultural organizations have risen sharply, and no city effort like the one for affordable housing providers exists for the cultural sector.",
+        "quote": "So far, however, there has been no comparable effort to address the insurance crisis facing New York’s cultural sector."
+      },
+      {
+        "plain": "The city's Public Artists in Residence program remains small, and several agencies have not yet hosted an artist through it.",
+        "quote": "The program’s 2025–26 cohort consisted of just three new artist placements, and the city reports having embedded only 24 artists across 15 agencies since 2015."
+      }
+    ],
+    "numbers": [
+      {
+        "value": "23 percent",
+        "label": "Pay gap of NYC creative workers versus national peers"
+      },
+      {
+        "value": "4.4 percent",
+        "label": "Decline in NYC resident artists, 2019 to 2024"
+      },
+      {
+        "value": "5,000",
+        "label": "Goal for artist-preference affordable homes by 2030"
+      },
+      {
+        "value": "4,910",
+        "label": "Dedicated arts spaces in public schools"
+      },
+      {
+        "value": "25 schools",
+        "label": "Proposed size of after-hours studio pilot"
+      },
+      {
+        "value": "$100 million",
+        "label": "Committed to city-backed housing insurance program"
+      },
+      {
+        "value": "3,000 artists",
+        "label": "Received $5,000 grants through City Artist Corps"
+      }
+    ],
+    "recommendations": [
+      "Integrate artist-preference housing into new affordable housing developments, with the goal of at least 5,000 homes for artists by 2030, including an Artist Preference Bulletin from the Department of Housing Preservation and Development and support for legislation clarifying the legality of artist preferences.",
+      "Open public school arts facilities to working artists after hours through a pilot in 25 schools across the five boroughs run by the Department of Cultural Affairs and NYC Public Schools, with dedicated funding and appropriate insurance requirements.",
+      "Launch a city-backed program to bring down insurance costs for artists and cultural organizations, modeled on the housing insurance initiative, and reduce insurance burdens for events in public spaces.",
+      "Put artists to work across city government through a citywide +Art initiative, including reviving City Artist Corps as a permanent, city-funded initiative.",
+      "Launch an annual five-borough cultural festival coordinated by an independent nonprofit, with the city supporting it through seed funding, open public space and streamlined permitting."
+    ],
+    "agency_response": "",
+    "implementation_note": "",
+    "compliance_note": "",
+    "topics": [
+      "money and contracts",
+      "housing",
+      "small business"
+    ],
+    "is_followup": false,
+    "ai_draft": {
+      "model": "claude-sonnet-5-5",
+      "drafted": "2027-01-01",
+      "human_reviewed": false
+    }
+  }
+}

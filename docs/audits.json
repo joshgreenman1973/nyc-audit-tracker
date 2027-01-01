@@ -1,7 +1,124 @@
 {
- "generated": "2026-12-16",
+ "generated": "2027-01-01",
  "cutoff": "2025-01-01",
  "audits": [
+  {
+   "id": "2026-12-01-cuf-innovation-engine-risk",
+   "source": "outside",
+   "auditor": "Center for an Urban Future",
+   "title": "New York City’s Innovation Engine At Risk",
+   "plain_title": "How federal science cuts threaten NYC's research and innovation sector",
+   "agency": "New York City government",
+   "issued": "2026-12-01",
+   "url": "https://nycfuture.org/research/new-york-citys-innovation-engine-at-risk",
+   "pdf": "https://nycfuture.org/pdf/NYCs_Innovation_Engine_at_Risk.pdf",
+   "what_they_audited": "A report from the Center for an Urban Future on how academic research in New York City depends on federal funding and what cuts to that funding could mean for the city's economy and science workforce. It draws on interviews with scientists and research officials and on analysis of federal spending and award data.",
+   "background": "The report says the city's academic research institutions inject billions of dollars into the economy each year and underpin its life sciences sector and wider innovation economy. It was supported by a grant from the Simons Foundation and Tech:NYC.",
+   "findings": [
+    {
+     "plain": "New federal research grants to New York City institutions fell sharply in 2025 to their lowest level in two decades.",
+     "quote": "In 2025, new federal grants to New York City’s academic research institutions totaled $566 million—their lowest level since 2006"
+    },
+    {
+     "plain": "Federal money pays for most university research spending in the city.",
+     "quote": "Citywide, federal funding accounted for 62.6 percent of the $4.9 billion spent on research by colleges and universities in 2023."
+    },
+    {
+     "plain": "Over a 14-month period, more than a thousand research grants at city institutions were disrupted, and some remain terminated.",
+     "quote": "In the first 14 months of the Trump administration, the city’s academic institutions saw 1,262 scientific research grants disrupted."
+    },
+    {
+     "plain": "Universities are admitting fewer doctoral students because of funding uncertainty, which the report says is shrinking the city's science workforce.",
+     "quote": "At one of the city’s leading engineering schools, officials say that its 2025 doctoral class was 25 to 30 percent smaller than the previous year’s cohort."
+    },
+    {
+     "plain": "The New York City area has more institutions with the highest levels of research activity than any other metro area in the country.",
+     "quote": "which has 23 universities and other institutions classified as R1 or R2—the highest levels of research activity—more than any other metro area in the country."
+    },
+    {
+     "plain": "City institutions launched many university start-ups in 2024, which the report ties to basic research.",
+     "quote": "In 2024, New York City institutions launched 43 start-ups, second only to Boston–Cambridge (88) and ahead of the Bay Area (36) and Los Angeles (29)."
+    }
+   ],
+   "numbers": [
+    {
+     "value": "$566 million",
+     "label": "New federal research grants to NYC institutions in 2025"
+    },
+    {
+     "value": "62.6 percent",
+     "label": "Federal share of NYC university research spending, 2023"
+    },
+    {
+     "value": "$4.9 billion",
+     "label": "Research spending by NYC colleges and universities, 2023"
+    },
+    {
+     "value": "1,262",
+     "label": "Research grants disrupted in first 14 months"
+    },
+    {
+     "value": "$108.7 million",
+     "label": "Unspent funds lost on terminated grants as of March 2026"
+    },
+    {
+     "value": "43",
+     "label": "Start-ups launched by NYC institutions in 2024"
+    },
+    {
+     "value": "23",
+     "label": "NYC area institutions rated R1 or R2"
+    }
+   ],
+   "recommendations": [
+    "Establish a New York Discovery Initiative committing at least $1 billion over five years to basic scientific research at universities and research institutions statewide, awarded through independent competitive peer review.",
+    "Have the New York City Economic Development Corporation launch a $100 million global competition to co-invest in new scientific research facilities and initiatives, and consider negotiating a public share of potential commercial returns.",
+    "Have the New York City Economic Development Corporation partner with research institutions and philanthropies on a research continuity initiative offering 12- to 24-month bridge grants to keep promising scientists and research teams in the city.",
+    "Have the New York City Economic Development Corporation work with universities and major employers to set up industry-supported research consortia that pool corporate funding for research across multiple academic institutions.",
+    "Open up research equipment to more scientists through a two-year pilot of competitive access vouchers of up to $15,000, run by the city with CUNY and the major research institutions.",
+    "Mobilize business and political leaders, including the mayor, the governor and the congressional delegation, to defend federal science funding and to build a New York City presence in the national Business for Federal Research Funding Coalition."
+   ],
+   "agency_response": "",
+   "implementation_note": "",
+   "compliance_note": "",
+   "topics": [
+    "education",
+    "money and contracts",
+    "labor"
+   ],
+   "is_followup": false,
+   "ai_draft": {
+    "model": "claude-sonnet-5-5",
+    "drafted": "2027-01-01",
+    "human_reviewed": false
+   },
+   "rec_display": [
+    {
+     "n": 1,
+     "text": "Establish a New York Discovery Initiative committing at least $1 billion over five years to basic scientific research at universities and research institutions statewide, awarded through independent competitive peer review."
+    },
+    {
+     "n": 2,
+     "text": "Have the New York City Economic Development Corporation launch a $100 million global competition to co-invest in new scientific research facilities and initiatives, and consider negotiating a public share of potential commercial returns."
+    },
+    {
+     "n": 3,
+     "text": "Have the New York City Economic Development Corporation partner with research institutions and philanthropies on a research continuity initiative offering 12- to 24-month bridge grants to keep promising scientists and research teams in the city."
+    },
+    {
+     "n": 4,
+     "text": "Have the New York City Economic Development Corporation work with universities and major employers to set up industry-supported research consortia that pool corporate funding for research across multiple academic institutions."
+    },
+    {
+     "n": 5,
+     "text": "Open up research equipment to more scientists through a two-year pilot of competitive access vouchers of up to $15,000, run by the city with CUNY and the major research institutions."
+    },
+    {
+     "n": 6,
+     "text": "Mobilize business and political leaders, including the mayor, the governor and the congressional delegation, to defend federal science funding and to build a New York City presence in the national Business for Federal Research Funding Coalition."
+    }
+   ]
+  },
   {
    "id": "2026-12-01-cuf-maximizing-potential-streets-through-permitting-reform",
    "source": "outside",
